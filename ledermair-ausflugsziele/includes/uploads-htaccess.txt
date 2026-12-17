@@ -1,0 +1,8 @@
+# In diesem Ordner liegen nur Bilder – keine Skripte ausführen
+Options -Indexes -ExecCGI
+<FilesMatch "\.(?i:php\d?|phtml|phar|pl|py|cgi|sh|htm|html|js)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>

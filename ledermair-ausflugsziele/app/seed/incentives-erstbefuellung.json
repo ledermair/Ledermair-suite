@@ -1,0 +1,4092 @@
+{
+ "version": 1,
+ "stand": "2026-11-07",
+ "hinweis": "Öffentlich recherchiert (vor allem convention.tirol und Websites der Anbieter). Alle Einträge werden als 'wartet auf Freigabe' importiert. Preise fehlen meist – vor Freigabe mit den Anbietern abstimmen.",
+ "partners": [
+  {
+   "name": "AREA 47 – Teamevents & Incentives",
+   "lat": 47.2343,
+   "lng": 10.8628,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding",
+     "vertrieb",
+     "tagung"
+    ],
+    "setting": "beides",
+    "leistungen": "Hochseilgarten (ca. 1,5 h, ab 12 J.)\nMega Swing, Rafting, E-MTB-Touren\nTeam Challenge und Outdoor-Escape-Game\nSeminarräume mit Technik, Catering, Übernachtung",
+    "minGroup": null,
+    "maxGroup": 120,
+    "stay": 4,
+    "cat": "Teambuilding",
+    "short": "Outdoor-Park mit über 40 Aktivitäten – vom Hochseilgarten bis zum Outdoor-Escape-Game.",
+    "desc": "Am Eingang des Ötztals verbindet die AREA 47 Teamprogramme wie Team Challenge, The Great Escape, Rafting, Hochseilgarten, Mega Swing und E-MTB-Touren mit drei Seminarräumen, Lakeside Restaurant und Übernachtung in der Lodge. Ideal für ein- oder zweitägige Teamevents mit Tagungsteil.",
+    "street": "Ötztaler Achstraße 1",
+    "zip": "6430",
+    "town": "Ötztal-Bahnhof",
+    "land": "AT",
+    "web": "https://www.area47.at/firmenkunden/teambuilding-incentives/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [
+      {
+       "id": "t1",
+       "typ": "eigen",
+       "label": "Hochseilgarten p. P. (ab)",
+       "preis": 45
+      }
+     ],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Hochseilgarten ab 45 € p. P.; Team Challenge, Escape-Game und Rafting auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Hochseilgarten ganzjährig, Wassersport im Sommer"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@area47.at",
+     "phone": "+43 5266 87676"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: area47.at + convention.tirol. Offen/prüfen: Teampreise, Busparkplatz (vermutlich vorhanden), Straße prüfen."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/AREA_47_Hochseilgarten_mit_Kletterwand.jpg/1920px-AREA_47_Hochseilgarten_mit_Kletterwand.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AREA_47_Hochseilgarten_mit_Kletterwand.jpg",
+     "by": "AREA 47 - Tirol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AREA 47 Hochseilgarten mit Kletterwand.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Extrem-Turmspringen_in_der_Area_47%2C_Tirol.jpg/1920px-Extrem-Turmspringen_in_der_Area_47%2C_Tirol.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Extrem-Turmspringen_in_der_Area_47,_Tirol.jpg",
+     "by": "GerritR",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Extrem-Turmspringen in der Area 47, Tirol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Area_47_panorama%2C_2016.jpg/1920px-Area_47_panorama%2C_2016.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Area_47_panorama,_2016.jpg",
+     "by": "AREA 47 - Tirol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Area 47 panorama, 2016.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Wok-Race auf der Olympia-Bobbahn",
+   "lat": 47.2253,
+   "lng": 11.4135,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding",
+     "vertrieb"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Sicherheitseinweisung\nTrainings- und Rennlauf im Wok\nBetreuung durch erfahrenes Team",
+    "minGroup": 16,
+    "maxGroup": null,
+    "stay": 2,
+    "cat": "Teambuilding",
+    "short": "Im Vierer-Wok mit bis zu 80 km/h die Olympia-Bobbahn hinunter.",
+    "desc": "Nach Sicherheitseinweisung fahren die Teams im Vierer-Wok einen Trainings- und einen Rennlauf auf der Olympia-Bobbahn Innsbruck-Igls – mit Zeitnehmung und Siegerehrung. Ein Programm mit hohem Erinnerungswert für Teams und Vertriebsgruppen.",
+    "street": "Olympia-Bobbahn",
+    "zip": "6080",
+    "town": "Igls",
+    "land": "AT",
+    "web": "https://www.knauseder-event.at/winter-wok-race/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Wintersaison, bei starkem Schneefall Verschiebung möglich"
+    },
+    "contact": {
+     "person": "",
+     "email": "office@knauseder-event.at",
+     "phone": "+43 5275 51220"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter Knauseder Event, Trins. Offen/prüfen: Preis p. P., Treffpunkt/Busparkplatz an der Bobbahn."
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Innsbruck_Bobbahn_%2801%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Innsbruck_Bobbahn_(01).jpg",
+     "by": "Hombre",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Innsbruck Bobbahn (01).jpg"
+    }
+   ]
+  },
+  {
+   "name": "Drachenboot-Rennen",
+   "lat": 47.2692,
+   "lng": 11.4041,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Technikeinführung durch Guides\nBoote, Paddel, Schwimmwesten\nZeitnehmung und Moderation",
+    "minGroup": null,
+    "maxGroup": 120,
+    "stay": null,
+    "cat": "Teambuilding",
+    "short": "Teams paddeln im Drachenboot im Takt um die Wette.",
+    "desc": "Nach einer Technikeinführung durch Guides treten mehrere Boote mit 14–16 Personen in mehreren Läufen gegeneinander an – mit Zeitnehmung und Moderation. Abschluss mit Grillfest, Picknick oder Sundowner möglich.",
+    "street": "Grabenweg 71",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.eventfactory.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Sommerhalbjahr; Gewässer nach Absprache"
+    },
+    "contact": {
+     "person": "",
+     "email": "box@efgmbh.at",
+     "phone": "+43 512 3910500"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter eventfactory GmbH, Innsbruck. Offen/prüfen: Gewässer/Ort, Dauer, Preis p. P.."
+   }
+  },
+  {
+   "name": "Mountain Escape – Outdoor-Escape-Game",
+   "lat": 47.247,
+   "lng": 10.748,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Spielleitung durch Mentaltrainerinnen\nOptional: Reflexion „Team Summit“",
+    "minGroup": null,
+    "maxGroup": 30,
+    "stay": 3,
+    "cat": "Teambuilding",
+    "short": "Rettungsmission am Berg: Rätsel, Spuren und Entscheidungen unter Zeitdruck.",
+    "desc": "Auf über 800 m oberhalb von Imst müssen Teams den verschwundenen Bergführer „Peppi“ finden. Das von Mentaltrainerinnen entwickelte Spiel macht Teamdynamik sichtbar; optional mit Reflexionseinheit „Team Summit“.",
+    "street": "Am Bergl",
+    "zip": "6460",
+    "town": "Imst",
+    "land": "AT",
+    "web": "https://www.grow-mentaltraining.at/mountainescape",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@grow-mentaltraining.at",
+     "phone": "+43 699 15017346"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter grow Mentaltraining. Offen/prüfen: Preis p. P., Zufahrt Bus."
+   }
+  },
+  {
+   "name": "Überlebenstraining in der Natur",
+   "lat": 47.2692,
+   "lng": 11.4041,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Outdoor-Guides\nMaterial für die Stationen",
+    "minGroup": null,
+    "maxGroup": 80,
+    "stay": null,
+    "cat": "Teambuilding",
+    "short": "Feuer ohne Feuerzeug, Unterschlupf bauen, Wasser finden – im Team.",
+    "desc": "Erfahrene Outdoor-Guides vermitteln in Kleingruppen Überlebenstechniken wie Feuermachen, Wassersuche, Unterschlupfbau und Orientierung ohne Kompass. Keine Vorerfahrung nötig.",
+    "street": "Grabenweg 71",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.eventfactory.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "vor allem Sommerhalbjahr"
+    },
+    "contact": {
+     "person": "",
+     "email": "box@efgmbh.at",
+     "phone": "+43 512 3910500"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter eventfactory GmbH. Offen/prüfen: Ort, Dauer, Preis p. P.."
+   }
+  },
+  {
+   "name": "Winter Games auf der Seegrube",
+   "lat": 47.3065,
+   "lng": 11.38,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding",
+     "feiern"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Stationen nach Wahl, Material und Betreuung\nSiegerehrung\nOptional Schneebar, DJ, E-Schneemobile",
+    "minGroup": null,
+    "maxGroup": 250,
+    "stay": null,
+    "cat": "Teambuilding",
+    "short": "Biathlon, Curling, Klumper-Rodeln: Teamwettkampf im Schnee über Innsbruck.",
+    "desc": "Teams zu rund zehn Personen treten an Stationen aus über 50 Disziplinen gegeneinander an, etwa Biathlon, Curling oder Klumper-Rodeln. Schneebar, Lounge und DJ machen daraus ein Fest; E-Schneemobile optional.",
+    "street": "Seegrube (Nordkette)",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.eventfactory.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Wintersaison"
+    },
+    "contact": {
+     "person": "",
+     "email": "box@efgmbh.at",
+     "phone": "+43 512 3910500"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter eventfactory GmbH. Offen/prüfen: Preis p. P., Bergbahnticket Nordkette (Bus bis Talstation Hungerburg/Congress)."
+   }
+  },
+  {
+   "name": "Jagdbogen-Parcours am Wasserfall",
+   "lat": 47.229,
+   "lng": 11.89,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Einführung durch Trainer\nKomplette Ausrüstung",
+    "minGroup": null,
+    "maxGroup": 10,
+    "stay": 3,
+    "cat": "Teambuilding",
+    "short": "Bis zu 40 3D-Tierziele im alpinen Gelände am Talbach-Wasserfall.",
+    "desc": "Nach einer Einführung schießen Einsteiger und Fortgeschrittene auf 1,5 Hektar Gelände mit Klettersteig-Passagen auf 3D-Ziele. Fördert Konzentration und Teamgeist; Ausrüstung wird gestellt.",
+    "street": "Schwimmbadweg 5",
+    "zip": "6280",
+    "town": "Zell am Ziller",
+    "land": "AT",
+    "web": "https://www.aktivzentrum-zillertal.at/sommer/3d-bogensport/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage; größere Gruppen nach Absprache"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Sommersaison"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@aktivzentrum-zillertal.at",
+     "phone": "+43 5282 7104"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter Aktivzentrum Zillertal. Offen/prüfen: Preis p. P., Gruppen über 10 Personen."
+   }
+  },
+  {
+   "name": "SPURart – eigenen Ski bauen",
+   "lat": 47.269,
+   "lng": 11.392,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "teambuilding",
+     "technik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Anleitung durch Skibauer\nMaterial (beim Bau-Workshop)\nIndividuelles Design, Firmenbranding möglich",
+    "minGroup": null,
+    "maxGroup": 30,
+    "stay": 4,
+    "cat": "Teambuilding",
+    "short": "Im Team Ski oder Snowboards bauen – auf Wunsch mit Firmenbranding.",
+    "desc": "In der Innsbrucker Manufaktur fertigen Teams unter Anleitung von Skibauern ihre eigenen Ski, Snowboards oder Splitboards. Als 4-stündiger Abendworkshop, 2-tägiger Workshop oder 2-stündiger Blick hinter die Kulissen.",
+    "street": "Höttinger Gasse 26",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.spurart.at/de/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@spurart.at",
+     "phone": "+43 512 274088"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P. je Format, Werkstatt- vs. Kontaktadresse."
+   }
+  },
+  {
+   "name": "Zitterbalken auf der Bergisel-Schanze",
+   "lat": 47.2486,
+   "lng": 11.3995,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "vertrieb",
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Sicherung durch das Ski Jumping Team\nPanoramablick über Innsbruck",
+    "minGroup": null,
+    "maxGroup": 25,
+    "stay": 1,
+    "cat": "Vertrieb & Belohnung",
+    "short": "Einmal sitzen wie ein Skispringer: auf dem Balken der Bergisel-Schanze.",
+    "desc": "Gesichert vom Bergisel Ski Jumping Team setzen sich die Teilnehmer auf den Zitterbalken rund 90 m über dem Auslauf. Kombinierbar mit Treffen mit Skispringern, Stadionführung und Essen im Panoramarestaurant.",
+    "street": "Bergiselweg 3",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.bergisel.info/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@bergisel.info",
+     "phone": "+43 512 589259"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Kombination mit Restaurant."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Sprungschanze_am_Bergisel_%285898669513%29.jpg/1920px-Sprungschanze_am_Bergisel_%285898669513%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Sprungschanze_am_Bergisel_(5898669513).jpg",
+     "by": "IngolfBLN",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Sprungschanze am Bergisel (5898669513).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sprungschanze_am_Bergisel_04.jpg/1920px-Sprungschanze_am_Bergisel_04.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Sprungschanze_am_Bergisel_04.jpg",
+     "by": "IngolfBLN",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Sprungschanze am Bergisel 04.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Driften im Schnee (eventation)",
+   "lat": 47.2692,
+   "lng": 11.4041,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "vertrieb",
+     "technik"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Instruktoren\nFahrzeuge und Strecke (nach Programm)",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": null,
+    "cat": "Vertrieb & Belohnung",
+    "short": "Fahrzeugbeherrschung im Grenzbereich – auf Schnee und Eis mit Instruktoren.",
+    "desc": "Unter Anleitung professioneller Instruktoren lernen die Teilnehmer, ein Fahrzeug auf winterlicher Fahrbahn auch im Grenzbereich zu kontrollieren. Ein Belohnungs-Incentive mit Adrenalin, das Konzentration und Vertrauen verbindet.",
+    "street": "Klostergasse 4",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.eventation.at/angebot/automotive-event-tirol",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Wintersaison"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@eventation.at",
+     "phone": "+43 512 305077"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Agentur eventation. Offen/prüfen: Ort der Strecke, Dauer, Preis p. P.."
+   }
+  },
+  {
+   "name": "Pistenbully-Fahren am Hochzeiger",
+   "lat": 47.146,
+   "lng": 10.747,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "vertrieb",
+     "technik"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Fahrt als Beifahrer (1 Person je Pistenbully)\nEinblick in die Pistenpräparation",
+    "minGroup": null,
+    "maxGroup": 9,
+    "stay": 2,
+    "cat": "Vertrieb & Belohnung",
+    "short": "Im Cockpit eines Pistenbullys durch die Nacht – mit Einblick in die Pistenpräparation.",
+    "desc": "Die Teilnehmer fahren als Beifahrer im Pistenbully mit und erleben, wie Skipisten präpariert werden. Ein besonderes Erlebnis für kleine Gruppen, buchbar Montag, Mittwoch und Freitag.",
+    "street": "Liss 270",
+    "zip": "6474",
+    "town": "Jerzens",
+    "land": "AT",
+    "web": "https://www.pitztal.com/de/services/pistenbullyfahrt-hochzeiger.html",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Wintersaison; Mo, Mi, Fr"
+    },
+    "contact": {
+     "person": "",
+     "email": "marketing@hochzeiger.com",
+     "phone": "+43 5414 87000"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Treffpunkt."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hochzeiger.JPG/1920px-Hochzeiger.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Hochzeiger.JPG",
+     "by": "Dr.Haus",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Hochzeiger.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Husky-Erlebnistour",
+   "lat": 47.0811,
+   "lng": 10.6589,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "vertrieb",
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Einweisung und Begleitung\nSchlitten bzw. Quad-Gespann",
+    "minGroup": null,
+    "maxGroup": 6,
+    "stay": 2,
+    "cat": "Vertrieb & Belohnung",
+    "short": "Selbst ein Hundeschlittengespann durch das Tiroler Oberland lenken.",
+    "desc": "Die Teilnehmer steuern Schlittengespanne mit Huskys durch die verschneite Landschaft; im Frühjahr und Herbst mit Quad-Gespann. Ideal als kleine Belohnungsreise für Top-Verkäufer.",
+    "street": "Tuffweg 12",
+    "zip": "6522",
+    "town": "Prutz",
+    "land": "AT",
+    "web": "https://www.wildpaws.at/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Schlitten im Winter, sonst Quad-Gespann"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@wildpaws.at",
+     "phone": "+43 664 2300592"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Anbieter Wild Paws Adventures. Offen/prüfen: Preis p. P., Treffpunkt (Prutz/Nauders/Kaunertal)."
+   }
+  },
+  {
+   "name": "Upstream Surfen am Inn",
+   "lat": 47.259,
+   "lng": 11.345,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "vertrieb",
+     "teambuilding"
+    ],
+    "setting": "outdoor",
+    "leistungen": "Einweisung und Ausrüstung\nBetreuung am „Airport Reef“",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 2,
+    "cat": "Vertrieb & Belohnung",
+    "short": "Mit Unterwassersegel flussaufwärts surfen – ohne Motor, nur mit der Kraft des Inn.",
+    "desc": "Ein patentiertes Unterwassersegel zieht die Teilnehmer bis zu 300 m flussaufwärts. Keine Vorkenntnisse nötig, Schwimmen schon. Kombinierbar mit Workshops, Beachvolleyball oder Stranddinner.",
+    "street": "Höttinger Gasse 32 (Kontakt)",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.upstreamsurfing.com/teamevents/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Sommer, wetter- und wasserstandsabhängig"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@upstreamsurfing.com",
+     "phone": "+43 677 63065037"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., max. Gruppengröße, Treffpunkt Airport Reef."
+   }
+  },
+  {
+   "name": "Glockengießerei Grassmayr",
+   "lat": 47.2592,
+   "lng": 11.3953,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "technik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung durch die Gusshalle\nGlockenmuseum und Klangraum",
+    "minGroup": null,
+    "maxGroup": 30,
+    "stay": 1,
+    "cat": "Technik & Handwerk",
+    "short": "Vom Modell zum Guss: über 400 Jahre Glockenbau in Innsbruck.",
+    "desc": "Bei einer rund einstündigen Führung zeigt der Familienbetrieb, wie Glocken in der historischen Gusshalle entstehen. Dazu Glockenmuseum und Klangraum.",
+    "street": "Leopoldstraße 53",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.grassmayr.at/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Führungen nach Anmeldung"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@grassmayr.at",
+     "phone": "+43 512 59416"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Busparkplatz."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Glockengie%C3%9Ferei_Grassmayr_in_Innsbruck.jpg/1920px-Glockengie%C3%9Ferei_Grassmayr_in_Innsbruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Glockengie%C3%9Ferei_Grassmayr_in_Innsbruck.jpg",
+     "by": "Burkhard Mücke",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Glockengie%C3%9Ferei Grassmayr in Innsbruck.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Klangraum_Glockenmuseum_Grassmayr.jpg/1920px-Klangraum_Glockenmuseum_Grassmayr.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Klangraum_Glockenmuseum_Grassmayr.jpg",
+     "by": "Loimo",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Klangraum Glockenmuseum Grassmayr.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Glockenstuhl_Schaumodell_der_Firma_Grassmayr.jpg/1920px-Glockenstuhl_Schaumodell_der_Firma_Grassmayr.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Glockenstuhl_Schaumodell_der_Firma_Grassmayr.jpg",
+     "by": "Annaglocke",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Glockenstuhl Schaumodell der Firma Grassmayr.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Kisslinger Glasbläserei Rattenberg",
+   "lat": 47.4397,
+   "lng": 11.8933,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "technik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung mit Live-Vorführung\nSelbst Glas blasen (nach Absprache)",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1,
+    "cat": "Technik & Handwerk",
+    "short": "Mundgeblasenes Glas live erleben – und selbst blasen.",
+    "desc": "In der Glasmanufaktur in der Altstadt von Rattenberg sehen Gruppen Formgebung, Gravur und Bemalung live und können selbst Glas blasen. Führungen nach Voranmeldung in mehreren Sprachen.",
+    "street": "Südtiroler Straße 24",
+    "zip": "6240",
+    "town": "Rattenberg",
+    "land": "AT",
+    "web": "https://www.kisslinger-kristall.com/besichtigungen/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Führungen nach Voranmeldung"
+    },
+    "contact": {
+     "person": "",
+     "email": "glas@kisslinger-kristall.com",
+     "phone": "+43 5337 64142"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Gruppengröße."
+   }
+  },
+  {
+   "name": "Brenner Basistunnel – Infocenter Tunnelwelten",
+   "lat": 47.087,
+   "lng": 11.463,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "technik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Ausstellung mit zehn Erlebniswelten\nBaustellenführung auf Anfrage",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1.5,
+    "cat": "Technik & Handwerk",
+    "short": "Zehn Erlebniswelten zu Europas größtem unterirdischen Infrastrukturprojekt.",
+    "desc": "Auf rund 800 m² zeigt das Infocenter in Steinach am Brenner Planung, Bau und Technik des Brenner Basistunnels. Der Eintritt ist frei; Baustellenführungen auf Anfrage.",
+    "street": "Alfons-Graber-Weg 1",
+    "zip": "6150",
+    "town": "Steinach am Brenner",
+    "land": "AT",
+    "web": "https://www.tunnelwelten.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [
+      {
+       "id": "t1",
+       "typ": "eigen",
+       "label": "Eintritt Infocenter",
+       "preis": 0
+      }
+     ],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt frei; Baustellenführung auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": false,
+       "from": "",
+       "to": ""
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Di–So 10–17 Uhr"
+    },
+    "contact": {
+     "person": "",
+     "email": "tunnelwelten@bbt-se.com",
+     "phone": "+43 512 4030400"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: tunnelwelten.com. Offen/prüfen: Baustellenführung: Gruppengröße, Termine; Busparkplatz."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Brenner_basistunnel_construction_2019_1.jpg/1920px-Brenner_basistunnel_construction_2019_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Brenner_basistunnel_construction_2019_1.jpg",
+     "by": "Smiley.toerist",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Brenner basistunnel construction 2019 1.jpg"
+    }
+   ]
+  },
+  {
+   "name": "TOP Mountain Motorcycle Museum Hochgurgl",
+   "lat": 46.896,
+   "lng": 11.057,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "technik",
+     "vertrieb",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "Museum mit 4D-Kino und Simulatoren\nRestaurant im Haus",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 2,
+    "cat": "Technik & Handwerk",
+    "short": "Europas höchstes Motorradmuseum auf 2.175 m – rund 500 Motorräder und Fahrzeuge.",
+    "desc": "Im TOP Mountain Crosspoint an der Mautstation der Timmelsjoch-Hochalpenstraße zeigt das Museum historische und legendäre Motorräder, Sonderausstellungen und Technik-Simulationen. Restaurant im Haus, für Events nutzbar.",
+    "street": "Timmelsjoch Hochalpenstraße (TOP Mountain Crosspoint)",
+    "zip": "6456",
+    "town": "Obergurgl-Hochgurgl",
+    "land": "AT",
+    "web": "https://www.crosspoint.tirol/top-mountain-motorcycle-museum/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Saison Mai bis April (Timmelsjoch-Öffnung bis Ende Wintersaison)"
+    },
+    "contact": {
+     "person": "",
+     "email": "crosspoint@tophochgurgl.com",
+     "phone": "+43 5256 62111"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: crosspoint.tirol. Offen/prüfen: Eintritt/Gruppenpreis, Eventmöglichkeiten, Busparkplatz."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hochgurgl-Top_Mountain_Motorcycle_Museum-Necko-01ASD.jpg/1920px-Hochgurgl-Top_Mountain_Motorcycle_Museum-Necko-01ASD.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-Necko-01ASD.jpg",
+     "by": "Asurnipal",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Hochgurgl-Top Mountain Motorcycle Museum-Necko-01ASD.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Alpentour_August_2017_126_Top_Mountain_Motorcycle_Museum_Timmelsjoch.jpg/1920px-Alpentour_August_2017_126_Top_Mountain_Motorcycle_Museum_Timmelsjoch.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Alpentour_August_2017_126_Top_Mountain_Motorcycle_Museum_Timmelsjoch.jpg",
+     "by": "KlausNahr",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Alpentour August 2017 126 Top Mountain Motorcycle Museum Timmelsjoch.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hochgurgl-Top_Mountain_Motorcycle_Museum-Indian_motorcycles_-01ESD.jpg/1920px-Hochgurgl-Top_Mountain_Motorcycle_Museum-Indian_motorcycles_-01ESD.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-Indian_motorcycles_-01ESD.jpg",
+     "by": "Rikki Mitterer",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Hochgurgl-Top Mountain Motorcycle Museum-Indian motorcycles -01ESD.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Red Bull Hangar-7 Salzburg",
+   "lat": 47.793,
+   "lng": 13.005,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "technik",
+     "vertrieb",
+     "kulinarik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Museum (Flugzeuge, Formel 1)\nGastronomie: Ikarus, Mayday Bar, Carpe Diem",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 2.5,
+    "cat": "Technik & Handwerk",
+    "short": "Flugzeuge der Flying Bulls, Formel-1-Wagen und Sterneküche im Restaurant Ikarus.",
+    "desc": "Am Salzburger Flughafen zeigt der Hangar-7 historische Flugzeuge der Flying Bulls und Rennwagen in spektakulärer Glas-Stahl-Architektur. Dazu Restaurant Ikarus mit monatlich wechselnden Gastköchen, Bars und Café.",
+    "street": "Wilhelm-Spazier-Straße 7A",
+    "zip": "5020",
+    "town": "Salzburg",
+    "land": "AT",
+    "web": "https://www.hangar-7.com/de/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Öffnungszeiten siehe hangar-7.com"
+    },
+    "contact": {
+     "person": "",
+     "email": "willkommen@hangar-7.com",
+     "phone": "+43 662 2197"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: hangar-7.com. Offen/prüfen: Gruppenführungen/Firmenangebote, Eintritt, Gruppenreservierung Ikarus (online nur bis 10 Pers.)."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flying_Bulls%2C_Hangar_7%2C_Salzburg_04.jpg/1920px-Flying_Bulls%2C_Hangar_7%2C_Salzburg_04.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Flying_Bulls,_Hangar_7,_Salzburg_04.jpg",
+     "by": "Ank Kumar",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Flying Bulls, Hangar 7, Salzburg 04.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Red_Bull_Hangar_7%2C_Salzburg_%28_Ank_Kumar%29_17.jpg/1920px-Red_Bull_Hangar_7%2C_Salzburg_%28_Ank_Kumar%29_17.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Red_Bull_Hangar_7,_Salzburg_(_Ank_Kumar)_17.jpg",
+     "by": "Ank Kumar",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Red Bull Hangar 7, Salzburg ( Ank Kumar) 17.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Red_Bull_racing%2C_Hangar_7%2C_Salzburg_%28_Ank_Kumar%29_01.jpg/1920px-Red_Bull_racing%2C_Hangar_7%2C_Salzburg_%28_Ank_Kumar%29_01.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Red_Bull_racing,_Hangar_7,_Salzburg_(_Ank_Kumar)_01.jpg",
+     "by": "Ank Kumar",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Red Bull racing, Hangar 7, Salzburg ( Ank Kumar) 01.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Genusswerk Innsbruck – Kochworkshop",
+   "lat": 47.2685,
+   "lng": 11.4065,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "teambuilding"
+    ],
+    "setting": "indoor",
+    "leistungen": "Anleitung durch Profiköche\nZutaten, Getränke nach Vereinbarung\nGemeinsames Essen",
+    "minGroup": null,
+    "maxGroup": 15,
+    "stay": 4,
+    "cat": "Kulinarik",
+    "short": "Gemeinsam kochen mit Profiköchen und frischen Tiroler Zutaten.",
+    "desc": "In der Kochwerkstatt unter den Viaduktbögen kochen Teams unter Anleitung von Profis saisonale, regionale oder vegetarische Menüs – auch für Kochanfänger. Danach wird gemeinsam gegessen.",
+    "street": "Ing.-Etzel-Straße 81/82",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.liz.tirol/genuss-werk/teamevents",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@liz.tirol",
+     "phone": "+43 512 575701-601"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Getränke."
+   }
+  },
+  {
+   "name": "Kochschule Viktoria Fahringer Kufstein",
+   "lat": 47.58,
+   "lng": 12.165,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "teambuilding"
+    ],
+    "setting": "indoor",
+    "leistungen": "Kochkurs mit 8–10 Gerichten\nSigniertes Kochbuch",
+    "minGroup": null,
+    "maxGroup": 12,
+    "stay": 4,
+    "cat": "Kulinarik",
+    "short": "Kochen mit der Haubenköchin: Tiroler, Wild, vegan oder französisch.",
+    "desc": "Die Kufsteiner Gourmetköchin kocht mit Teams 8–10 Gerichte, etwa im Kurs „Meine Tiroler Welt“ mit Besuch eines Bio-Demeterhofs. Weitere Gäste können zum Dinner dazukommen.",
+    "street": "Am Rain 16",
+    "zip": "6330",
+    "town": "Kufstein",
+    "land": "AT",
+    "web": "https://viktoriashome.at/kochschule/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Dinner-Gäste/Begleitpersonen 99 € p. P.; Kurspreis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "kochschule@viktoriashome.at",
+     "phone": "+43 660 1212120"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Kurspreis p. P. (aktiv)."
+   }
+  },
+  {
+   "name": "Sauerteigland – Brot selbst backen",
+   "lat": 47.2685,
+   "lng": 11.4065,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "teambuilding"
+    ],
+    "setting": "indoor",
+    "leistungen": "Anleitung durch Bäckermeisterin\nZutaten, Rezept, eigenes Brot",
+    "minGroup": null,
+    "maxGroup": 20,
+    "stay": null,
+    "cat": "Kulinarik",
+    "short": "Mit der Bäckermeisterin Sauerteigbrot backen – Rezept zum Mitnehmen.",
+    "desc": "Bäckermeisterin Kathrin aus Schwaz führt Gruppen Schritt für Schritt durch das Backen mit Sauerteig. Auch Fermentier-Kurse und Wildkräuterwanderungen möglich.",
+    "street": "Pirchanger 2 (Kontakt), Kurse im Genusswerk Innsbruck",
+    "zip": "6130",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://sauerteigland.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "sauerteigland@posteo.at",
+     "phone": "+43 660 1993615"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Kursort (KULA bzw. Genusswerk Innsbruck), Dauer, Preis p. P.."
+   }
+  },
+  {
+   "name": "unbound coffee roasters – Rösterei & Barista",
+   "lat": 47.268,
+   "lng": 11.431,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "teambuilding"
+    ],
+    "setting": "indoor",
+    "leistungen": "Baristakurs\nRöstereiführung\nKaffeeverkostung",
+    "minGroup": null,
+    "maxGroup": 12,
+    "stay": 4,
+    "cat": "Kulinarik",
+    "short": "Baristakurs und Röstereiführung – vom Rohkaffee bis zur Latte Art.",
+    "desc": "Teams bereiten Espresso, Cappuccino und Milchschaum zu und erleben in der Rösterei, wie aus Rohkaffee ein Aromaprofil wird. Mit Verkostung.",
+    "street": "Valiergasse 61",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://unbound.at/collections/kaffee-erlebnisse-baristakurse-roestereifuehrungen",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "sales@unbound.cc",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Telefon."
+   }
+  },
+  {
+   "name": "Schaukäserei Wilder Käser",
+   "lat": 47.5583,
+   "lng": 12.4419,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Schaukäserei und Film\nKäseverkostung",
+    "minGroup": null,
+    "maxGroup": 20,
+    "stay": 2,
+    "cat": "Kulinarik",
+    "short": "Heumilchkäse entstehen sehen – Verkostung im 500 Jahre alten Bauernhaus.",
+    "desc": "Durch Glasscheiben sehen Gruppen in die Produktion, dazu Filme über die Herstellung und eine Käseverkostung im historischen Bauernhaus. Mit Bauernladen.",
+    "street": "Schwendter Straße 76",
+    "zip": "6382",
+    "town": "Kirchdorf in Tirol",
+    "land": "AT",
+    "web": "https://www.wilder-kaeser.at/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "b.widauer@wilder-kaeser.at",
+     "phone": "+43 5352 63666"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Busparkplatz."
+   }
+  },
+  {
+   "name": "Erlebnis-Brennerei Aggstein",
+   "lat": 47.5228,
+   "lng": 12.4239,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung (ca. 45–60 Min.)\nVerkostung mit Gebäck",
+    "minGroup": 10,
+    "maxGroup": 20,
+    "stay": 1,
+    "cat": "Kulinarik",
+    "short": "Schaubrennerei mit 13 Stationen und Verkostung edler Brände.",
+    "desc": "Geführte Tour durch Brennerei, Maischeraum und Holzfasslager mit interaktiven Stationen; zum Abschluss Verkostung ausgewählter Brände. Die Schnaps-Alm führt über 90 regionale Spezialitäten.",
+    "street": "Mauthfeld 2",
+    "zip": "6380",
+    "town": "St. Johann in Tirol",
+    "land": "AT",
+    "web": "https://www.aggstein.co.at/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@aggstein.co.at",
+     "phone": "+43 5352 65500"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P.."
+   }
+  },
+  {
+   "name": "Schaubrennerei Stiegenhaushof",
+   "lat": 47.1975,
+   "lng": 11.859,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung durch die Brennerei\nVerkostung, optional Jause",
+    "minGroup": null,
+    "maxGroup": 30,
+    "stay": null,
+    "cat": "Kulinarik",
+    "short": "Vom Rohstoff zum Edelbrand – mit dem Brennmeister im Zillertal.",
+    "desc": "Der Brennmeister erklärt Destillation und Verarbeitung; danach Verkostung von Bränden, Likören und regionalen Spezialitäten – auf Wunsch mit Jause.",
+    "street": "Dorf 164a",
+    "zip": "6283",
+    "town": "Schwendau",
+    "land": "AT",
+    "web": "https://www.stiegenhaushof.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@stiegenhaushof.at",
+     "phone": "+43 664 1983150"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Dauer (Quelle nennt 5 h – prüfen), Preis p. P.."
+   }
+  },
+  {
+   "name": "Starkenberger Bier-Erlebniswelt",
+   "lat": 47.2667,
+   "lng": 10.7667,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "kulinarik",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung (ca. 1,5 h)\nVerkostung von 6 Bieren",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 2,
+    "cat": "Kulinarik",
+    "short": "Brauereiführung im Schloss Starkenberg mit Verkostung im Rittersaal.",
+    "desc": "Die Bier-Erlebniswelt verbindet Brautradition und Geschichte: Führung durch die Brauerei, danach sechs Biere im mittelalterlichen Rittersaal. Erweiterte Formate mit Gärkeller auf Reservierung.",
+    "street": "Griesegg 1",
+    "zip": "6464",
+    "town": "Tarrenz",
+    "land": "AT",
+    "web": "https://www.starkenberger.at/biermythos.html",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Öffnungszeiten saisonal unterschiedlich"
+    },
+    "contact": {
+     "person": "",
+     "email": "biermythos@starkenberger.at",
+     "phone": "+43 5412 6620119"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P., Gruppengröße."
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Starkenberger_Brewery_%285132050984%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Starkenberger_Brewery_(5132050984).jpg",
+     "by": "Jessica Paterson from Coventry, UK",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Starkenberger Brewery (5132050984).jpg"
+    }
+   ]
+  },
+  {
+   "name": "Kellerei Kaltern – Kellerführung & Verkostung",
+   "lat": 46.4147,
+   "lng": 11.2442,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "wein",
+     "vertrieb"
+    ],
+    "setting": "indoor",
+    "leistungen": "Kellerführung (ca. 1,5 h)\nVerkostung von 5 Weinen\nOption: Sommelier exklusiv, 8 Weine",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1.5,
+    "cat": "Wein",
+    "short": "Kellerführung mit Verkostung von fünf Qualitätsweinen am Kalterer See.",
+    "desc": "Die Kellerei Kaltern bietet ganzjährig Führungen und Verkostungen. Für Gruppen gibt es Kellerführungen mit Verkostung sowie „Rent a Sommelier“ mit acht Weinen.",
+    "street": "Kellereistraße 12",
+    "zip": "39052",
+    "town": "Kaltern an der Weinstraße",
+    "land": "IT",
+    "web": "https://www.kellereikaltern.com/c/fuehrungen-verkostungen/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [
+      {
+       "id": "t1",
+       "typ": "eigen",
+       "label": "Kellerführung + Verkostung p. P.",
+       "preis": 25
+      }
+     ],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Rent a Sommelier: 200 € bis 6 Pers., jede weitere +35 €"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Gruppen auf Anfrage; öffentliche Führung Ostern–Oktober mittwochs 16 Uhr"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@kellereikaltern.com",
+     "phone": "+39 0471 963149"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: kellereikaltern.com. Offen/prüfen: Busparkplatz."
+   }
+  },
+  {
+   "name": "Kellerei Bozen",
+   "lat": 46.492,
+   "lng": 11.315,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "wein"
+    ],
+    "setting": "indoor",
+    "leistungen": "Kellerführung\nVerkostung",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1.5,
+    "cat": "Wein",
+    "short": "Moderne Genossenschaftskellerei mit Führungen – Lagrein und St. Magdalener.",
+    "desc": "Die Kellerei Bozen bietet Führungen durch ihren Neubau am Stadtrand von Bozen mit Verkostung der Bozner Spezialitäten wie Lagrein und St. Magdalener.",
+    "street": "Moritzinger Weg 36",
+    "zip": "39100",
+    "town": "Bozen",
+    "land": "IT",
+    "web": "https://www.kellereibozen.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@kellereibozen.com",
+     "phone": "+39 0471 270909"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: kellereibozen.com (Führungen: visit.kellereibozen.com). Offen/prüfen: Dauer, Preis p. P., Gruppengröße."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Neue_Kellerei_Bozen.jpg/1920px-Neue_Kellerei_Bozen.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Neue_Kellerei_Bozen.jpg",
+     "by": "Daviso2018",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Neue Kellerei Bozen.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Kellerei Tramin",
+   "lat": 46.3437,
+   "lng": 11.2419,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "wein"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung\nVerkostung",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1.5,
+    "cat": "Wein",
+    "short": "Heimat des Gewürztraminers – Kellerei in markanter Architektur.",
+    "desc": "In der Kellerei Tramin können Gruppen die markante Architektur besichtigen, an Führungen teilnehmen und im Verkaufsraum Weine verkosten.",
+    "street": "Weinstraße 144",
+    "zip": "39040",
+    "town": "Tramin",
+    "land": "IT",
+    "web": "https://visit.cantinatramin.it",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": false,
+       "from": "",
+       "to": ""
+      }
+     ],
+     "note": "Verkauf: Apr–Okt Mo–Fr bis 19 Uhr; So geschlossen"
+    },
+    "contact": {
+     "person": "",
+     "email": "shop@cantinatramin.it",
+     "phone": "+39 0471 096634"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: cantinatramin.it. Offen/prüfen: Gruppenführung: Dauer, Preis p. P.."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Tramin_Kellerei_Panorama_PSP.jpg/1920px-Tramin_Kellerei_Panorama_PSP.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Tramin_Kellerei_Panorama_PSP.jpg",
+     "by": "Richard Huber",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Tramin Kellerei Panorama PSP.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tramin_-_Kellerei_-_von_St._Jakob_in_Kastelaz.jpg/1920px-Tramin_-_Kellerei_-_von_St._Jakob_in_Kastelaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Tramin_-_Kellerei_-_von_St._Jakob_in_Kastelaz.jpg",
+     "by": "HaSt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Tramin - Kellerei - von St. Jakob in Kastelaz.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Kellerei Terlan",
+   "lat": 46.531,
+   "lng": 11.247,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "wein"
+    ],
+    "setting": "indoor",
+    "leistungen": "Führung und Verkostung (nach Anfrage)",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1.5,
+    "cat": "Wein",
+    "short": "Berühmt für langlebige Weißweine – Kellerei zwischen Bozen und Meran.",
+    "desc": "Die Kellerei Terlan ist bekannt für ihre lagerfähigen Weißburgunder und Sauvignons. Führungen und Verkostungen für Gruppen nach Anfrage.",
+    "street": "Silberleitenweg 7",
+    "zip": "39018",
+    "town": "Terlan",
+    "land": "IT",
+    "web": "https://www.cantina-terlano.com/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@cantina-terlano.com",
+     "phone": "+39 0471 257135"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: cantina-terlano.com. Offen/prüfen: Führungsangebot, Preis p. P., Gruppengröße."
+   }
+  },
+  {
+   "name": "Klosterkellerei Muri-Gries Bozen",
+   "lat": 46.501,
+   "lng": 11.338,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "wein"
+    ],
+    "setting": "indoor",
+    "leistungen": "Vinothek, Verkostung nach Anfrage",
+    "minGroup": null,
+    "maxGroup": null,
+    "stay": 1,
+    "cat": "Wein",
+    "short": "Benediktinerkloster mit Weinkellerei – Lagrein aus Gries.",
+    "desc": "Die Benediktinerabtei Muri-Gries im Bozner Stadtteil Gries keltert seit Jahrhunderten Wein, bekannt vor allem für Lagrein. Vinothek Mo–Fr geöffnet; Gruppen nach Anfrage.",
+    "street": "Grieser Platz 21",
+    "zip": "39100",
+    "town": "Bozen",
+    "land": "IT",
+    "web": "https://www.muri-gries.com/de/klosterkellerei",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": false,
+       "from": "",
+       "to": ""
+      },
+      {
+       "open": false,
+       "from": "",
+       "to": ""
+      }
+     ],
+     "note": "Vinothek Mo–Fr 8–12 und 14–18 Uhr, Sa (Mai–Dez) 9–12:30"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@muri-gries.com",
+     "phone": "+39 0471 282287"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: muri-gries.com. Offen/prüfen: Führung für Gruppen möglich? Preis."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kloster_Muri-Gries_-_Innenhof.JPG/1920px-Kloster_Muri-Gries_-_Innenhof.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Kloster_Muri-Gries_-_Innenhof.JPG",
+     "by": "Vollmond11",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Kloster Muri-Gries - Innenhof.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Tiroler Abend bei Familie Gundolf",
+   "lat": 47.2712,
+   "lng": 11.4027,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "kulinarik"
+    ],
+    "setting": "indoor",
+    "leistungen": "Show mit Volksmusik und Tanz\nOptional 3-Gang-Menü\nExklusive Saalmiete möglich",
+    "minGroup": null,
+    "maxGroup": 500,
+    "stay": 2.5,
+    "cat": "Feiern & Events",
+    "short": "Volksmusik, Schuhplattler und Tiroler Menü in der „größten Stube Tirols“.",
+    "desc": "Seit rund 60 Jahren zeigt Familie Gundolf Volksmusik, Tanz, Schuhplattler und Gesang. Firmen können den Alpensaal exklusiv mieten, mit oder ohne traditionelles Drei-Gang-Menü.",
+    "street": "Kapuzinergasse 11",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.tirolerabend.info",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@tirolerabend.info",
+     "phone": "+43 512 263263"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preis p. P. (Show/Menü), Busvorfahrt."
+   }
+  },
+  {
+   "name": "Hüttenabend mit element3",
+   "lat": 47.4467,
+   "lng": 12.3922,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "vertrieb"
+    ],
+    "setting": "beides",
+    "leistungen": "Location, Kulinarik, Musik\nRahmenprogramm, Transfers vor Ort",
+    "minGroup": null,
+    "maxGroup": 70,
+    "stay": null,
+    "cat": "Feiern & Events",
+    "short": "Fackelwanderung, Kamin, Tiroler Küche und Musik auf einer Berghütte.",
+    "desc": "Die Kitzbüheler Agentur organisiert Hüttenabende auf ausgewählten Tiroler Berghütten – mit Transfers, Kulinarik, Musik und Rahmenprogramm wie Fackelwanderung. Ein lockerer Ausklang für Seminare und Incentives.",
+    "street": "Klostergasse 8",
+    "zip": "6370",
+    "town": "Kitzbühel",
+    "land": "AT",
+    "web": "https://element3-events.at/incentives-tirol/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "event@element3.at",
+     "phone": "+43 664 1547023"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol; Agentur element3 EVENTS. Offen/prüfen: Hütte/Ort, Preis p. P.."
+   }
+  },
+  {
+   "name": "Casino Innsbruck – Firmenabend",
+   "lat": 47.2633,
+   "lng": 11.4,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "vertrieb"
+    ],
+    "setting": "indoor",
+    "leistungen": "Veranstaltungsraum mit Technik\nRestaurant und Bar",
+    "minGroup": null,
+    "maxGroup": 200,
+    "stay": null,
+    "cat": "Feiern & Events",
+    "short": "Firmenjubiläum oder Incentive-Abend mit Spiel, Dinner und Bar.",
+    "desc": "Das Casino im Zentrum von Innsbruck bietet einen Veranstaltungsraum für bis zu 200 Personen, Restaurant und Bar – für Networking, Firmenjubiläen und Incentive-Abende, gerne mit Spieleinführung.",
+    "street": "Salurner Straße 15",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.casinos.at/casinos/innsbruck",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "innsbruck@casinos.at",
+     "phone": "+43 512 587040102"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Packages/Preis p. P., Mindestalter, Busvorfahrt."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/CasinoInnsbruck.JPG/1920px-CasinoInnsbruck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:CasinoInnsbruck.JPG",
+     "by": "böhringer friedrich",
+     "lic": "CC BY-SA 2.5",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+     "title": "CasinoInnsbruck.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Innsbruck%2C_Kasino%2C_5.jpeg/1920px-Innsbruck%2C_Kasino%2C_5.jpeg",
+     "src": "https://commons.wikimedia.org/wiki/File:Innsbruck,_Kasino,_5.jpeg",
+     "by": "Renardo la vulpo",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Innsbruck, Kasino, 5.jpeg"
+    }
+   ]
+  },
+  {
+   "name": "Eventcenter Villa Blanka",
+   "lat": 47.276,
+   "lng": 11.3978,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "9 Veranstaltungsräume, Garten, Terrasse\nCatering im Haus\nTiefgarage",
+    "minGroup": null,
+    "maxGroup": 332,
+    "stay": null,
+    "cat": "Feiern & Events",
+    "short": "Galadinner, Tagung oder Sommerfest mit Blick über Innsbruck.",
+    "desc": "Neun Räume, Garten und Terrasse am Hang über der Innsbrucker Altstadt: für Tagungen, Firmenfeiern und Galadinner bis 250 Personen, mit Catering im Haus. Ausgezeichnet mit dem Österreichischen Umweltzeichen.",
+    "street": "Weiherburggasse 8",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.villablanka.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "sales@villablanka.com",
+     "phone": "+43 512 9030030"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preise, Busvorfahrt (Hanglage)."
+   }
+  },
+  {
+   "name": "MS Achensee – Schiff exklusiv",
+   "lat": 47.4364,
+   "lng": 11.6958,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "Exklusive Schiffsmiete\nBordküche, Terrasse\nTagungsraum",
+    "minGroup": null,
+    "maxGroup": 170,
+    "stay": null,
+    "cat": "Feiern & Events",
+    "short": "Dinner, Produktpräsentation oder Tagung auf Tirols größtem See.",
+    "desc": "Das Schiff MS Achensee ist exklusiv buchbar – mit Tagungsraum, Bordküche und Terrasse vor Bergpanorama. Für Dinner-Events, Produktlaunches und Incentives.",
+    "street": "Seepromenade 23",
+    "zip": "6213",
+    "town": "Pertisau",
+    "land": "AT",
+    "web": "https://achenseeschifffahrt.at/schifffahrt/charterschifffahrt/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "maria.chelucci@achenseeschifffahrt.at",
+     "phone": "+43 664 6194854"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Charterpreis, Saison."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/MS_Achensee.jpg/1920px-MS_Achensee.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:MS_Achensee.jpg",
+     "by": "The wub",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "MS Achensee.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Die Bäckerei – Kulturbackstube",
+   "lat": 47.2665,
+   "lng": 11.4085,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "feiern",
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "Halle bis 200 Personen\nHybrid-Technik, Catering\nTerrasse",
+    "minGroup": null,
+    "maxGroup": 200,
+    "stay": null,
+    "cat": "Feiern & Events",
+    "short": "Industrie-Charme einer alten Bäckerei: Feier, Workshop oder Konferenz.",
+    "desc": "Die ehemalige Großbäckerei ist heute Kultur- und Begegnungsort. Die Halle fasst bis zu 200 Personen, dazu Café und Terrasse, Hybrid-Technik und Catering im Haus.",
+    "street": "Dreiheiligenstraße 21a",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.diebaeckerei.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "raumbuchen@diebaeckerei.at",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Raummiete, Telefon."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Dreiheiligenstra%C3%9Fe_21a_%28IMG_0769%29.jpg/1920px-Dreiheiligenstra%C3%9Fe_21a_%28IMG_0769%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Dreiheiligenstra%C3%9Fe_21a_(IMG_0769).jpg",
+     "by": "Simon Legner (User:simon04)",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Dreiheiligenstra%C3%9Fe 21a (IMG 0769).jpg"
+    }
+   ]
+  },
+  {
+   "name": "Congress Innsbruck",
+   "lat": 47.27,
+   "lng": 11.3955,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "13 Veranstaltungsräume\nTechnik, Catering-Partner\nTiefgarage",
+    "minGroup": null,
+    "maxGroup": 1500,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "13 Säle für bis zu 3.000 Personen – mitten in Innsbruck.",
+    "desc": "Das Kongresshaus an der Altstadt verteilt 13 Säle und Foyers auf vier Ebenen; Hauptraum ist die historische Dogana. Saal Tirol fasst 1.500 Personen.",
+    "street": "Rennweg 3",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.cmi.at/congresspark-innsbruck",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "sales@cmi.at",
+     "phone": "+43 512 59361192"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busvorfahrt/Busparken (Altstadt)."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Congress_Innsbruck_2023-09-26_01.jpg/1920px-Congress_Innsbruck_2023-09-26_01.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Congress_Innsbruck_2023-09-26_01.jpg",
+     "by": "Leonhard Lenz",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Congress Innsbruck 2023-09-26 01.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Congress-Innsbruck-Eingang.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Congress-Innsbruck-Eingang.jpg",
+     "by": "Hafelekar",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Congress-Innsbruck-Eingang.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Congress Centrum Alpbach",
+   "lat": 47.3986,
+   "lng": 11.9433,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "10 Veranstaltungsräume\nLED-Wall im Plenarsaal",
+    "minGroup": null,
+    "maxGroup": 850,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "Kongresshaus im Bergdorf – mit Gründach als Kuhweide.",
+    "desc": "Das Haus des Europäischen Forums Alpbach liegt im Ortszentrum, nachhaltig zertifiziert, mit 10 Räumen und 100 m² LED-Wall im Plenarsaal (850 Personen).",
+    "street": "Nr. 246",
+    "zip": "6235",
+    "town": "Alpbach",
+    "land": "AT",
+    "web": "https://www.congressalpbach.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@alpbach.at",
+     "phone": "+43 5336 600100"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busparkplatz (nur Tiefgarage Pkw genannt)."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Congress_Centrum_Alpbach_1.jpg/1920px-Congress_Centrum_Alpbach_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Congress_Centrum_Alpbach_1.jpg",
+     "by": "The wub",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Congress Centrum Alpbach 1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Congress_Centrum_Alpbach_2.jpg/1920px-Congress_Centrum_Alpbach_2.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Congress_Centrum_Alpbach_2.jpg",
+     "by": "The wub",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Congress Centrum Alpbach 2.jpg"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Congress_Centre_Alpbach_1.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Congress_Centre_Alpbach_1.JPG",
+     "by": "Zátonyi Sándor (ifj.) Fizped",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Congress Centre Alpbach 1.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Europahaus Mayrhofen – Congress Zillertal",
+   "lat": 47.164,
+   "lng": 11.864,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "7 Veranstaltungsräume\nCatering im Haus\nKellertheater",
+    "minGroup": null,
+    "maxGroup": 660,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "Eines der größten Kongress- und Messezentren Tirols, im Zillertal.",
+    "desc": "7 Veranstaltungsräume, Plenarsaal Europa XL für 660 Personen, Kellertheater und Catering im Haus. Barrierefrei und mit dem Österreichischen Umweltzeichen.",
+    "street": "Dursterstraße 225",
+    "zip": "6290",
+    "town": "Mayrhofen",
+    "land": "AT",
+    "web": "https://www.europahaus.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@europahaus.at",
+     "phone": "+43 5285 6750"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busparkplatz."
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mayrhofen-Europahaus-2010.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Mayrhofen-Europahaus-2010.jpg",
+     "by": "Hafelekar",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Mayrhofen-Europahaus-2010.jpg"
+    }
+   ]
+  },
+  {
+   "name": "congresspark igls",
+   "lat": 47.2306,
+   "lng": 11.4103,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "4 Räume, Terrasse, Kurpark\n80 Gratis-Parkplätze",
+    "minGroup": null,
+    "maxGroup": 300,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "Gläserner Pavillon im Kurpark von Igls – Tagung und Sommerfest.",
+    "desc": "Vier Räume auf einer Ebene mit Panoramablick, überdachter Terrasse und Zugang zum Kurpark; bis 300 Personen im Saal, Sommerfeste bis 520 Personen. Exklusiv buchbar.",
+    "street": "Eugenpromenade 2",
+    "zip": "6080",
+    "town": "Igls",
+    "land": "AT",
+    "web": "https://www.cmi.at/de/congresspark-igls",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "sales@cmi.at",
+     "phone": "+43 512 59361192"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busparkplatz."
+   }
+  },
+  {
+   "name": "Gurgl Carat",
+   "lat": 46.8696,
+   "lng": 11.0275,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung"
+    ],
+    "setting": "indoor",
+    "leistungen": "4 Veranstaltungsräume\nGroße Projektionsfläche",
+    "minGroup": null,
+    "maxGroup": 500,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "Kongresshaus auf 1.930 m in Diamantform.",
+    "desc": "Das Gurgl Carat gilt als höchstgelegenes Kongressgebäude Europas: diamantartige Architektur, 100 m² Projektionsfläche und Saal für 500 Personen. Nachhaltig zertifiziert.",
+    "street": "Gurglerstraße 118",
+    "zip": "6456",
+    "town": "Obergurgl",
+    "land": "AT",
+    "web": "https://www.gurgl-carat.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@gurgl-carat.com",
+     "phone": "+43 5720 0150"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busparkplatz, Wintersperre der Straße?."
+   }
+  },
+  {
+   "name": "Arlberg WellCom St. Anton",
+   "lat": 47.129,
+   "lng": 10.268,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung",
+     "feiern"
+    ],
+    "setting": "indoor",
+    "leistungen": "16 Veranstaltungsräume\nHallen für Präsentationen",
+    "minGroup": null,
+    "maxGroup": 1950,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "16 Räume bis 1.950 Personen – auch für Fahrzeugpräsentationen.",
+    "desc": "Flexibles Veranstaltungszentrum mit großen Hallen, geeignet für Kongresse, Produkt- und Fahrzeugpräsentationen; kombinierbar mit Museum St. Anton und WM-Zielstadion.",
+    "street": "Hannes-Schneider-Weg 11",
+    "zip": "6580",
+    "town": "St. Anton am Arlberg",
+    "land": "AT",
+    "web": "https://www.arlberg-wellcom.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "mice@stantonamarlberg.com",
+     "phone": "+43 5446 226954"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Busparkplatz (Parken im Winter 10 €/Tag)."
+   }
+  },
+  {
+   "name": "Seminarhof Tratzberg",
+   "lat": 47.416,
+   "lng": 11.747,
+   "data": {
+    "kind": "incentive",
+    "themes": [
+     "tagung",
+     "teambuilding"
+    ],
+    "setting": "indoor",
+    "leistungen": "3 Seminarräume\n16 Zimmer\nSchloss Tratzberg als Rahmenprogramm",
+    "minGroup": null,
+    "maxGroup": 80,
+    "stay": null,
+    "cat": "Kongress & Tagung",
+    "short": "Feng-Shui-Seminarhaus mit Bergblick, nahe Schloss Tratzberg – 15 Min. von Schwaz.",
+    "desc": "Drei lichtdurchflutete Seminarräume bis 80 Personen, 16 Zimmer und das Renaissanceschloss Tratzberg nebenan als Kulturprogramm.",
+    "street": "Tratzberg 4",
+    "zip": "6200",
+    "town": "Jenbach",
+    "land": "AT",
+    "web": "https://www.seminarhof-tratzberg.at/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preis auf Anfrage"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@seminarhof-tratzberg.at",
+     "phone": "+43 5242 63566"
+    },
+    "intern": "Öffentlich recherchiert am 07.11.2026, Quelle: convention.tirol. Offen/prüfen: Preise, Telefonnummer prüfen (Quelle: +43 524 263566)."
+   }
+  }
+ ],
+ "fotos": "Fotos: Wikimedia Commons, freie Lizenzen. Bildnachweis wird am Foto angezeigt. Ohne passendes freies Foto: kein Bild (offizielle Fotos beim Anbieter anfragen oder KI-Bild mit Vermerk)."
+}

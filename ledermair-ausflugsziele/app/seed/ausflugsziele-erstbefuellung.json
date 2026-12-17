@@ -1,0 +1,5305 @@
+{
+ "version": 2,
+ "stand": "2026-11-06",
+ "hinweis": "Öffentlich recherchiert. Alle Einträge werden als 'wartet auf Freigabe' importiert. Preise und Zeiten vor Freigabe mit dem Ausflugsziel abstimmen.",
+ "partners": [
+  {
+   "name": "Swarovski Kristallwelten",
+   "lat": 47.2946,
+   "lng": 11.6004,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Wunderkammern, Riese und Garten – Tirols bekanntestes Ausflugsziel.",
+    "desc": "Die Wunderkammern unter dem grünen Riesen zeigen Kunst rund um den Kristall. Dazu gehören ein großer Garten mit Kristallwolke, Spielturm, Restaurant und Shop.",
+    "street": "Kristallweltenstraße 1",
+    "zip": "6112",
+    "town": "Wattens",
+    "land": "AT",
+    "web": "https://kristallwelten.swarovski.com",
+    "video": "",
+    "busParking": true,
+    "parkFee": 0,
+    "parkNote": "Kostenlose Parkplätze für Reisebusse",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 27,
+     "child": 9,
+     "childAge": "6–17 Jahre, unter 6 frei",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": 25,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Gruppenticket nur online (23 €). Reiseleiter und Busfahrer frei, Kaffeegutschein für Busfahrer."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "19:00"
+      }
+     ],
+     "note": "Letzter Einlass 18:00"
+    },
+    "contact": {
+     "person": "",
+     "email": "reservations.kristallwelten@swarovski.com",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: kristallwelten.swarovski.com (Tickets, B2B-Angebote). Offen/prüfen: Seniorenpreis"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Wattens_-_Swarovski_Kristallwelten.jpg/1920px-Wattens_-_Swarovski_Kristallwelten.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Wattens_-_Swarovski_Kristallwelten.jpg",
+     "by": "Marek Śliwecki",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Wattens - Swarovski Kristallwelten.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Swarovski_Kristallwelten_01_Park.JPG/1920px-Swarovski_Kristallwelten_01_Park.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_01_Park.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 01 Park.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Swarovski_Kristallwelten_20_Kristalldom.JPG/1920px-Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 20 Kristalldom.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Alpenzoo Innsbruck",
+   "lat": 47.281,
+   "lng": 11.3995,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Europas höchstgelegener Zoo mit rund 150 Tierarten der Alpen.",
+    "desc": "Steinbock, Bär, Wolf und Bartgeier: Der Alpenzoo zeigt die Tierwelt der Alpen am Hang über Innsbruck. Gut kombinierbar mit Hungerburg und Nordkette.",
+    "street": "Weiherburggasse 37a",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://alpenzoo.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 16,
+     "child": 9,
+     "childAge": "6–17 Jahre, 4–5 Jahre 4 €",
+     "senior": 13,
+     "groupMin": 10,
+     "groupPrice": 15,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Gruppenpreis Kinder 8 €, Pensionisten 12 €. Reiseleiter und Busfahrer mit Gruppe frei."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Sommerzeit 9–18 Uhr, Winterzeit 9–17 Uhr, täglich inkl. Feiertage"
+    },
+    "contact": {
+     "person": "",
+     "email": "office@alpenzoo.at",
+     "phone": "+43 512 292323"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: alpenzoo.at/ticket. Offen/prüfen: Busparkplatz/Zufahrt für Reisebusse"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg/1920px-Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg",
+     "by": "Wilfredor",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Gypaetus barbatus in Alpenzoo Innsbruck.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Canis_lupus_lupus_in_Alpenzoo%2C_Innsbruck.jpg/1920px-Canis_lupus_lupus_in_Alpenzoo%2C_Innsbruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Canis_lupus_lupus_in_Alpenzoo,_Innsbruck.jpg",
+     "by": "Wilfredor",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Canis lupus lupus in Alpenzoo, Innsbruck.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Eingangsbereich_Alpenzoo_Innsbruck.jpg/1920px-Eingangsbereich_Alpenzoo_Innsbruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Eingangsbereich_Alpenzoo_Innsbruck.jpg",
+     "by": "Alpenzoo1000",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Eingangsbereich Alpenzoo Innsbruck.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Ambras",
+   "lat": 47.2564,
+   "lng": 11.4343,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Renaissanceschloss mit Kunst- und Wunderkammer und Schlosspark.",
+    "desc": "Erzherzog Ferdinand II. ließ hier eine der ältesten Museumssammlungen der Welt anlegen: Rüstkammern, Kunst- und Wunderkammer, Spanischer Saal und großer Park.",
+    "street": "Schlossstraße 20",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.schlossambras-innsbruck.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 16,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Online-Ticket 12 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Dezember bis Oktober",
+       "from": "12-01",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Im November geschlossen"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@schlossambras-innsbruck.at",
+     "phone": "+43 1 525 24 4802"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: schlossambras-innsbruck.at. Offen/prüfen: Kinder-/Gruppenpreise, Freiplätze, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ambras_Castle_03.jpg/1920px-Ambras_Castle_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Ambras_Castle_03.jpg",
+     "by": "Wilfredor",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Ambras Castle 03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Spanish_Hall_of_Ambras_Castle%2C_Innsbruck_%28inside%29-2024-02-06.jpg/1920px-Spanish_Hall_of_Ambras_Castle%2C_Innsbruck_%28inside%29-2024-02-06.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Spanish_Hall_of_Ambras_Castle,_Innsbruck_(inside)-2024-02-06.jpg",
+     "by": "Wilfredor",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Spanish Hall of Ambras Castle, Innsbruck (inside)-2024-02-06.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Schloss_Ambras_Park_und_Garten_10.jpg/1920px-Schloss_Ambras_Park_und_Garten_10.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Ambras_Park_und_Garten_10.jpg",
+     "by": "Burkhard Mücke",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Ambras Park und Garten 10.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Bergisel Sprungschanze",
+   "lat": 47.2488,
+   "lng": 11.3991,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Die Sprungschanze von Zaha Hadid mit Panoramaturm über Innsbruck.",
+    "desc": "Schrägaufzug zum Turm mit Panorama-Café auf 250 m Höhe über der Stadt. Kombination mit dem Tirol Panorama möglich.",
+    "street": "Bergiselweg 3",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.bergisel.info",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": 12,
+     "child": 6.5,
+     "childAge": "6–14 Jahre, unter 6 frei",
+     "senior": 11,
+     "groupMin": 10,
+     "groupPrice": 11,
+     "freePer": 20,
+     "driverFree": true,
+     "priceNote": "1 Reiseleiter oder Fahrer frei je Gruppe ab 20 Personen. Kombi mit Tirol Panorama 16 €."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Juni–Oktober täglich 9–18 Uhr; November–Mai 9–17 Uhr, dienstags geschlossen"
+    },
+    "contact": {
+     "person": "",
+     "email": "office@bergisel.info",
+     "phone": "+43 512 589259"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: bergisel.info/at/preise.php. Offen/prüfen: Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sprungschanze_am_Bergisel_04.jpg/1920px-Sprungschanze_am_Bergisel_04.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Sprungschanze_am_Bergisel_04.jpg",
+     "by": "IngolfBLN",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Sprungschanze am Bergisel 04.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Nordkette – Innsbruck bis Hafelekar",
+   "lat": 47.269,
+   "lng": 11.3958,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Von der Altstadt in 20 Minuten auf 2.256 m – Top of Innsbruck.",
+    "desc": "Hungerburgbahn und Seilbahnen bringen Gruppen vom Congress in der Altstadt über die Seegrube zum Hafelekar mit Blick über Inntal und Karwendel.",
+    "street": "Rennweg 3",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://nordkette.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": 59,
+     "child": 35.4,
+     "childAge": "Jahrgang 2011–2020, bis 6 Jahre frei",
+     "senior": 54.3,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Seegrube retour 53,10 €. Gruppenpreise auf Anfrage."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      }
+     ],
+     "note": "Revision 2.–19. November; Betriebszeiten saisonal prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@nordkette.com",
+     "phone": "+43 512 293344"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: nordkette.com/service/tarife. Offen/prüfen: Gruppenpreise, Freiplätze, Busparkplatz, genaue Betriebszeiten"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Hafelekarspitze_seen_from_Gleirschj%C3%B6chlsteig_Innsbruck_2023-09-25_01.jpg/1920px-Hafelekarspitze_seen_from_Gleirschj%C3%B6chlsteig_Innsbruck_2023-09-25_01.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hafelekarspitze_seen_from_Gleirschj%C3%B6chlsteig_Innsbruck_2023-09-25_01.jpg",
+     "by": "Leonhard Lenz",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Hafelekarspitze seen from Gleirschjöchlsteig Innsbruck 2023-09-25 01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hafelekarspitze_-_Flickr_-_mendhak.jpg/1920px-Hafelekarspitze_-_Flickr_-_mendhak.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hafelekarspitze_-_Flickr_-_mendhak.jpg",
+     "by": "mendhak",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Hafelekarspitze - Flickr - mendhak.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Hafelekar_vm02.jpg/1920px-Hafelekar_vm02.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hafelekar_vm02.jpg",
+     "by": "Veitmueller",
+     "lic": "CC BY-SA 2.5",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+     "title": "Hafelekar vm02.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Silberbergwerk Schwaz",
+   "lat": 47.3484,
+   "lng": 11.7212,
+   "data": {
+    "cat": "Führung & Erlebnis",
+    "short": "Mit der Grubenbahn 800 m in den Berg – Bergbaugeschichte zum Anfassen.",
+    "desc": "Führung durch das historische Silberbergwerk, das Schwaz im Mittelalter reich machte. Die Tour dauert etwa 90 Minuten.",
+    "street": "Alte Landstraße 3a",
+    "zip": "6130",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://www.silberbergwerk.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 23,
+     "child": 15,
+     "childAge": "5–14 Jahre, bis 4 Jahre frei",
+     "senior": 20,
+     "groupMin": 20,
+     "groupPrice": 20,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Gruppe Kinder 12 €, Jugend 16 €. Reiseleiter und Fahrer frei. Gruppen bitte reservieren."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Führungen alle 20–120 Minuten je nach Saison"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@silberbergwerk.at",
+     "phone": "+43 5242 72372"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: silberbergwerk.at/preise. Offen/prüfen: Öffnungszeiten, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Silver_mine_Schwaz.jpg/1920px-Silver_mine_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Silver_mine_Schwaz.jpg",
+     "by": "Philipp Steidl",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Silver mine Schwaz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/L05_691_Silberbergwerk_Schwaz.jpg/1920px-L05_691_Silberbergwerk_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:L05_691_Silberbergwerk_Schwaz.jpg",
+     "by": "Falk2",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "L05 691 Silberbergwerk Schwaz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg/1920px-Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg",
+     "by": "Martin from Tyrol",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Gesperrter Tunnel im Silberbergwerk Schwaz.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Tratzberg",
+   "lat": 47.3796,
+   "lng": 11.748,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Prachtvolles Renaissanceschloss mit Habsburger-Stammbaum und Audioguide.",
+    "desc": "Führung mit Audioguide durch Jagdschloss Kaiser Maximilians I.; für Busgruppen gibt es eigene Programme, auf Wunsch mit Weinempfang.",
+    "street": "Tratzberg 1",
+    "zip": "6200",
+    "town": "Jenbach",
+    "land": "AT",
+    "web": "https://www.schloss-tratzberg.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Kombitickets mit Silberbergwerk, Museum Tiroler Bauernhöfe und Achensee-Schifffahrt."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "16:00"
+      }
+     ],
+     "note": "Saison und Führungszeiten prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@schloss-tratzberg.at",
+     "phone": "+43 5242 63566"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: schloss-tratzberg.at. Offen/prüfen: Preise, Saison, Öffnungszeiten, Busparkplatz (Bummelzug)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Schloss_Tratzberg_012.jpg/1920px-Schloss_Tratzberg_012.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_012.jpg",
+     "by": "Wolkenkratzer",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg 012.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schloss_Tratzberg_by_TheTokl_46.jpg/1920px-Schloss_Tratzberg_by_TheTokl_46.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_by_TheTokl_46.jpg",
+     "by": "TheTokl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg by TheTokl 46.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Schloss_Tratzberg_by_TheTokl_43.jpg/1920px-Schloss_Tratzberg_by_TheTokl_43.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_by_TheTokl_43.jpg",
+     "by": "TheTokl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg by TheTokl 43.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Festung Kufstein",
+   "lat": 47.5833,
+   "lng": 12.1681,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Mittelalterliche Festung hoch über dem Inn mit Heldenorgel.",
+    "desc": "Die Festung mit Kaiserturm, Museen und der größten Freiorgel der Welt, die täglich zu Mittag erklingt. Auffahrt mit dem Panoramabahn-Lift.",
+    "street": "",
+    "zip": "6330",
+    "town": "Kufstein",
+    "land": "AT",
+    "web": "https://www.festung.kufstein.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "Bushaltepunkt mit der Festung abklären",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 14,
+     "child": 8,
+     "childAge": "6–17 Jahre, bis 5 Jahre frei",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": 12.5,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Schulgruppen 5,50 € je Schüler."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Sommer (ca. 20.3.–2.11.) 9–18 Uhr; Winter 10–17 Uhr; letzter Einlass 1 h vor Schluss"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@festung.kufstein.at",
+     "phone": "+43 5372 66525"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: festung.kufstein.at. Offen/prüfen: Adresse Eingang, Busparkplatz, Freiplätze"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Festung_Kufstein_Frontansicht_2_2023.jpg/1920px-Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "by": "Jebediah Wilkinson",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Festung Kufstein Frontansicht 2 2023.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Festung_Kufstein02.JPG/1920px-Festung_Kufstein02.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein02.JPG",
+     "by": "Dnalor 01",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Festung Kufstein02.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Festung_kufstein_sk.jpg/1920px-Festung_kufstein_sk.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_kufstein_sk.jpg",
+     "by": "Simon Koopmann",
+     "lic": "CC BY-SA 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "title": "Festung kufstein sk.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Hofburg Innsbruck",
+   "lat": 47.2688,
+   "lng": 11.3946,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Kaiserliche Residenz im Herzen der Altstadt.",
+    "desc": "Prunkräume aus der Zeit Maria Theresias im Zentrum von Innsbruck, nur wenige Schritte vom Goldenen Dachl.",
+    "street": "Rennweg 1",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.burghauptmannschaft.at/Betriebe/Hofburg-Innsbruck.html",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: burghauptmannschaft.at. Offen/prüfen: Preise, Öffnungszeiten, Gruppen, Kontakt"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hofburg_Innsbruck_2023-09-26_02.jpg/1920px-Hofburg_Innsbruck_2023-09-26_02.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hofburg_Innsbruck_2023-09-26_02.jpg",
+     "by": "Leonhard Lenz",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Hofburg Innsbruck 2023-09-26 02.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Innsbruck_Hofburg-20130528-RM-144031.jpg/1920px-Innsbruck_Hofburg-20130528-RM-144031.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Innsbruck_Hofburg-20130528-RM-144031.jpg",
+     "by": "Reinhold Möller Ermell",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Innsbruck Hofburg-20130528-RM-144031.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hofburg_Innsbruck_2023-09-26_03.jpg/1920px-Hofburg_Innsbruck_2023-09-26_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hofburg_Innsbruck_2023-09-26_03.jpg",
+     "by": "Leonhard Lenz",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Hofburg Innsbruck 2023-09-26 03.jpg"
+    }
+   ]
+  },
+  {
+   "name": "DAS TIROL PANORAMA mit Kaiserjägermuseum",
+   "lat": 47.2496,
+   "lng": 11.3986,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Das Riesenrundgemälde der Tiroler Freiheitskämpfe von 1809.",
+    "desc": "Das 1.000 m² große Riesenrundgemälde und das Kaiserjägermuseum am Bergisel. Gut kombinierbar mit der Sprungschanze.",
+    "street": "Bergisel 1–2",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.tiroler-landesmuseen.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 9,
+     "child": 0,
+     "childAge": "unter 19 Jahren frei",
+     "senior": 7,
+     "groupMin": 10,
+     "groupPrice": 7,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Kombiticket aller Landesmuseen 14 € / 11 €. Busfahrer und Reisebegleitung frei."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": false,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Mittwoch bis Montag, letzter Einlass 16:30"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: tiroler-landesmuseen.at/besuch/preise. Offen/prüfen: Hausnummer, Busparkplatz, Gruppenkontakt"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tirol_Panorama_35.jpg/1920px-Tirol_Panorama_35.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Tirol_Panorama_35.jpg",
+     "by": "Burkhard Mücke",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Tirol Panorama 35.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Innsbruck-Panorama-Rotunde-Riesenrundgemaelde-07ESD.jpg/1920px-Innsbruck-Panorama-Rotunde-Riesenrundgemaelde-07ESD.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Innsbruck-Panorama-Rotunde-Riesenrundgemaelde-07ESD.jpg",
+     "by": "Rikki Mitterer",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Innsbruck-Panorama-Rotunde-Riesenrundgemaelde-07ESD.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Innsbruck-Berg_Isel-Tirol_Panorama_%28museum%29-03ASD.jpg/1920px-Innsbruck-Berg_Isel-Tirol_Panorama_%28museum%29-03ASD.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Innsbruck-Berg_Isel-Tirol_Panorama_(museum)-03ASD.jpg",
+     "by": "Asurnipal",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Innsbruck-Berg Isel-Tirol Panorama (museum)-03ASD.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Tiroler Volkskunstmuseum & Hofkirche",
+   "lat": 47.269,
+   "lng": 11.3956,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Tiroler Stuben, Trachten und die Hofkirche mit den „Schwarzen Mandern“.",
+    "desc": "Volkskunst aus Tirol und gleich daneben die Hofkirche mit dem Grabmal Kaiser Maximilians I. und seinen 28 Bronzefiguren.",
+    "street": "Universitätsstraße 2",
+    "zip": "6020",
+    "town": "Innsbruck",
+    "land": "AT",
+    "web": "https://www.tiroler-landesmuseen.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": 9,
+     "child": 0,
+     "childAge": "unter 19 Jahren frei",
+     "senior": 7,
+     "groupMin": 10,
+     "groupPrice": 7,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Einzelticket gilt auch für Hofkirche und Zeughaus. Busfahrer und Reisebegleitung frei."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Letzter Einlass 16:30"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: tiroler-landesmuseen.at/besuch/preise. Offen/prüfen: Busparkplatz, Gruppenkontakt"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hofkirche_Innsbruck_1.jpg/1920px-Hofkirche_Innsbruck_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hofkirche_Innsbruck_1.jpg",
+     "by": "Bede735c",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Hofkirche Innsbruck 1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Interior_of_Hofkirche_Innsbruck_4.jpg/1920px-Interior_of_Hofkirche_Innsbruck_4.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Interior_of_Hofkirche_Innsbruck_4.jpg",
+     "by": "Karmakolle",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Interior of Hofkirche Innsbruck 4.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Münze Hall – Burg Hasegg",
+   "lat": 47.2799,
+   "lng": 11.506,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Wo der Taler erfunden wurde – Münzprägung zum Mitmachen.",
+    "desc": "Museum der Münzprägung in der Burg Hasegg mit Prägevorführung und Münzerturm über der Haller Altstadt.",
+    "street": "Burg Hasegg 6",
+    "zip": "6060",
+    "town": "Hall in Tirol",
+    "land": "AT",
+    "web": "https://www.muenze-hall.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": 9.5,
+     "child": 6.5,
+     "childAge": "6–16 Jahre",
+     "senior": 7.5,
+     "groupMin": 15,
+     "groupPrice": 7.5,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Kombi mit Münzerturm 13 € (Gruppe 9,50 €). Gruppe Kinder 5 €. Ermäßigt: Senioren ab 65, Studierende bis 27."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Sommer- und Winteröffnungszeiten prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@muenze-hall.at",
+     "phone": "+43 5223 5855 520"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: muenze-hall.at (Preise). Offen/prüfen: Öffnungszeiten, Freiplätze, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg/1920px-2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "by": "Hermann Luyken",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "2016.08.18.125541 Burg Hasegg Hall in Tirol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg/1920px-AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_Hall_in_Tirol,_Burg_Hasegg_003.jpg",
+     "by": "-wuppertaler",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AUT Hall in Tirol, Burg Hasegg 003.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Erlebnissennerei Zillertal",
+   "lat": 47.17,
+   "lng": 11.862,
+   "data": {
+    "cat": "Schaubetrieb & Kulinarik",
+    "short": "Schau-Sennerei mit Heumilchkäse, Bauernhof und Sennereiküche.",
+    "desc": "Durch Glasfenster beim Käsemachen zuschauen, den Schau-Bauernhof besuchen und in der Sennereiküche Zillertaler Spezialitäten essen.",
+    "street": "",
+    "zip": "6290",
+    "town": "Mayrhofen",
+    "land": "AT",
+    "web": "https://www.erlebnissennerei-zillertal.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: erlebnissennerei-zillertal.at. Offen/prüfen: Adresse, Preise, Öffnungszeiten, Gruppen, Busparkplatz (Website nicht auslesbar)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Graukassuppe_Erlebnissennerei_Zillertal.jpg/1920px-Graukassuppe_Erlebnissennerei_Zillertal.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Graukassuppe_Erlebnissennerei_Zillertal.jpg",
+     "by": "Benreis",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Graukassuppe Erlebnissennerei Zillertal.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Zillertalbahn – Dampfzug",
+   "lat": 47.3893,
+   "lng": 11.7792,
+   "data": {
+    "cat": "Führung & Erlebnis",
+    "short": "Mit dem historischen Dampfzug von Jenbach nach Mayrhofen.",
+    "desc": "Nostalgiefahrt auf der Schmalspurbahn durch das Zillertal. Gruppenreservierung ab 10 Personen.",
+    "street": "Austraße 1",
+    "zip": "6200",
+    "town": "Jenbach",
+    "land": "AT",
+    "web": "https://www.zillertalbahn.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preise laut Dampfzugpreise 2026 (PDF) prüfen"
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Fahrtage und Fahrplan laut Dampfzugfahrplan prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: zillertalbahn.at. Offen/prüfen: Preise, Fahrtage, Busparkplatz Jenbach"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dampfzug_der_Zillertalbahn_%28Lok3%29.JPG/1920px-Dampfzug_der_Zillertalbahn_%28Lok3%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Dampfzug_der_Zillertalbahn_(Lok3).JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Dampfzug der Zillertalbahn (Lok3).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Lok_3_der_Zillertalbahn_mit_einem_Dampfzug.JPG/1920px-Lok_3_der_Zillertalbahn_mit_einem_Dampfzug.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Lok_3_der_Zillertalbahn_mit_einem_Dampfzug.JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Lok 3 der Zillertalbahn mit einem Dampfzug.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Dampfzug_am_Bahnhof_Zell_am_Ziller.JPG/1920px-Dampfzug_am_Bahnhof_Zell_am_Ziller.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Dampfzug_am_Bahnhof_Zell_am_Ziller.JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Dampfzug am Bahnhof Zell am Ziller.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Achensee-Schifffahrt",
+   "lat": 47.4357,
+   "lng": 11.6993,
+   "data": {
+    "cat": "Führung & Erlebnis",
+    "short": "Rundfahrt auf dem größten See Tirols.",
+    "desc": "Mit dem Schiff über den Achensee zwischen Pertisau, Maurach, Achenkirch und Gaisalm. Charterfahrten für Gruppen möglich.",
+    "street": "Seepromenade 36",
+    "zip": "6213",
+    "town": "Pertisau",
+    "land": "AT",
+    "web": "https://achenseeschifffahrt.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Fahrplan saisonal prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@achenseeschifffahrt.at",
+     "phone": "+43 5243 5253"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: achenseeschifffahrt.at. Offen/prüfen: Preise Rundfahrt, Gruppenpreise, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stadt_Innsbruck_ship_2007_Schiff_01.jpg/1920px-Stadt_Innsbruck_ship_2007_Schiff_01.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Stadt_Innsbruck_ship_2007_Schiff_01.jpg",
+     "by": "Iswoar",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Stadt Innsbruck ship 2007 Schiff 01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Achensee%2C_Anlegestelle_Seespitz.JPG/1920px-Achensee%2C_Anlegestelle_Seespitz.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Achensee,_Anlegestelle_Seespitz.JPG",
+     "by": "Haneburger",
+     "lic": "Public domain",
+     "licUrl": "",
+     "title": "Achensee, Anlegestelle Seespitz.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Achensee_%282%29.JPG/1920px-Achensee_%282%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Achensee_(2).JPG",
+     "by": "DanielZanetti",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Achensee (2).JPG"
+    }
+   ]
+  },
+  {
+   "name": "Karwendel-Bergbahn Pertisau",
+   "lat": 47.4338,
+   "lng": 11.6915,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Gondelbahn auf den Zwölferkopf mit Blick über den Achensee.",
+    "desc": "Bergstation mit Panoramarestaurant und kurzen Wanderwegen, ideal für Gruppen jeden Alters.",
+    "street": "Naturparkstraße 31",
+    "zip": "6213",
+    "town": "Pertisau",
+    "land": "AT",
+    "web": "https://www.karwendel-bergbahn.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 24.5,
+     "child": 15.5,
+     "childAge": "Jahrgang 2011–2019, jünger frei",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": 21.5,
+     "freePer": 20,
+     "driverFree": false,
+     "priceNote": "Gruppe Kinder 12 €. 1 Freiplatz je 20 Personen."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Sommer",
+       "from": "05-01",
+       "to": "10-31"
+      },
+      {
+       "label": "Winter",
+       "from": "12-19",
+       "to": "03-29"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      }
+     ],
+     "note": "Winter 9–16 Uhr"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@karwendel-bergbahn.at",
+     "phone": "+43 5243 5326"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: karwendel-bergbahn.at/sommer-preise.html. Offen/prüfen: Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Karwendel-Bergbahn%2C_Mountain_station_20231104_1.jpg/1920px-Karwendel-Bergbahn%2C_Mountain_station_20231104_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Karwendel-Bergbahn,_Mountain_station_20231104_1.jpg",
+     "by": "DXR",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Karwendel-Bergbahn, Mountain station 20231104 1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gondeln_und_Tragmast_der_Karwendel-Bergbahn.jpg/1920px-Gondeln_und_Tragmast_der_Karwendel-Bergbahn.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gondeln_und_Tragmast_der_Karwendel-Bergbahn.jpg",
+     "by": "Gerd Fahrenhorst",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Gondeln und Tragmast der Karwendel-Bergbahn.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Blick_auf_die_Talstation_der_Karwendel-Bergbahn_in_Pertisau_2023-10-19.jpg/1920px-Blick_auf_die_Talstation_der_Karwendel-Bergbahn_in_Pertisau_2023-10-19.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Talstation_der_Karwendel-Bergbahn_in_Pertisau_2023-10-19.jpg",
+     "by": "Strubbl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Blick auf die Talstation der Karwendel-Bergbahn in Pertisau 2023-10-19.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Vitalberg – Tiroler Steinöl",
+   "lat": 47.433,
+   "lng": 11.695,
+   "data": {
+    "cat": "Schaubetrieb & Kulinarik",
+    "short": "Erlebniswelt rund um das Tiroler Steinöl mit Panoramacafé.",
+    "desc": "Museum über den Abbau von Ölschiefer am Achensee, Schauraum und Shop. Gruppen-Highlight mit Führung, Kaffee und Strudel.",
+    "street": "Tiroler Steinöl Weg 10",
+    "zip": "6213",
+    "town": "Pertisau",
+    "land": "AT",
+    "web": "https://www.steinoel.at/vitalberg/",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": 9.5,
+     "child": 4.8,
+     "childAge": "6–15 Jahre, bis 5 frei",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": 8.5,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Gruppen-Highlight mit Führung, Kaffee & Strudel 13,50 € p. P. (ab 10). Reiseleiter und Busfahrer frei."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Mai–Nov 9–18 Uhr, Dez–Apr 10–17 Uhr; geschlossen ca. 9.11.–10.12."
+    },
+    "contact": {
+     "person": "",
+     "email": "tiroler@vitalberg.at",
+     "phone": "+43 5243 20186"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: steinoel.at/vitalberg. Offen/prüfen: Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vitalberg_Museum_Pertisau_outside.jpg/1920px-Vitalberg_Museum_Pertisau_outside.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Vitalberg_Museum_Pertisau_outside.jpg",
+     "by": "ArticCynda",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Vitalberg Museum Pertisau outside.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Vitalberg_Museum_interior.jpg/1920px-Vitalberg_Museum_interior.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Vitalberg_Museum_interior.jpg",
+     "by": "ArticCynda",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Vitalberg Museum interior.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stein%C3%B6lbrennofen_Pertisau.JPG/1920px-Stein%C3%B6lbrennofen_Pertisau.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Stein%C3%B6lbrennofen_Pertisau.JPG",
+     "by": "GDelhey",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Steinölbrennofen Pertisau.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Museum Tiroler Bauernhöfe",
+   "lat": 47.4575,
+   "lng": 11.8734,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Freilichtmuseum mit 14 originalen Bauernhöfen aus ganz Tirol.",
+    "desc": "Höfe, Mühlen und Kapellen aus allen Tiroler Talschaften, im Grünen wieder aufgebaut. Führungen für Gruppen auf Anmeldung.",
+    "street": "Angerberg 10",
+    "zip": "6233",
+    "town": "Kramsach",
+    "land": "AT",
+    "web": "https://www.museum-tb.at",
+    "video": "",
+    "busParking": true,
+    "parkFee": 0,
+    "parkNote": "Großer kostenloser Busparkplatz direkt beim Museum",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 13,
+     "child": 5,
+     "childAge": "bis 17 Jahre, bis 5 frei",
+     "senior": null,
+     "groupMin": 15,
+     "groupPrice": 11,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Führung (ca. 90 Min.) 70 € bis 20 Pers., +2,50 € je weitere Person. Busfahrer und Reiseleiter frei."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "03-01",
+       "to": "11-30"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Mai–Sept 9–18 Uhr, März/April/Okt/Nov 9–17 Uhr"
+    },
+    "contact": {
+     "person": "",
+     "email": "office@museum-tb.at",
+     "phone": "+43 5337 62636"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: museum-tb.at. Bitte vom Ausflugsziel bestätigen lassen."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg/1920px-Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg",
+     "by": "Corradox",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Museum Tiroler Bauernhöfe 2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg/1920px-Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg",
+     "by": "Corradox",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Museum Tiroler Bauernhöfe 2018a.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tiroler_Bauernh%C3%B6fe_2009a.JPG/1920px-Tiroler_Bauernh%C3%B6fe_2009a.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Tiroler_Bauernh%C3%B6fe_2009a.JPG",
+     "by": "Holger.Ellgaard",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Tiroler Bauernhöfe 2009a.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Augustinermuseum Rattenberg",
+   "lat": 47.4398,
+   "lng": 11.8938,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Sakrale Kunst im ehemaligen Augustinerkloster der Glasstadt.",
+    "desc": "Kirchliche Kunstschätze in der kleinsten Stadt Österreichs, kombinierbar mit einem Bummel durch die Glasstadt Rattenberg.",
+    "street": "Klostergasse 95",
+    "zip": "6240",
+    "town": "Rattenberg",
+    "land": "AT",
+    "web": "https://augustinermuseum.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1,
+    "prices": {
+     "adult": 7,
+     "child": 0,
+     "childAge": "bis 18 Jahre frei",
+     "senior": 6,
+     "groupMin": 10,
+     "groupPrice": 5,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Führung ab 10 Pers. 11 € inkl. Eintritt (Voranmeldung)."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "05-01",
+       "to": "10-26"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@augustinermuseum.at",
+     "phone": "+43 664 2547337"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: augustinermuseum.at. Offen/prüfen: Busparkplatz (Rattenberg Ost/West)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Augustinermuseum_Rattenberg_001.JPG/1920px-Augustinermuseum_Rattenberg_001.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_001.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 001.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Augustinermuseum_Rattenberg_084.JPG/1920px-Augustinermuseum_Rattenberg_084.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_084.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 084.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Augustinermuseum_Rattenberg_081.JPG/1920px-Augustinermuseum_Rattenberg_081.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_081.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 081.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Hahnenkammbahn Kitzbühel",
+   "lat": 47.4467,
+   "lng": 12.3894,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Mit der Gondel auf den Hahnenkamm – Heimat der Streif.",
+    "desc": "Sommer wie Winter ein Klassiker: Streif-Ausstellung, Panoramarestaurants und Wanderwege über Kitzbühel.",
+    "street": "",
+    "zip": "6370",
+    "town": "Kitzbühel",
+    "land": "AT",
+    "web": "https://www.bergbahn-kitzbuehel.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: bergbahn-kitzbuehel.at. Offen/prüfen: Alle Daten (Website nicht auslesbar)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hahnenkammbahn_%2819247946548%29.jpg/1920px-Hahnenkammbahn_%2819247946548%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hahnenkammbahn_(19247946548).jpg",
+     "by": "Kim Skipper Eriksen",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Hahnenkammbahn (19247946548).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bergstation_Hahnenkammbahn.jpg/1920px-Bergstation_Hahnenkammbahn.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Bergstation_Hahnenkammbahn.jpg",
+     "by": "Ironbernietyrol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Bergstation Hahnenkammbahn.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kitzb%C3%BChel%2C_aus_der_Hahnenkammbahn%2C_1.jpg/1920px-Kitzb%C3%BChel%2C_aus_der_Hahnenkammbahn%2C_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_aus_der_Hahnenkammbahn,_1.jpg",
+     "by": "Aisano",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Kitzbühel, aus der Hahnenkammbahn, 1.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Krimmler Wasserfälle",
+   "lat": 47.2072,
+   "lng": 12.1724,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Die höchsten Wasserfälle Europas im Nationalpark Hohe Tauern.",
+    "desc": "380 Meter stürzt das Wasser in drei Stufen ins Tal. Der Wasserfallweg ist bis zum Kürsingerplatz barrierefrei.",
+    "street": "",
+    "zip": "5743",
+    "town": "Krimml",
+    "land": "AT",
+    "web": "https://www.wasserfaelle-krimml.at",
+    "video": "",
+    "busParking": true,
+    "parkFee": null,
+    "parkNote": "Gebührenpflichtige Bus-Parkplätze",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": 9,
+     "child": 4.5,
+     "childAge": "6–15 Jahre",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Kombi mit WasserWelten 15,90 € / 7,90 € inkl. Parken P4."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "05-01",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Ganztägig zugänglich"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": "+43 6564 7212"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: wasserfaelle-krimml.at/besuchen/tickets. Offen/prüfen: Gruppenpreise, Freiplätze, Parkgebühr Bus"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Krimmler_Wasserf%C3%A4lle_%2822146375560%29.jpg/1920px-Krimmler_Wasserf%C3%A4lle_%2822146375560%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Krimmler_Wasserf%C3%A4lle_(22146375560).jpg",
+     "by": "Gido from The Netherlands",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Krimmler Wasserfälle (22146375560).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Krimmler_Wasserf%C3%A4lle_%2822876754666%29.jpg/1920px-Krimmler_Wasserf%C3%A4lle_%2822876754666%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Krimmler_Wasserf%C3%A4lle_(22876754666).jpg",
+     "by": "Gido from The Netherlands",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Krimmler Wasserfälle (22876754666).jpg"
+    }
+   ]
+  },
+  {
+   "name": "Großglockner Hochalpenstraße",
+   "lat": 47.1726,
+   "lng": 12.8186,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Österreichs berühmteste Panoramastraße zur Kaiser-Franz-Josefs-Höhe.",
+    "desc": "48 Kilometer mit 36 Kehren bis zum Großglockner und dem Pasterzengletscher, mit Ausstellungen an der Kaiser-Franz-Josefs-Höhe.",
+    "street": "Ferleiten",
+    "zip": "5672",
+    "town": "Fusch an der Großglocknerstraße",
+    "land": "AT",
+    "web": "https://www.grossglockner.at",
+    "video": "",
+    "busParking": true,
+    "parkFee": 0,
+    "parkNote": "Über 100 kostenlose Busparkplätze",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 5,
+    "prices": {
+     "adult": 7.3,
+     "child": 3.6,
+     "childAge": "6–15 Jahre",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": true,
+     "priceNote": "Busmaut pro Person. Pauschale bis 6 Personen 46,50 €. Fahrer und ein Reiseleiter frei. Rückfahrt am selben Tag frei. Stammkundenrabatt bis 30 %."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "05-05",
+       "to": "11-05"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "06:00",
+       "to": "20:00"
+      }
+     ],
+     "note": "Juni–August 5:30–21 Uhr; ab Sept 6–19:30 Uhr"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@grossglockner.at",
+     "phone": "+43 662 873673 0"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: grossglockner.at (Preise, Busreisen). Bitte vom Ausflugsziel bestätigen lassen."
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_194.jpg/1920px-Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_194.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_194.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Großglockner Hochalpenstraße 21082018 194.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_97.jpg/1920px-Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_97.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_97.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Großglockner Hochalpenstraße 21082018 97.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_102.jpg/1920px-Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_102.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_102.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Großglockner Hochalpenstraße 21082018 102.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Stubaier Gletscher",
+   "lat": 46.9998,
+   "lng": 11.121,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Aussichtsplattform TOP OF TYROL auf 3.210 m.",
+    "desc": "Mit den Gletscherbahnen zur Plattform mit Blick auf über 100 Dreitausender und zur Eisgrotte.",
+    "street": "Mutterberg 2",
+    "zip": "6167",
+    "town": "Neustift im Stubaital",
+    "land": "AT",
+    "web": "https://www.stubaier-gletscher.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Gruppen ab 10 zahlenden Pers. 9 % Rabatt; 1 Freikarte Reiseleiter ab 25 Pers.; Busfahrer frei inkl. Essensgutschein."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "16:30"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@stubaier-gletscher.com",
+     "phone": "+43 5226 8141"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: stubaier-gletscher.com/skigebiet/preise. Offen/prüfen: Sommerpreise, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Stubaier_Gletscher_Panorama.jpg/1920px-Stubaier_Gletscher_Panorama.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Stubaier_Gletscher_Panorama.jpg",
+     "by": "Tvb stubai",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Stubaier Gletscher Panorama.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Stubaigletscher_%2816%29.jpg/1920px-Stubaigletscher_%2816%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Stubaigletscher_(16).jpg",
+     "by": "Immanuel Giel",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Stubaigletscher (16).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg/1920px-Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schaufelspitze_links,_Stubaier_Wildspitze_rechts.jpg",
+     "by": "32-Fuß-Freak",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schaufelspitze links, Stubaier Wildspitze rechts.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Ötzi-Dorf & Greifvogelpark Umhausen",
+   "lat": 47.139,
+   "lng": 10.93,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Leben wie in der Jungsteinzeit – Freilichtmuseum mit Greifvogelschau.",
+    "desc": "Nachgebaute Siedlung aus Ötzis Zeit mit Handwerk und Tieren, dazu Flugvorführungen im Greifvogelpark. Der Stuibenfall liegt gleich in der Nähe.",
+    "street": "Am Tauferberg 8",
+    "zip": "6441",
+    "town": "Umhausen",
+    "land": "AT",
+    "web": "https://www.oetzi-dorf.at",
+    "video": "",
+    "busParking": true,
+    "parkFee": 0,
+    "parkNote": "Kostenloser Busparkplatz am Bischoffsplatz, wenige Gehminuten",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": 12.3,
+     "child": 6.2,
+     "childAge": "6–15 Jahre",
+     "senior": null,
+     "groupMin": 15,
+     "groupPrice": null,
+     "freePer": 21,
+     "driverFree": true,
+     "priceNote": "Gruppenrabatt ab 15 Pers. laut Angebot. Kombi mit Greifvogelpark 22,30 € / 11,20 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "05-09",
+       "to": "10-25"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "09:30",
+       "to": "17:30"
+      }
+     ],
+     "note": "Im Oktober bis 17 Uhr, im Herbst teils Ruhetage"
+    },
+    "contact": {
+     "person": "",
+     "email": "office@oetzi-dorf.at",
+     "phone": "+43 5255 50022"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: oetzi-dorf.at. Offen/prüfen: Gruppenpreis"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_%28%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.%29_2026-08-01_Mattes.jpg/1920px-AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_%28%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.%29_2026-08-01_Mattes.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_(%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.)_2026-08-01_Mattes.jpg",
+     "by": "User:Mateus2019",
+     "lic": "CC BY 2.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+     "title": "AUT — Tirol — Bezirk Imst — Gemeinde Umhausen — Am Tauferberg 8 (Ötzi-Dorf — Latscher Menhir u.a.) 2026-08-01 Mattes.jpg"
+    }
+   ]
+  },
+  {
+   "name": "AREA 47",
+   "lat": 47.2357,
+   "lng": 10.86,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Outdoor-Park mit Rafting, Wasserpark und Hochseilgarten.",
+    "desc": "Abenteuerprogramme für Firmen, Vereine und Schulklassen am Eingang des Ötztals.",
+    "street": "Ötztaler Achstraße 1",
+    "zip": "6430",
+    "town": "Ötztal-Bahnhof",
+    "land": "AT",
+    "web": "https://www.area47.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Rafting Imster Schlucht ab 70 € p. P. (ab 14 J.), Ötztaler Ache ab 89 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@area47.at",
+     "phone": "+43 5266 87676"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: area47.at. Offen/prüfen: Eintritt Wasserpark, Gruppenpreise, Öffnungszeiten, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Area_47_panorama%2C_2016.jpg/1920px-Area_47_panorama%2C_2016.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Area_47_panorama,_2016.jpg",
+     "by": "AREA 47 - Tirol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Area 47 panorama, 2016.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%C3%9Cbersicht_AREA_47%2C_2018.jpg/1920px-%C3%9Cbersicht_AREA_47%2C_2018.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:%C3%9Cbersicht_AREA_47,_2018.jpg",
+     "by": "AREA 47 - Tirol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Übersicht AREA 47, 2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/AREA_47_Hochseilgarten_mit_Kletterwand.jpg/1920px-AREA_47_Hochseilgarten_mit_Kletterwand.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AREA_47_Hochseilgarten_mit_Kletterwand.jpg",
+     "by": "AREA 47 - Tirol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AREA 47 Hochseilgarten mit Kletterwand.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Timmelsjoch Hochalpenstraße",
+   "lat": 46.8935,
+   "lng": 11.045,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Panoramastraße über 2.509 m vom Ötztal nach Südtirol.",
+    "desc": "Spektakuläre Passstraße mit Ausstellungspavillons und dem Top Mountain Motorrad-Museum an der Mautstelle Hochgurgl.",
+    "street": "Mautstelle Hochgurgl",
+    "zip": "6456",
+    "town": "Obergurgl",
+    "land": "AT",
+    "web": "https://www.timmelsjoch.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 6,
+     "child": 4,
+     "childAge": "7–15 Jahre",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Bus: 6 € je Erwachsener, 4 € je Kind, mind. 30 €, max. 120 € pro Fahrt (einfach)."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "06-01",
+       "to": "11-08"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      },
+      {
+       "open": true,
+       "from": "07:00",
+       "to": "20:00"
+      }
+     ],
+     "note": "Öffnung wetterabhängig"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: timmelsjoch.com/de/timmelsjoch-tarife. Offen/prüfen: Saisondaten, Museumspreise, Kontakt"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Timmelsjoch_-_Hochalpenstra%C3%9Fe_IMG_7446.jpg/1920px-Timmelsjoch_-_Hochalpenstra%C3%9Fe_IMG_7446.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Timmelsjoch_-_Hochalpenstra%C3%9Fe_IMG_7446.jpg",
+     "by": "Fischer.H",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Timmelsjoch - Hochalpenstraße IMG 7446.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Timmelsjoch_34.JPG/1920px-Timmelsjoch_34.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Timmelsjoch_34.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Timmelsjoch 34.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Timmelsjoch_IMG_4659.jpg/1920px-Timmelsjoch_IMG_4659.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Timmelsjoch_IMG_4659.jpg",
+     "by": "Alexander Migl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Timmelsjoch IMG 4659.jpg"
+    }
+   ]
+  },
+  {
+   "name": "007 ELEMENTS Sölden",
+   "lat": 46.965,
+   "lng": 11.004,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "James-Bond-Erlebniswelt auf 3.048 m am Gaislachkogl.",
+    "desc": "Am Drehort von SPECTRE eingebaute Ausstellung im Fels, erreichbar mit der Gaislachkoglbahn.",
+    "street": "Gaislachkogl",
+    "zip": "6450",
+    "town": "Sölden",
+    "land": "AT",
+    "web": "https://www.soelden.com/de/aktivitaeten/ausflugsziele/007-elements",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "16:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "007elements@soelden.com",
+     "phone": "+43 5254 5080"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: soelden.com. Offen/prüfen: Preise, Gruppen, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/007_James_Bond_Spectre_Elements_museum.jpg/1920px-007_James_Bond_Spectre_Elements_museum.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:007_James_Bond_Spectre_Elements_museum.jpg",
+     "by": "Thomas Dahlstrøm Nielsen",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "007 James Bond Spectre Elements museum.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/007_Elements_Flugzeug.jpg/1920px-007_Elements_Flugzeug.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:007_Elements_Flugzeug.jpg",
+     "by": "Ralf Peter Reimann",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "007 Elements Flugzeug.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/S%C3%B6lden_Restaurant_Ice_Q_am_Gaislachkogel_2016.jpg/1920px-S%C3%B6lden_Restaurant_Ice_Q_am_Gaislachkogel_2016.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:S%C3%B6lden_Restaurant_Ice_Q_am_Gaislachkogel_2016.jpg",
+     "by": "Otto Domes",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Sölden Restaurant Ice Q am Gaislachkogel 2016.jpg"
+    }
+   ]
+  },
+  {
+   "name": "AQUA DOME Längenfeld",
+   "lat": 47.0745,
+   "lng": 10.967,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Therme mit schwebenden Schalenbecken im Ötztal.",
+    "desc": "Thermalbad mit Saunawelt und den bekannten Außenschalen vor Bergkulisse. Online-Reservierung empfohlen.",
+    "street": "",
+    "zip": "6444",
+    "town": "Längenfeld",
+    "land": "AT",
+    "web": "https://www.aqua-dome.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: aqua-dome.at. Offen/prüfen: Adresse, Preise, Öffnungszeiten, Gruppen, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/AQUA_DOME_im_Winter.jpg/1920px-AQUA_DOME_im_Winter.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AQUA_DOME_im_Winter.jpg",
+     "by": "Manfred Mammut",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AQUA DOME im Winter.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/AQUA_DOME_Au%C3%9Fen_Schalen_2.jpg/1920px-AQUA_DOME_Au%C3%9Fen_Schalen_2.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AQUA_DOME_Au%C3%9Fen_Schalen_2.jpg",
+     "by": "VAMED AG",
+     "lic": "CC BY-SA 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "title": "AQUA DOME Außen Schalen 2.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Alpine Coaster Imst",
+   "lat": 47.244,
+   "lng": 10.723,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Eine der längsten Alpen-Achterbahnen der Welt.",
+    "desc": "3,5 Kilometer Abfahrt auf Schienen von der Bergstation der Imster Bergbahnen.",
+    "street": "Hoch Imst 19",
+    "zip": "6460",
+    "town": "Imst",
+    "land": "AT",
+    "web": "https://www.imster-bergbahnen.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 22,
+     "child": 15.1,
+     "childAge": "6–15 Jahre, 3–5 Jahre 9 €",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": 19.8,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Preise inkl. Liftfahrt. Gruppen ab 10 Pers. –10 %."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Sommer",
+       "from": "04-30",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@imster-bergbahnen.at",
+     "phone": "+43 5412 66322"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: imster-bergbahnen.at (Preise Alpine Coaster). Offen/prüfen: Saisonende, Busparkplatz, Freiplätze"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Imst_-_Alpine_Coaster_10.jpg/1920px-Imst_-_Alpine_Coaster_10.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_10.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster 10.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Imst_-_Alpine_Coaster_11.jpg/1920px-Imst_-_Alpine_Coaster_11.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_11.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster 11.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Imst_-_Alpine_Coaster_-_03.jpg/1920px-Imst_-_Alpine_Coaster_-_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_-_03.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster - 03.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Haus der Fasnacht Imst",
+   "lat": 47.2394,
+   "lng": 10.7381,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Das Imster Schemenlaufen – UNESCO-Kulturerbe zum Anschauen.",
+    "desc": "Masken, Gewänder und Geschichte der Imster Fasnacht, die nur alle vier Jahre stattfindet.",
+    "street": "",
+    "zip": "6460",
+    "town": "Imst",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026. Offen/prüfen: Alle Daten (Website nicht auslesbar)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Imst-Fasnachtshaus-Streleweg6.JPG/1920px-Imst-Fasnachtshaus-Streleweg6.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst-Fasnachtshaus-Streleweg6.JPG",
+     "by": "Leitzsche",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Imst-Fasnachtshaus-Streleweg6.JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A_Imst_Fastnachtsmuseum.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:A_Imst_Fastnachtsmuseum.jpg",
+     "by": "Bbb",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "A Imst Fastnachtsmuseum.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Landeck",
+   "lat": 47.1388,
+   "lng": 10.5668,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Burg über dem Inn mit Ausstellung zu den Schwabenkindern.",
+    "desc": "Bezirksmuseum in der mittelalterlichen Burg mit Aussichtsturm. Führungen zum Thema Schwabenkinder für Gruppen ab 10.",
+    "street": "Schlossweg 2",
+    "zip": "6500",
+    "town": "Landeck",
+    "land": "AT",
+    "web": "https://www.schlosslandeck.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": 10,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "office@schlosslandeck.at",
+     "phone": "+43 5442 63202"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: schlosslandeck.at. Offen/prüfen: Preise, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Schloss_Landeck_3.JPG/1920px-Schloss_Landeck_3.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Landeck_3.JPG",
+     "by": "SteFederspiel",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Landeck 3.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Burg_Landeck_von_Perfuchs.jpg/1920px-Burg_Landeck_von_Perfuchs.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Burg_Landeck_von_Perfuchs.jpg",
+     "by": "Asurnipal",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Burg Landeck von Perfuchs.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Schloss_Landeck.JPG/1920px-Schloss_Landeck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Landeck.JPG",
+     "by": "SteFederspiel",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Landeck.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Kaunertaler Gletscher – Dreiländerblick",
+   "lat": 46.87,
+   "lng": 10.713,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Aussichtsplattform Karlesspitze mit Blick nach Österreich, Italien und Schweiz.",
+    "desc": "Über die Kaunertaler Gletscherstraße zum Gletscher und mit der Karlesjochbahn auf 3.108 m.",
+    "street": "Gletscherstraße 240",
+    "zip": "6524",
+    "town": "Kaunertal",
+    "land": "AT",
+    "web": "https://www.kaunertaler-gletscher.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 5,
+    "prices": {
+     "adult": 33,
+     "child": 23,
+     "childAge": "Jahrgang 2011–2017, jünger frei",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "An der Mautstelle gekauft 25 € / 18 €. Zzgl. Maut Gletscherstraße."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "kaunertal@tirolgletscher.com",
+     "phone": "+43 5472 616010"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: kaunertaler-gletscher.at. Offen/prüfen: Maut Bus, Gruppenpreise, Saison"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/20180622_18_Kaunertaler_Gletscher_%2843048895491%29.jpg/1920px-20180622_18_Kaunertaler_Gletscher_%2843048895491%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:20180622_18_Kaunertaler_Gletscher_(43048895491).jpg",
+     "by": "Sjaak Kempe from Groningen, The Netherlands",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "20180622 18 Kaunertaler Gletscher (43048895491).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kaunertaler_Gletscherstra%C3%9Fe_9.jpg/1920px-Kaunertaler_Gletscherstra%C3%9Fe_9.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Kaunertaler_Gletscherstra%C3%9Fe_9.jpg",
+     "by": "Tiia Monto",
+     "lic": "CC BY 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by/4.0",
+     "title": "Kaunertaler Gletscherstraße 9.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/KaunertalerGletscherstrasse1.jpg/1920px-KaunertalerGletscherstrasse1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:KaunertalerGletscherstrasse1.jpg",
+     "by": "Klaus M.",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "KaunertalerGletscherstrasse1.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Pitztaler Gletscher & Café 3.440",
+   "lat": 46.9645,
+   "lng": 10.876,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Österreichs höchstes Café auf 3.440 m.",
+    "desc": "Mit Gletscherexpress und Wildspitzbahn zum Café 3.440 mit Aussichtsplattform und Blick auf die Wildspitze.",
+    "street": "Mittelberg",
+    "zip": "6481",
+    "town": "St. Leonhard im Pitztal",
+    "land": "AT",
+    "web": "https://www.pitztaler-gletscher.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 60,
+     "child": 36,
+     "childAge": "Jahrgang 2011–2017",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Berg- und Talfahrt Sommer 2026."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "pitztal@tirolgletscher.com",
+     "phone": "+43 5413 86288"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: pitztaler-gletscher.at/tickets/einzelfahrten-sommer. Offen/prüfen: Gruppenpreise, Saisondaten, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pitztaler_Gletscherexpress.jpg/1920px-Pitztaler_Gletscherexpress.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Pitztaler_Gletscherexpress.jpg",
+     "by": "Flittergreeze",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Pitztaler Gletscherexpress.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/SanktLeonhard_Pitztaler_Gletscher_Kapelle.jpg/1920px-SanktLeonhard_Pitztaler_Gletscher_Kapelle.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:SanktLeonhard_Pitztaler_Gletscher_Kapelle.jpg",
+     "by": "Herbert Heim",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "SanktLeonhard Pitztaler Gletscher Kapelle.jpg"
+    }
+   ]
+  },
+  {
+   "name": "highline179 Reutte",
+   "lat": 47.4661,
+   "lng": 10.7088,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Eine der längsten Fußgänger-Hängebrücken der Welt.",
+    "desc": "406 Meter lange Hängebrücke zwischen Burgruine Ehrenberg und Fort Claudia, 114 m über der Fernpassstraße.",
+    "street": "Klause 1",
+    "zip": "6600",
+    "town": "Reutte",
+    "land": "AT",
+    "web": "https://highline179.tirol",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "Kostenpflichtiger Parkplatz Klause, Bus prüfen",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 10,
+     "child": 6,
+     "childAge": "4–14 Jahre",
+     "senior": null,
+     "groupMin": 20,
+     "groupPrice": 9,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Familienkarte 30 €."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "22:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@highline179.tirol",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: highline179.tirol. Offen/prüfen: Busparkplatz, Freiplätze"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Highline179_Reutte_03.jpg/1920px-Highline179_Reutte_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Highline179_Reutte_03.jpg",
+     "by": "H.Helmlechner",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Highline179 Reutte 03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Highline179_Reutte_01.jpg/1920px-Highline179_Reutte_01.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Highline179_Reutte_01.jpg",
+     "by": "H.Helmlechner",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Highline179 Reutte 01.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Panorama_Reutte_Ehrenberg_Highline179_DSC03793_mid_PtrQs.jpg/1920px-Panorama_Reutte_Ehrenberg_Highline179_DSC03793_mid_PtrQs.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Panorama_Reutte_Ehrenberg_Highline179_DSC03793_mid_PtrQs.jpg",
+     "by": "PtrQs",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Panorama Reutte Ehrenberg Highline179 DSC03793 mid PtrQs.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Burgenwelt Ehrenberg",
+   "lat": 47.4665,
+   "lng": 10.708,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Burgenensemble mit Museum Dem Ritter auf der Spur.",
+    "desc": "Vier Wehranlagen rund um die Ehrenberger Klause mit Erlebnismuseum, kombinierbar mit der highline179.",
+    "street": "Klause 1",
+    "zip": "6600",
+    "town": "Reutte",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026. Offen/prüfen: Preise, Öffnungszeiten, Kontakt"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Reutte_-_Burgruine_Ehrenberg.JPG/1920px-Reutte_-_Burgruine_Ehrenberg.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Reutte_-_Burgruine_Ehrenberg.JPG",
+     "by": "C.Stadler/Bwag",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Reutte - Burgruine Ehrenberg.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Reutte_-_Burgruine_Ehrenberg_%28b%29.JPG/1920px-Reutte_-_Burgruine_Ehrenberg_%28b%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Reutte_-_Burgruine_Ehrenberg_(b).JPG",
+     "by": "C.Stadler/Bwag",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Reutte - Burgruine Ehrenberg (b).JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ehrenberg_Panorama10.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Ehrenberg_Panorama10.jpg",
+     "by": "Patrick Huebgen",
+     "lic": "Public domain",
+     "licUrl": "",
+     "title": "Ehrenberg Panorama10.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Zugspitze – Tiroler Zugspitzbahn",
+   "lat": 47.4086,
+   "lng": 10.928,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Mit der Seilbahn von Ehrwald auf Deutschlands höchsten Gipfel.",
+    "desc": "Panoramafahrt auf 2.962 m mit Ausstellung und Gipfelrestaurant.",
+    "street": "Obermoos",
+    "zip": "6632",
+    "town": "Ehrwald",
+    "land": "AT",
+    "web": "https://www.zugspitze.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 66,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": 15,
+     "groupPrice": 56,
+     "freePer": 15,
+     "driverFree": true,
+     "priceNote": "Gruppe Kinder/Jugend (6–18) 34 €. 1 Freikarte je 15 bezahlte, Busfahrer frei oder Essensgutschein. K&K-Ticket mit Kaffee & Kuchen 63,50 €."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      },
+      {
+       "open": true,
+       "from": "08:40",
+       "to": "16:40"
+      }
+     ],
+     "note": "Betriebszeiten saisonal"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@zugspitze.at",
+     "phone": "+43 5673 2309"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: zugspitze.at (Gruppenpreise). Offen/prüfen: Einzelpreis Kinder, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tiroler_Zugspitzbahn_IMG_4738a.jpg/1920px-Tiroler_Zugspitzbahn_IMG_4738a.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Tiroler_Zugspitzbahn_IMG_4738a.jpg",
+     "by": "Christof46",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Tiroler Zugspitzbahn IMG 4738a.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/TirolerZugspitzbahn.JPG/1920px-TirolerZugspitzbahn.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:TirolerZugspitzbahn.JPG",
+     "by": "Nawi112",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "TirolerZugspitzbahn.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tiroler_Zugspitzbahn_Ankunft_Talstation.jpg/1920px-Tiroler_Zugspitzbahn_Ankunft_Talstation.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Tiroler_Zugspitzbahn_Ankunft_Talstation.jpg",
+     "by": "Alexander Klink",
+     "lic": "CC BY 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by/4.0",
+     "title": "Tiroler Zugspitzbahn Ankunft Talstation.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Neuschwanstein",
+   "lat": 47.5576,
+   "lng": 10.7498,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Das Märchenschloss König Ludwigs II.",
+    "desc": "Besichtigung nur mit Führung und Zeitticket. Tickets online über das Ticket-Center Hohenschwangau.",
+    "street": "Neuschwansteinstraße 20",
+    "zip": "87645",
+    "town": "Schwangau",
+    "land": "DE",
+    "web": "https://www.neuschwanstein.de",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 21,
+     "child": 0,
+     "childAge": "unter 18 frei",
+     "senior": 20,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Online-Gebühr 2,50 € pro Ticket. Gruppen über Ticket-Center Hohenschwangau."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Öffnungszeiten saisonal prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: neuschwanstein.de. Offen/prüfen: Gruppenpreise, Busparkplatz, Öffnungszeiten"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Neuschwanstein_Castle_2024.jpg/1920px-Neuschwanstein_Castle_2024.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024.jpg",
+     "by": "Wilfredor",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Neuschwanstein Castle 2024.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Neuschwanstein_Castle_from_Marienbr%C3%BCcke%2C_2011_May.jpg/1920px-Neuschwanstein_Castle_from_Marienbr%C3%BCcke%2C_2011_May.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_from_Marienbr%C3%BCcke,_2011_May.jpg",
+     "by": "Ximonic, Simo Räsänen (post-processing) & Tauno Räsänen (photograph)",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Neuschwanstein Castle from Marienbrücke, 2011 May.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Schloss_Neuschwanstein_2013.jpg/1920px-Schloss_Neuschwanstein_2013.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_2013.jpg",
+     "by": "Thomas Wolf, www.foto-tw.de",
+     "lic": "CC BY-SA 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "title": "Schloss Neuschwanstein 2013.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Patscherkofelbahn Igls",
+   "lat": 47.23,
+   "lng": 11.4125,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Innsbrucks Hausberg mit Zirbenweg und Blick ins Inntal.",
+    "desc": "Gondelbahn auf fast 2.000 m, Ausgangspunkt für den Zirbenweg.",
+    "street": "Römerstraße 81",
+    "zip": "6080",
+    "town": "Igls",
+    "land": "AT",
+    "web": "https://www.patscherkofelbahn.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": 35,
+     "child": 19.2,
+     "childAge": "",
+     "senior": 33.2,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Winterpreise Berg- und Talfahrt; Sommerpreise prüfen."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "16:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": "+43 512 377234"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: patscherkofelbahn.at/preise. Offen/prüfen: Sommerpreise, Gruppen, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Patscherkofelbahn_%2832551774950%29.jpg/1920px-Patscherkofelbahn_%2832551774950%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Patscherkofelbahn_(32551774950).jpg",
+     "by": "Andrew Bone from Weymouth, England",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Patscherkofelbahn (32551774950).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Patscherkofelbahn_2023-09-24_03.jpg/1920px-Patscherkofelbahn_2023-09-24_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Patscherkofelbahn_2023-09-24_03.jpg",
+     "by": "Leonhard Lenz",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Patscherkofelbahn 2023-09-24 03.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mittelstation_Patscherkofelbahn.jpg/1920px-Mittelstation_Patscherkofelbahn.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Mittelstation_Patscherkofelbahn.jpg",
+     "by": "Simon Legner (User:simon04)",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Mittelstation Patscherkofelbahn.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Bruck Lienz",
+   "lat": 46.8302,
+   "lng": 12.7518,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Museum der Stadt Lienz mit Egger-Lienz-Sammlung.",
+    "desc": "Mittelalterliche Burg mit Werken von Albin Egger-Lienz und Ausstellungen zur Osttiroler Geschichte.",
+    "street": "Schlossberg 1",
+    "zip": "9900",
+    "town": "Lienz",
+    "land": "AT",
+    "web": "https://www.museum-schlossbruck.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "museum@stadt-lienz.at",
+     "phone": "+43 4852 62580"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: museum-schlossbruck.at. Offen/prüfen: Preise, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schloss_Bruck.JPG/1920px-Schloss_Bruck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Bruck.JPG",
+     "by": "Lambert Oitzinger (talk)",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Bruck.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg/1920px-20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "by": "Jörg Blobelt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "20050901125DR Lienz Österreich Schloß Bruck.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Römerstadt Aguntum",
+   "lat": 46.838,
+   "lng": 12.818,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Ausgrabungen der einzigen Römerstadt Tirols.",
+    "desc": "Archäologischer Park mit Museum über die römische Stadt bei Lienz.",
+    "street": "",
+    "zip": "9991",
+    "town": "Dölsach",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": 4,
+     "childAge": "unter 6 frei",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Laut Tiroler Landesmuseen: Kinder, Jugendliche, Studierende 4 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: tiroler-landesmuseen.at. Offen/prüfen: Adresse, Erwachsenenpreis, Saison, Kontakt (Website nicht auslesbar)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg/1920px-Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Die_R%C3%B6merstadt_Aguntum_(Stadttor)_23082018_026.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Die Römerstadt Aguntum (Stadttor) 23082018 026.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Die_Therme_in_Aguntum_23082018_016.jpg/1920px-Die_Therme_in_Aguntum_23082018_016.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Die_Therme_in_Aguntum_23082018_016.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Die Therme in Aguntum 23082018 016.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg/1920px-Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Blick vom Aussichtsturm Aguntum 23082018 012.jpg"
+    }
+   ]
+  },
+  {
+   "name": "BrauKunstHaus Zillertal Bier",
+   "lat": 47.2302,
+   "lng": 11.884,
+   "data": {
+    "cat": "Schaubetrieb & Kulinarik",
+    "short": "Erlebniswelt der ältesten Brauerei Tirols.",
+    "desc": "Ausstellung rund um Bier und Brauhandwerk mit Shop. Ungefähr 1,5 Stunden einplanen.",
+    "street": "Bräuweg 1",
+    "zip": "6280",
+    "town": "Zell am Ziller",
+    "land": "AT",
+    "web": "https://www.zillertal-bier.at",
+    "video": "",
+    "busParking": true,
+    "parkFee": 0,
+    "parkNote": "Kostenlose Parkplätze für PKW und Busse",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 1.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": false,
+       "from": "10:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Mitte Mai–Okt Mo–Sa, Winter Mo–Fr; letzter Einlass 16:30"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@braukunsthaus.at",
+     "phone": "+43 5282 2366 90"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: zillertal-bier.at/braukunsthaus. Offen/prüfen: Eintrittspreise, Gruppenangebote"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Zillertal_Brauerrei_2010.jpg/1920px-Zillertal_Brauerrei_2010.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Zillertal_Brauerrei_2010.jpg",
+     "by": "Holger.Ellgaard",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Zillertal Brauerrei 2010.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Zillertalbier.JPG/1920px-Zillertalbier.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Zillertalbier.JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Zillertalbier.JPG"
+    }
+   ]
+  },
+  {
+   "name": "Hintertuxer Gletscher",
+   "lat": 47.0963,
+   "lng": 11.6805,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Ganzjährig geöffneter Gletscher mit Natur Eis Palast.",
+    "desc": "Panoramafahrt bis zur Gefrorenen Wand auf 3.250 m, 365 Tage im Jahr.",
+    "street": "Hintertux 794",
+    "zip": "6293",
+    "town": "Tux",
+    "land": "AT",
+    "web": "https://www.hintertuxergletscher.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 56,
+     "child": 34,
+     "childAge": "Jahrgang 2011–2016, unter 10 frei",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Panoramaticket Gefrorene Wand. Sommerbergalm retour 21 € / 13,50 €. Gruppenrabatt auf Anfrage."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      },
+      {
+       "open": true,
+       "from": "08:15",
+       "to": "16:30"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@hintertuxergletscher.at",
+     "phone": "+43 5287 8510"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: hintertuxergletscher.at (Ticketpreise). Offen/prüfen: Gruppenpreise, Natur-Eis-Palast-Preis, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hintertuxer_Gletscher_%28%C3%BCberblick%2C_2012%29.JPG/1920px-Hintertuxer_Gletscher_%28%C3%BCberblick%2C_2012%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Hintertuxer_Gletscher_(%C3%BCberblick,_2012).JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Hintertuxer Gletscher (überblick, 2012).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Hintertuxer_Gletscher%2C_Olperer_%283476_meter%29.JPG/1920px-Hintertuxer_Gletscher%2C_Olperer_%283476_meter%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Hintertuxer_Gletscher,_Olperer_(3476_meter).JPG",
+     "by": "CrabbyPatrick",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Hintertuxer Gletscher, Olperer (3476 meter).JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hintertuxer_Gletscher_Piste_5_Riepensattel.jpg/1920px-Hintertuxer_Gletscher_Piste_5_Riepensattel.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hintertuxer_Gletscher_Piste_5_Riepensattel.jpg",
+     "by": "Linie29",
+     "lic": "CC BY 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by/4.0",
+     "title": "Hintertuxer Gletscher Piste 5 Riepensattel.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Ötzi-Museum Bozen",
+   "lat": 46.4997,
+   "lng": 11.3485,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Südtiroler Archäologiemuseum mit dem Mann aus dem Eis.",
+    "desc": "Die 5.300 Jahre alte Gletschermumie Ötzi mit Kleidung und Ausrüstung.",
+    "street": "Museumstraße 43",
+    "zip": "39100",
+    "town": "Bozen",
+    "land": "IT",
+    "web": "https://www.iceman.it",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 13,
+     "child": 0,
+     "childAge": "unter 6 frei",
+     "senior": 10,
+     "groupMin": 20,
+     "groupPrice": 10,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Führung ab 15 Pers. 4 € p. P."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": false,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Montag Ruhetag außer Juli/August und Feiertage"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@iceman.it",
+     "phone": "+39 0471 320100"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: iceman.it. Offen/prüfen: Busparkplatz Bozen, Freiplätze"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BozenArchMuseum.jpg/1920px-BozenArchMuseum.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:BozenArchMuseum.jpg",
+     "by": "Hubert Berberich (HubiB)",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "BozenArchMuseum.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/ArchmuseumBozen_2023.jpeg/1920px-ArchmuseumBozen_2023.jpeg",
+     "src": "https://commons.wikimedia.org/wiki/File:ArchmuseumBozen_2023.jpeg",
+     "by": "Adrian Michael",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "ArchmuseumBozen 2023.jpeg"
+    }
+   ]
+  },
+  {
+   "name": "Messner Mountain Museum Firmian",
+   "lat": 46.492,
+   "lng": 11.301,
+   "data": {
+    "cat": "Museum & Ausstellung",
+    "short": "Reinhold Messners Museum auf Schloss Sigmundskron.",
+    "desc": "Begegnung Mensch und Berg in den Mauern der Burg über Bozen.",
+    "street": "Sigmundskronerstraße 53",
+    "zip": "39100",
+    "town": "Bozen",
+    "land": "IT",
+    "web": "https://www.messner-mountain-museum.it",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": 14,
+     "child": 6,
+     "childAge": "6–18 Jahre",
+     "senior": 12,
+     "groupMin": 15,
+     "groupPrice": 12,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Familienkarte 32 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Saison",
+       "from": "03-15",
+       "to": "11-10"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": false,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "10:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Donnerstag Ruhetag, letzter Einlass 17:00"
+    },
+    "contact": {
+     "person": "",
+     "email": "info@messner-mountain-museum.it",
+     "phone": "+39 0471 631264"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: messner-mountain-museum.it/de/besuch-planen. Offen/prüfen: Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bozen_-_Mai_2011_-_MMM_Firmian.jpg/1920px-Bozen_-_Mai_2011_-_MMM_Firmian.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Bozen_-_Mai_2011_-_MMM_Firmian.jpg",
+     "by": "Haering Juergen",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Bozen - Mai 2011 - MMM Firmian.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Messner_Mountain_Museum_Firmian_IMG_4695.jpg/1920px-Messner_Mountain_Museum_Firmian_IMG_4695.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Messner_Mountain_Museum_Firmian_IMG_4695.jpg",
+     "by": "Alexander Migl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Messner Mountain Museum Firmian IMG 4695.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FirmianHB2013-14.jpg/1920px-FirmianHB2013-14.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:FirmianHB2013-14.jpg",
+     "by": "Hubert Berberich (HubiB)",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "FirmianHB2013-14.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Wildpark Aurach",
+   "lat": 47.422,
+   "lng": 12.416,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Wildpark mit Steinböcken, Yaks und Murmeltieren bei Kitzbühel.",
+    "desc": "Rundweg durch den Bergwald mit heimischen und exotischen Tieren.",
+    "street": "",
+    "zip": "6371",
+    "town": "Aurach bei Kitzbühel",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026. Offen/prüfen: Alle Daten (Website nicht auslesbar)"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Aurach_bei_Kitzb%C3%BChel%2C_Wildpark%2C_Blick_zum_Staffkogel.jpg/1920px-Aurach_bei_Kitzb%C3%BChel%2C_Wildpark%2C_Blick_zum_Staffkogel.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Aurach_bei_Kitzb%C3%BChel,_Wildpark,_Blick_zum_Staffkogel.jpg",
+     "by": "Dguendel",
+     "lic": "CC BY 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by/4.0",
+     "title": "Aurach bei Kitzbühel, Wildpark, Blick zum Staffkogel.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aurach_bei_Kitzb%C3%BChel%2C_Wildpark%2C_Blick_ins_Tal.jpg/1920px-Aurach_bei_Kitzb%C3%BChel%2C_Wildpark%2C_Blick_ins_Tal.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Aurach_bei_Kitzb%C3%BChel,_Wildpark,_Blick_ins_Tal.jpg",
+     "by": "Dguendel",
+     "lic": "CC BY 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by/4.0",
+     "title": "Aurach bei Kitzbühel, Wildpark, Blick ins Tal.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Hexenwasser & Hohe Salve Söll",
+   "lat": 47.505,
+   "lng": 12.195,
+   "data": {
+    "cat": "Familie & Freizeit",
+    "short": "Erlebnisberg mit Wasser- und Naturspielwelt und Gipfel der Hohen Salve.",
+    "desc": "Zwei Gondelbahnen, Barfußweg, Wasserspiele und Panorama auf der Hohen Salve.",
+    "street": "Stampfanger 21",
+    "zip": "6306",
+    "town": "Söll",
+    "land": "AT",
+    "web": "https://www.hexenwasser.at",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 39,
+     "child": 19,
+     "childAge": "Jahrgang 2012–2022; Jugend 29,50 €",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Ab 13 Uhr 31 € / 15,50 €."
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Sommer",
+       "from": "05-06",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      },
+      {
+       "open": true,
+       "from": "08:45",
+       "to": "17:30"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": "+43 5333 5260"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: hexenwasser.at/oeffnugszeiten-tarife. Offen/prüfen: Gruppenpreise, Freiplätze, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/S%C3%B6ll_%E2%80%94_Hexenwasser_Spielwasserfahrzeuge.jpg/1920px-S%C3%B6ll_%E2%80%94_Hexenwasser_Spielwasserfahrzeuge.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:S%C3%B6ll_%E2%80%94_Hexenwasser_Spielwasserfahrzeuge.jpg",
+     "by": "User:Mattes",
+     "lic": "CC BY 2.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+     "title": "Söll — Hexenwasser Spielwasserfahrzeuge.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Familienurlaub_S%C3%B6ll_Hexenleiter.jpg/1920px-Familienurlaub_S%C3%B6ll_Hexenleiter.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Familienurlaub_S%C3%B6ll_Hexenleiter.jpg",
+     "by": "Skiwelt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Familienurlaub Söll Hexenleiter.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Gondelbahn_Hochs%C3%B6ll_%28Bergstation%29_und_Ladengesch%C3%A4ft_in_Form_eines_alten_Kochtopfes.jpg/1920px-Gondelbahn_Hochs%C3%B6ll_%28Bergstation%29_und_Ladengesch%C3%A4ft_in_Form_eines_alten_Kochtopfes.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gondelbahn_Hochs%C3%B6ll_(Bergstation)_und_Ladengesch%C3%A4ft_in_Form_eines_alten_Kochtopfes.jpg",
+     "by": "User:Mattes",
+     "lic": "CC BY 2.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+     "title": "Gondelbahn Hochsöll (Bergstation) und Ladengeschäft in Form eines alten Kochtopfes.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Ahornbahn Mayrhofen",
+   "lat": 47.161,
+   "lng": 11.866,
+   "data": {
+    "cat": "Bergbahn & Aussicht",
+    "short": "Österreichs größte Seilbahnkabine auf den Ahorn.",
+    "desc": "Bis zu 160 Personen pro Kabine, oben Panoramaweg und Adlerbühne.",
+    "street": "Ahornstraße 853",
+    "zip": "6290",
+    "town": "Mayrhofen",
+    "land": "AT",
+    "web": "https://www.mayrhofner-bergbahnen.com",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "08:30",
+       "to": "17:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "info@mayrhofner-bergbahnen.com",
+     "phone": "+43 5285 62277"
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: mayrhofner-bergbahnen.com. Offen/prüfen: Preise, Gruppen, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ahornbahn_Talstation.jpg/1920px-Ahornbahn_Talstation.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Ahornbahn_Talstation.jpg",
+     "by": "Axel Mauruszat",
+     "lic": "CC BY 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+     "title": "Ahornbahn Talstation.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/T-Mayrhofen-Ahornbahn-1.jpg/1920px-T-Mayrhofen-Ahornbahn-1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:T-Mayrhofen-Ahornbahn-1.jpg",
+     "by": "SchiDD",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "T-Mayrhofen-Ahornbahn-1.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Bergstation_der_Ahornbahn_bei_Mayrhofen.jpg/1920px-Bergstation_der_Ahornbahn_bei_Mayrhofen.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Bergstation_der_Ahornbahn_bei_Mayrhofen.jpg",
+     "by": "Gerd Fahrenhorst",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Bergstation der Ahornbahn bei Mayrhofen.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Schloss Herrenchiemsee",
+   "lat": 47.86,
+   "lng": 12.4,
+   "data": {
+    "cat": "Kultur & Brauchtum",
+    "short": "Ludwigs Versailles auf der Insel im Chiemsee.",
+    "desc": "Überfahrt ab Prien/Stock, Führung durch das Neue Schloss, König-Ludwig-Museum und Augustiner-Chorherrenstift.",
+    "street": "Herreninsel",
+    "zip": "83209",
+    "town": "Herrenchiemsee",
+    "land": "DE",
+    "web": "https://www.herrenchiemsee.de",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 4,
+    "prices": {
+     "adult": 14,
+     "child": 0,
+     "childAge": "unter 18 frei",
+     "senior": 13,
+     "groupMin": 15,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Gesamtkarte Insel ohne Schifffahrt. Gruppenreservierung ab 15 Personen."
+    },
+    "hours": {
+     "mode": "ganzjaehrig",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "18:00"
+      }
+     ],
+     "note": "Öffnungszeiten saisonal prüfen"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026, Quelle: herrenchiemsee.de. Offen/prüfen: Schifffahrtspreis, Busparkplatz Prien/Stock"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg/1920px-Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_New_Palace_Herrenchiemsee.jpg",
+     "by": "Carsten Steger",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Aerial image of the New Palace Herrenchiemsee.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Herrenchiemsee_Neues_Schloss_Ost_Auffahrtsallee.jpg/1920px-Herrenchiemsee_Neues_Schloss_Ost_Auffahrtsallee.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Herrenchiemsee_Neues_Schloss_Ost_Auffahrtsallee.jpg",
+     "by": "Isiwal",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Herrenchiemsee Neues Schloss Ost Auffahrtsallee.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Großer Ahornboden – Eng",
+   "lat": 47.402,
+   "lng": 11.566,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Über 2.000 Bergahorne im Talschluss des Karwendels.",
+    "desc": "Naturjuwel mit Almdorf Eng, erreichbar über die Mautstraße von Hinterriß.",
+    "street": "Eng",
+    "zip": "6215",
+    "town": "Hinterriß",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 3,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Mautstraße Hinterriß–Eng, Bustarif prüfen"
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Sommer",
+       "from": "05-01",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026. Offen/prüfen: Mauttarif Bus, Parken"
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Gro%C3%9Fer_Ahornboden.jpg/1920px-Gro%C3%9Fer_Ahornboden.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Ahornboden.jpg",
+     "by": "DKR91",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Großer Ahornboden.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/2010_Gro%C3%9Fer_Ahornboden-5.jpg/1920px-2010_Gro%C3%9Fer_Ahornboden-5.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:2010_Gro%C3%9Fer_Ahornboden-5.jpg",
+     "by": "Martin Geisler",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "2010 Großer Ahornboden-5.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gro%C3%9Fer_Ahornboden_bei_Eng_-_Bergahornwald.jpg/1920px-Gro%C3%9Fer_Ahornboden_bei_Eng_-_Bergahornwald.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Ahornboden_bei_Eng_-_Bergahornwald.jpg",
+     "by": "Hihiman",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Großer Ahornboden bei Eng - Bergahornwald.jpg"
+    }
+   ]
+  },
+  {
+   "name": "Wolfsklamm Stans",
+   "lat": 47.3664,
+   "lng": 11.7158,
+   "data": {
+    "cat": "Natur & Wandern",
+    "short": "Wildromantische Klamm mit Stegen hinauf zum Kloster St. Georgenberg.",
+    "desc": "Rund 350 Stufen und Holzstege entlang des Stanser Bachs, oben Einkehr im Wallfahrtskloster.",
+    "street": "",
+    "zip": "6135",
+    "town": "Stans",
+    "land": "AT",
+    "web": "",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "stay": 2.5,
+    "prices": {
+     "adult": null,
+     "child": null,
+     "childAge": "",
+     "senior": null,
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "saisonal",
+     "seasons": [
+      {
+       "label": "Sommer",
+       "from": "05-01",
+       "to": "10-31"
+      }
+     ],
+     "days": [
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      },
+      {
+       "open": true,
+       "from": "08:00",
+       "to": "18:00"
+      }
+     ],
+     "note": ""
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Öffentlich recherchiert am 06.11.2026. Offen/prüfen: Eintritt, Saison, Busparkplatz"
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wolfsklamm_2007a.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Wolfsklamm_2007a.jpg",
+     "by": "Wolfgang H. Wögerer, Wien",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Wolfsklamm 2007a.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/L05_787_Wolfsklamm%2C_talw%C3%A4rts.jpg/1920px-L05_787_Wolfsklamm%2C_talw%C3%A4rts.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:L05_787_Wolfsklamm,_talw%C3%A4rts.jpg",
+     "by": "Falk2",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "L05 787 Wolfsklamm, talwärts.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/L05_788_Wolfsklamm%2C_Stauwerk.jpg/1920px-L05_788_Wolfsklamm%2C_Stauwerk.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:L05_788_Wolfsklamm,_Stauwerk.jpg",
+     "by": "Falk2",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "L05 788 Wolfsklamm, Stauwerk.jpg"
+    }
+   ]
+  }
+ ],
+ "fotos": "Fotos: Wikimedia Commons, freie Lizenzen (CC BY, CC BY-SA, CC0, gemeinfrei). Bildnachweis wird am Foto angezeigt."
+}
