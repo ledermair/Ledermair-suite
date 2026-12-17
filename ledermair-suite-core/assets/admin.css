@@ -1,0 +1,73 @@
+/* Ledermair Suite Core – Admin */
+.ldm-wrap .ldm-einleitung { max-width: 860px; font-size: 14px; }
+.ldm-wrap .ldm-unterzeile { color: #646970; margin-top: -4px; }
+.ldm-wrap .ldm-klein { font-size: 12px; color: #646970; font-weight: normal; }
+.ldm-wrap .ldm-rot { color: #b32d2e; }
+.ldm-wrap .ldm-gruen { color: #007017; font-size: 12px; }
+.ldm-wrap .ldm-einheit { color: #50575e; }
+.ldm-wrap .ldm-hinweis-box { max-width: 860px; background: #fff; border-left: 4px solid #72aee6; padding: 10px 14px; box-shadow: 0 1px 1px rgba(0,0,0,.04); }
+.ldm-tabelle th.num, .ldm-tabelle td.num { text-align: right; white-space: nowrap; }
+.ldm-tabelle tr.ldm-inaktiv td { opacity: .6; }
+.ldm-tabelle code { font-size: 11px; }
+.ldm-schmal { max-width: 860px; }
+.ldm-maut { max-width: 860px; }
+.ldm-maut .ldm-zahl { width: 6em; }
+.ldm-zahl { width: 7em; }
+.ldm-paar { display: inline-block; margin: 0 14px 6px 0; white-space: nowrap; }
+.ldm-kaestchen label { display: inline-block; min-width: 190px; margin: 0 8px 6px 0; }
+.ldm-inline { display: inline; }
+.ldm-inline .ldm-link { color: #2271b1; text-decoration: underline; }
+.ldm-bild img { display: block; max-width: 240px; max-height: 160px; margin-bottom: 6px; border: 1px solid #dcdcde; border-radius: 4px; }
+.ldm-entfernen { color: #b32d2e !important; }
+.ldm-wiederholen { max-width: 1100px; }
+.ldm-wiederholen td { vertical-align: middle; }
+.ldm-schritte li { margin-bottom: 6px; font-size: 14px; }
+
+/* Kacheln */
+.ldm-kacheln { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0 24px; }
+.ldm-kachel { display: flex; flex-direction: column; gap: 4px; min-width: 200px; padding: 16px 20px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; text-decoration: none; color: #1d2327; }
+.ldm-kachel:hover, .ldm-kachel:focus { border-color: #2271b1; }
+.ldm-kachel-zahl { font-size: 32px; font-weight: 600; line-height: 1.1; color: #1d4e89; }
+.ldm-kachel-warnung { border-color: #dba617; }
+.ldm-kachel-warnung .ldm-kachel-zahl { color: #996800; }
+
+/* Sitzplan-Farben (Editor, Vorschau, Import) */
+.ldm-f-S { background: #e7f0fa; border-color: #2271b1 !important; color: #1d4e89; }
+.ldm-f-R { background: #fcf0d6; border-color: #dba617 !important; color: #6b4f00; }
+.ldm-f-D { background: #e6f4ea; border-color: #00a32a !important; color: #00450c; }
+.ldm-f-W { background: #f0e8f7; border-color: #8c5fb3 !important; color: #4c2a6b; }
+.ldm-f-L { background: transparent; border-color: #dcdcde !important; border-style: dashed !important; }
+
+.ldm-sitzplan { margin: 8px 0 4px; }
+.ldm-sp-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
+.ldm-sp-wz i { display: inline-block; width: 12px; height: 12px; border: 1px solid; border-radius: 2px; vertical-align: -1px; }
+.ldm-sp-wz[aria-pressed="true"] { background: #2271b1 !important; border-color: #2271b1 !important; color: #fff !important; }
+.ldm-sp-vorlage { margin-left: 12px; }
+.ldm-sp-flaeche { display: block; width: max-content; padding: 10px 12px 12px; background: #fff; border: 2px solid #c3c4c7; border-radius: 28px 28px 10px 10px; margin-bottom: 8px; }
+.ldm-sp-front { text-align: center; font-size: 11px; color: #646970; margin-bottom: 8px; }
+.ldm-sp-reihe { display: flex; align-items: center; gap: 4px; margin-bottom: 4px; }
+.ldm-sp-feld { width: 40px; height: 34px; border: 1px solid; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; padding: 0; }
+.ldm-sp-feld.ldm-sp-gang { margin: 0 6px; }
+.ldm-sp-feld:focus { outline: 2px solid #1d2327; outline-offset: 1px; }
+.ldm-sp-mini { width: 22px; height: 22px; border: 0; background: transparent; color: #8c8f94; cursor: pointer; font-size: 15px; line-height: 1; padding: 0; }
+.ldm-sp-mini:hover, .ldm-sp-mini:focus { color: #2271b1; }
+.ldm-sp-weg:hover, .ldm-sp-weg:focus { color: #b32d2e; }
+.ldm-sp-info { font-weight: 600; }
+
+.ldm-mini-plan { display: inline-block; padding: 3px; border: 1px solid #c3c4c7; border-radius: 8px 8px 3px 3px; background: #fff; }
+.ldm-mini-plan div { display: flex; gap: 1px; margin-bottom: 1px; }
+.ldm-mini-plan i { display: block; width: 7px; height: 7px; border: 1px solid; border-radius: 1px; }
+.ldm-mini-plan i:nth-child(3) { margin: 0 2px; }
+
+/* Adresssuche, Probe-Rechner */
+.ldm-suche { margin-top: 6px; }
+.ldm-treffer { margin: 4px 0 0; }
+.ldm-treffer li { margin: 2px 0; }
+.ldm-treffer .ldm-gewaehlt { color: #007017; }
+.ldm-nowrap { white-space: nowrap; }
+.ldm-summe { margin-top: 12px; }
+.ldm-summe td, .ldm-summe th { font-size: 14px; }
+.ldm-wrap .ldm-shortcodes td { vertical-align: top; }
+.ldm-wrap .ldm-shortcodes code.ldm-sc { font-size: 13px; font-weight: 600; }
+.ldm-wrap .ldm-liste { margin: 0; }
+.ldm-wrap .ldm-liste li { margin: 0 0 2px; }

@@ -1,0 +1,19 @@
+/* Ledermair Suite – Darstellung im Editor (ab Core 0.12.0).
+   Zeigt Texte so, wie sie in der E-Mail bzw. auf der Website erscheinen: Schrift Raleway, Größen und Abstände aus diesem Stylesheet –
+   nicht aus eingefügten Formatierungen. */
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/raleway-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/raleway-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/raleway-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/raleway-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/raleway-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/raleway-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+body.ldm-editor-inhalt{font-family:"Raleway","Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;color:#1f2a30;max-width:640px;margin:14px 18px;background:#fff}
+body.ldm-editor-inhalt p{margin:0 0 14px}
+body.ldm-editor-inhalt h2{font-size:18px;line-height:1.3;margin:20px 0 8px;color:#018184;font-weight:700}
+body.ldm-editor-inhalt h3{font-size:16px;line-height:1.3;margin:18px 0 8px;color:#018184;font-weight:700}
+body.ldm-editor-inhalt ul,body.ldm-editor-inhalt ol{margin:0 0 14px;padding-left:22px}
+body.ldm-editor-inhalt li{margin:0 0 4px}
+body.ldm-editor-inhalt a{color:#018184}
+body.ldm-editor-inhalt blockquote{margin:0 0 14px;padding:8px 14px;border-left:4px solid #F28D5F;background:#eef6f6}
+body.ldm-editor-inhalt hr{border:0;border-top:1px solid #d5e6e7;margin:18px 0}
+body.ldm-editor-inhalt strong,body.ldm-editor-inhalt b{font-weight:700}

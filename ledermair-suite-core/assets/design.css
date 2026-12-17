@@ -1,0 +1,67 @@
+/* Ledermair Suite – einheitliches Design im WordPress-Admin (ab Core 0.7.0).
+   Gilt auf allen Seiten unter „Ledermair“ (Core und Module, Body-Klasse .ldm-design).
+   Die Apps der Module (Reisebuchung, Ausflugsziele, Tirol erFAHREN) bringen ihr eigenes, gleiches Design mit. */
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/raleway-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/raleway-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/raleway-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/raleway-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/raleway-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/raleway-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+
+body.ldm-design{
+  --ldm-pri:#018184; --ldm-pri-dunkel:#016a6d; --ldm-pri-soft:#e6f2f3; --ldm-sunk:#f2f7f7; --ldm-linie:#d5e6e7;
+  --ldm-cta:#F28D5F; --ldm-ink:#1f2626; --ldm-muted:#566566; --ldm-f:"Raleway","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+body.ldm-design #wpcontent, body.ldm-design #wpbody-content{background:var(--ldm-sunk)}
+body.ldm-design #wpbody-content{font-family:var(--ldm-f);color:var(--ldm-ink)}
+body.ldm-design #wpbody-content .wrap{font-size:14px}
+body.ldm-design #wpbody-content .wrap h1,body.ldm-design #wpbody-content .wrap h2,body.ldm-design #wpbody-content .wrap h3{font-family:var(--ldm-f);color:var(--ldm-pri-dunkel);font-weight:700;letter-spacing:-.01em}
+body.ldm-design #wpbody-content .wrap h1{font-size:26px;line-height:1.25}
+body.ldm-design #wpbody-content .wrap h2{font-size:19px;margin-top:1.6em}
+body.ldm-design #wpbody-content a{color:var(--ldm-pri)}
+body.ldm-design #wpbody-content a:hover,body.ldm-design #wpbody-content a:focus{color:var(--ldm-pri-dunkel)}
+body.ldm-design #wpbody-content p,body.ldm-design #wpbody-content td,body.ldm-design #wpbody-content th,body.ldm-design #wpbody-content label,body.ldm-design #wpbody-content li{font-family:var(--ldm-f)}
+
+/* Knöpfe */
+body.ldm-design #wpbody-content .button,body.ldm-design #wpbody-content .page-title-action{font-family:var(--ldm-f);font-weight:600;border-radius:50px;border:1px solid var(--ldm-pri);color:var(--ldm-pri);background:#fff;padding:0 16px;min-height:32px;line-height:30px;box-shadow:none;transition:background .15s,color .15s}
+body.ldm-design #wpbody-content .button:hover,body.ldm-design #wpbody-content .page-title-action:hover{background:var(--ldm-pri-soft);color:var(--ldm-pri-dunkel);border-color:var(--ldm-pri-dunkel)}
+body.ldm-design #wpbody-content .button-primary,body.ldm-design #wpbody-content input[type=submit].button-primary{background:var(--ldm-pri);border-color:var(--ldm-pri);color:#fff}
+body.ldm-design #wpbody-content .button-primary:hover,body.ldm-design #wpbody-content .button-primary:focus{background:var(--ldm-pri-dunkel);border-color:var(--ldm-pri-dunkel);color:#fff}
+body.ldm-design #wpbody-content .button-small{min-height:26px;line-height:24px;padding:0 12px;font-size:12px}
+body.ldm-design #wpbody-content .button-link-delete{border:0;background:none;color:#b42318;border-radius:0;padding:0;min-height:0;line-height:inherit}
+body.ldm-design #wpbody-content .button:focus,body.ldm-design #wpbody-content input:focus,body.ldm-design #wpbody-content select:focus,body.ldm-design #wpbody-content textarea:focus{border-color:var(--ldm-pri);box-shadow:0 0 0 2px rgba(1,129,132,.25);outline:none}
+
+/* Formulare */
+body.ldm-design #wpbody-content input[type=text],body.ldm-design #wpbody-content input[type=email],body.ldm-design #wpbody-content input[type=url],body.ldm-design #wpbody-content input[type=number],body.ldm-design #wpbody-content input[type=date],body.ldm-design #wpbody-content input[type=password],body.ldm-design #wpbody-content input[type=search],body.ldm-design #wpbody-content select,body.ldm-design #wpbody-content textarea{border:1px solid var(--ldm-linie);border-radius:8px;font-family:var(--ldm-f)}
+body.ldm-design #wpbody-content .form-table{background:#fff;border:1px solid var(--ldm-linie);border-radius:14px;border-collapse:separate;padding:6px 16px}
+body.ldm-design #wpbody-content .form-table th{font-weight:600;color:var(--ldm-ink)}
+body.ldm-design #wpbody-content .form-table td .description,body.ldm-design #wpbody-content .description{color:var(--ldm-muted)}
+body.ldm-design #wpbody-content input[type=checkbox],body.ldm-design #wpbody-content input[type=radio]{accent-color:var(--ldm-pri)}
+
+/* Tabellen */
+body.ldm-design #wpbody-content .widefat{border:1px solid var(--ldm-linie);border-radius:14px;overflow:hidden;border-collapse:separate;border-spacing:0;box-shadow:none}
+body.ldm-design #wpbody-content .widefat thead th,body.ldm-design #wpbody-content .widefat thead td,body.ldm-design #wpbody-content .widefat tfoot th{background:var(--ldm-pri-soft);color:var(--ldm-pri-dunkel);font-weight:700;border-bottom:1px solid var(--ldm-linie)}
+body.ldm-design #wpbody-content .striped>tbody>:nth-child(odd){background:#f8fbfb}
+body.ldm-design #wpbody-content .widefat td,body.ldm-design #wpbody-content .widefat th{padding:10px 12px}
+body.ldm-design #wpbody-content .row-title{color:var(--ldm-pri-dunkel);font-weight:700}
+
+/* Reiter, Filter, Hinweise */
+body.ldm-design #wpbody-content .nav-tab-wrapper{border-bottom:1px solid var(--ldm-linie)}
+body.ldm-design #wpbody-content .nav-tab{font-family:var(--ldm-f);font-weight:600;background:transparent;border:0;border-bottom:3px solid transparent;color:var(--ldm-muted);margin-left:0;margin-right:6px}
+body.ldm-design #wpbody-content .nav-tab-active,body.ldm-design #wpbody-content .nav-tab:hover{color:var(--ldm-pri-dunkel);border-bottom-color:var(--ldm-pri);background:transparent}
+body.ldm-design #wpbody-content .subsubsub a.current{color:var(--ldm-pri-dunkel);font-weight:700}
+body.ldm-design #wpbody-content .notice{border-radius:10px}
+body.ldm-design #wpbody-content .notice-success{border-left-color:var(--ldm-pri)}
+body.ldm-design #wpbody-content .postbox{border-radius:14px;border-color:var(--ldm-linie)}
+
+/* Reiter der Module (oben auf jeder Modul-Seite) */
+body.ldm-design .ldm-modul-nav{background:#fff;border:1px solid var(--ldm-linie);border-radius:50px;padding:6px 10px;font-family:var(--ldm-f);gap:4px}
+body.ldm-design .ldm-modul-nav b{color:var(--ldm-pri-dunkel);font-size:14px;margin:0 10px 0 6px}
+body.ldm-design .ldm-modul-nav a{border-radius:50px;padding:6px 14px;font-weight:600;color:var(--ldm-ink)}
+body.ldm-design .ldm-modul-nav a:hover{background:var(--ldm-pri-soft);color:var(--ldm-pri-dunkel)}
+body.ldm-design .ldm-modul-nav a.aktiv{background:var(--ldm-pri);color:#fff}
+
+/* Kacheln der Übersicht */
+body.ldm-design .ldm-kachel{border-radius:14px;border-color:var(--ldm-linie)}
+body.ldm-design .ldm-kachel:hover{border-color:var(--ldm-pri)}
+body.ldm-design .ldm-kachel-zahl{color:var(--ldm-pri)}

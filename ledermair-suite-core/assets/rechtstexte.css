@@ -1,0 +1,24 @@
+/* Ledermair Suite – Fenster für AGB/Datenschutz (ab Core 0.14.0) */
+html.ldm-recht-offen{overflow:hidden}
+.ldm-recht{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:16px;font-family:"Raleway","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2626}
+.ldm-recht-hg{position:absolute;inset:0;background:rgba(15,30,30,.55)}
+.ldm-recht-fenster{position:relative;background:#fff;border-radius:18px;width:min(820px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden}
+.ldm-recht-kopf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid #d5e6e7}
+/* ab 0.14.1: Theme-Vorgaben (z. B. Großbuchstaben am Wortanfang bei Knöpfen) nicht übernehmen */
+.ldm-recht,.ldm-recht *{text-transform:none!important;letter-spacing:normal!important}
+.ldm-recht h2,.ldm-recht h3,.ldm-recht h4{font-family:inherit}
+.ldm-recht button,.ldm-recht a{font-family:inherit!important;text-decoration-thickness:auto}
+.ldm-recht-kopf h2{margin:0;font-size:20px;line-height:1.3;color:#016a6d;font-weight:700}
+.ldm-recht-zu{border:0;background:#eef6f6;color:#016a6d;width:36px;height:36px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer;flex:none}
+.ldm-recht-text{overflow:auto;padding:16px 22px;font-size:15px;line-height:1.6;outline:0}
+.ldm-recht-text h2{font-size:18px;margin:18px 0 6px;color:#016a6d}.ldm-recht-text h3,.ldm-recht-text h4{font-size:16px;margin:14px 0 6px;color:#016a6d}
+.ldm-recht-text p{margin:0 0 10px}.ldm-recht-text ul,.ldm-recht-text ol{margin:0 0 10px;padding-left:22px}
+.ldm-recht-text a{color:#018184}.ldm-recht-text table{border-collapse:collapse;margin:0 0 10px}.ldm-recht-text td,.ldm-recht-text th{border:1px solid #d5e6e7;padding:4px 8px;text-align:left}
+.ldm-recht-laedt,.ldm-recht-version{color:#566566;font-size:13px}
+.ldm-recht-fuss{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 22px;border-top:1px solid #d5e6e7;background:#f7fbfb}
+.ldm-recht-neu{color:#018184;font-size:14px}
+.ldm-recht-knoepfe{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+.ldm-recht-k{border-radius:999px;padding:10px 20px;font:600 15px/1.2 inherit;font-family:inherit;cursor:pointer;border:2px solid #018184}
+.ldm-recht-k.haupt{background:#F28D5F;border-color:#F28D5F;color:#1f1209}.ldm-recht-k.zweit{background:#fff;color:#016a6d}
+.ldm-recht-k:focus-visible,.ldm-recht-zu:focus-visible{outline:3px solid #018184;outline-offset:2px}
+@media (max-width:600px){.ldm-recht{padding:0}.ldm-recht-fenster{border-radius:0;max-height:100%;height:100%}.ldm-recht-k{flex:1}.ldm-recht-knoepfe{width:100%}}
