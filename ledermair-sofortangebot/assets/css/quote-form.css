@@ -1,0 +1,1045 @@
+/*
+ * Ledermair Sofortangebot – Formular (mobile first).
+ *
+ * Ab 1.4.0 im Ledermair-Design: Schrift Raleway und Farben kommen aus dem Core (Stylesheet „ldm-marke“,
+ * Variablen --ldm-…). Ohne Core greifen dieselben Werte als Standard.
+ */
+
+.lmq {
+	--lmq-accent: var(--ldm-pri, #018184);
+	--lmq-accent-dark: var(--ldm-pri-dunkel, #016a6d);
+	--lmq-accent-contrast: var(--ldm-pri-ink, #fff);
+	--lmq-text: var(--ldm-ink, #1f2626);
+	--lmq-muted: var(--ldm-muted, #566566);
+	--lmq-surface: var(--ldm-flaeche, #fff);
+	--lmq-soft: var(--ldm-sunk, #eef6f6);
+	--lmq-border: var(--ldm-linie, #d5e6e7);
+	--lmq-error: var(--ldm-fehler, #b42318);
+	--lmq-radius: var(--ldm-radius, 18px);
+	--lmq-gap: 1rem;
+
+	color: var(--lmq-text);
+	font-family: var(--ldm-schrift, "Raleway", "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+	font-size: 16px;
+	line-height: 1.55;
+	max-width: 44rem;
+	margin-inline: auto;
+}
+
+.lmq *,
+.lmq *::before,
+.lmq *::after {
+	box-sizing: border-box;
+}
+
+.lmq [hidden] {
+	display: none !important;
+}
+
+.lmq-title {
+	margin: 0 0 0.25rem;
+}
+
+.lmq-intro {
+	margin: 0 0 1.25rem;
+	color: var(--lmq-muted);
+}
+
+/* Abschnitte */
+
+.lmq-step {
+	border: 1px solid var(--lmq-border);
+	border-radius: var(--lmq-radius);
+	background: var(--lmq-surface);
+	padding: 1rem;
+	margin: 0 0 var(--lmq-gap);
+	min-width: 0;
+}
+
+.lmq-step-title {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	font-weight: 700;
+	font-size: 1.1rem;
+	padding: 0 0.25rem;
+}
+
+.lmq-step-no {
+	display: inline-grid;
+	place-items: center;
+	width: 1.75rem;
+	height: 1.75rem;
+	border-radius: 50%;
+	background: var(--lmq-accent);
+	color: var(--lmq-accent-contrast);
+	font-size: 0.95rem;
+}
+
+/* Felder */
+
+.lmq-field {
+	position: relative;
+	margin: 0.75rem 0 0;
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.lmq-field label,
+.lmq-label {
+	display: block;
+	font-weight: 600;
+	margin: 0 0 0.3rem;
+}
+
+.lmq input[type="text"],
+.lmq input[type="number"],
+.lmq input[type="date"],
+.lmq input[type="time"],
+.lmq select {
+	width: 100%;
+	min-height: 48px;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	font-size: max(16px, 1rem); /* Verhindert Zoom beim Antippen auf iOS. */
+}
+
+.lmq input:focus-visible,
+.lmq select:focus-visible,
+.lmq button:focus-visible,
+.lmq a:focus-visible {
+	outline: 3px solid color-mix(in srgb, var(--lmq-accent) 60%, transparent);
+	outline-offset: 2px;
+}
+
+.lmq input[aria-invalid="true"] {
+	border-color: var(--lmq-error);
+}
+
+.lmq-error {
+	color: var(--lmq-error);
+	font-size: 0.9rem;
+	margin: 0.3rem 0 0;
+}
+
+.lmq-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 0.75rem;
+}
+
+.lmq-row > .lmq-field {
+	flex: 1 1 9rem;
+}
+
+/* Vorschlagsliste */
+
+.lmq-suggestions {
+	position: absolute;
+	z-index: 20;
+	left: 0;
+	right: 0;
+	margin: 0.25rem 0 0;
+	padding: 0.25rem 0;
+	list-style: none;
+	background: var(--lmq-surface);
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+	max-height: 16rem;
+	overflow-y: auto;
+}
+
+.lmq-suggestion,
+.lmq-suggestion-empty {
+	padding: 0.7rem 0.9rem;
+	min-height: 44px;
+}
+
+.lmq-suggestion {
+	cursor: pointer;
+}
+
+.lmq-suggestion:hover,
+.lmq-suggestion[aria-selected="true"] {
+	background: var(--lmq-soft);
+}
+
+.lmq-suggestion-empty {
+	color: var(--lmq-muted);
+	font-size: 0.9rem;
+}
+
+/* Route als Liste wie bei Google Maps (ab 1.3.0) */
+
+.lmq-route {
+	position: relative;
+}
+
+.lmq-route-section {
+	margin: 1.25rem 0 0;
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--lmq-muted);
+}
+
+.lmq-route-point {
+	position: relative;
+	padding-left: 2.5rem;
+}
+
+.lmq-route-point::before {
+	content: attr(data-badge);
+	position: absolute;
+	left: 0;
+	top: 2rem;
+	width: 1.75rem;
+	height: 1.75rem;
+	border-radius: 50%;
+	background: var(--lmq-accent);
+	color: var(--lmq-accent-contrast);
+	font-size: 0.85rem;
+	font-weight: 700;
+	line-height: 1.75rem;
+	text-align: center;
+	z-index: 1;
+}
+
+/* senkrechte Verbindungslinie zwischen den Punkten */
+.lmq-route-point::after {
+	content: "";
+	position: absolute;
+	left: calc(0.875rem - 1px);
+	top: 2rem;
+	bottom: -1.5rem;
+	border-left: 2px dotted var(--lmq-border);
+}
+
+.lmq-stop.lmq-route-point::before {
+	background: var(--lmq-surface);
+	color: var(--lmq-accent);
+	border: 2px solid var(--lmq-accent);
+	line-height: calc(1.75rem - 4px);
+	top: 0.6rem;
+}
+
+.lmq-stop.lmq-route-point::after {
+	top: 0.6rem;
+}
+
+.lmq-stops {
+	min-height: 0.5rem;
+	border-radius: 8px;
+	transition: background 0.15s;
+}
+
+.lmq-route.is-sorting .lmq-stops {
+	min-height: 3rem;
+	outline: 2px dashed var(--lmq-border);
+	outline-offset: 2px;
+}
+
+.lmq-route-add {
+	margin-left: 2.5rem;
+}
+
+.lmq-route-hint {
+	margin: 0.75rem 0 0;
+	font-size: 0.85rem;
+	color: var(--lmq-muted);
+}
+
+.lmq-stop {
+	padding-top: 0.25rem;
+	padding-bottom: 0.25rem;
+	margin: 0.75rem 0 0;
+	background: var(--lmq-surface);
+	border-radius: 8px;
+}
+
+.lmq-stop.is-dragging {
+	background: var(--lmq-soft);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+	z-index: 2;
+}
+
+.lmq-drag {
+	flex: 0 0 auto;
+	width: 2.25rem;
+	height: 2.25rem;
+	padding: 0;
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	background: var(--lmq-surface);
+	color: var(--lmq-muted);
+	font-size: 1.1rem;
+	line-height: 1;
+	cursor: grab;
+	touch-action: none;
+}
+
+.lmq-drag:focus-visible {
+	outline: 3px solid var(--lmq-accent);
+	outline-offset: 2px;
+}
+
+.lmq-stop.is-dragging .lmq-drag {
+	cursor: grabbing;
+}
+
+.lmq-sr-only {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+/* Fahrplan im Ergebnis (ab 1.3.0) */
+
+.lmq-tt-head {
+	margin: 1rem 0 0.25rem;
+	font-size: 1rem;
+}
+
+.lmq-tt {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.95rem;
+}
+
+.lmq-tt th {
+	text-align: left;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	color: var(--lmq-muted);
+	border-bottom: 1px solid var(--lmq-border);
+	padding: 0.25rem 0.5rem 0.25rem 0;
+}
+
+.lmq-tt td {
+	padding: 0.4rem 0.5rem 0.4rem 0;
+	border-bottom: 1px solid var(--lmq-border);
+	vertical-align: top;
+}
+
+.lmq-tt-time {
+	width: 4.5rem;
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.lmq-tt-time small {
+	font-weight: 400;
+	color: var(--lmq-muted);
+}
+
+.lmq-tt-dot {
+	display: inline-block;
+	width: 0.6rem;
+	height: 0.6rem;
+	margin-right: 0.5rem;
+	border-radius: 50%;
+	border: 2px solid var(--lmq-accent);
+	vertical-align: 0.05em;
+}
+
+.lmq-tt-start .lmq-tt-dot,
+.lmq-tt-ziel .lmq-tt-dot {
+	background: var(--lmq-accent);
+}
+
+.lmq-tt-start .lmq-tt-place,
+.lmq-tt-ziel .lmq-tt-place {
+	font-weight: 700;
+}
+
+.lmq-tt-lenkpause td {
+	color: var(--lmq-muted);
+	font-style: italic;
+}
+
+.lmq-tt-lenkpause .lmq-tt-dot {
+	border-style: dotted;
+}
+
+.lmq-tt-note {
+	color: var(--lmq-muted);
+	font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+	.lmq-tt th:last-child,
+	.lmq-tt td.lmq-tt-note {
+		display: none;
+	}
+}
+
+.lmq-stop-head {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+}
+
+.lmq-stop-head select {
+	flex: 1 1 0;
+}
+
+/* Auswahl Tagesfahrt / Mehrtägig */
+
+.lmq-segmented {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	border: 1px solid var(--lmq-border);
+	border-radius: 10px;
+	overflow: hidden;
+	margin: 0.75rem 0 0;
+}
+
+.lmq-segmented label {
+	position: relative;
+	margin: 0;
+}
+
+.lmq-segmented input {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+}
+
+.lmq-segmented span {
+	display: grid;
+	place-items: center;
+	min-height: 48px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.lmq-segmented input:checked + span {
+	background: var(--lmq-accent);
+	color: var(--lmq-accent-contrast);
+}
+
+.lmq-segmented input:focus-visible + span {
+	outline: 3px solid color-mix(in srgb, var(--lmq-accent) 60%, transparent);
+	outline-offset: -3px;
+}
+
+/* Checkboxen und Wunsch-Chips */
+
+.lmq-check {
+	display: flex;
+	gap: 0.6rem;
+	align-items: flex-start;
+	margin: 1rem 0 0;
+	cursor: pointer;
+}
+
+.lmq-check input,
+.lmq-chip input {
+	width: 1.25rem;
+	height: 1.25rem;
+	margin: 0.15rem 0 0;
+	accent-color: var(--lmq-accent);
+	flex: none;
+}
+
+.lmq-check small {
+	display: block;
+	color: var(--lmq-muted);
+}
+
+.lmq-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.lmq-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	min-height: 44px;
+	padding: 0.4rem 0.8rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+.lmq-chip:has(input:checked) {
+	border-color: var(--lmq-accent);
+	background: var(--lmq-soft);
+}
+
+/* Schaltflächen */
+
+.lmq-button {
+	display: block;
+	width: 100%;
+	min-height: 52px;
+	padding: 0.8rem 1.25rem;
+	border: 0;
+	border-radius: 10px;
+	background: var(--lmq-accent);
+	color: var(--lmq-accent-contrast);
+	font: inherit;
+	font-weight: 700;
+	font-size: 1.05rem;
+	cursor: pointer;
+}
+
+.lmq-button:disabled {
+	opacity: 0.7;
+	cursor: progress;
+}
+
+.lmq-link-button {
+	background: none;
+	border: 0;
+	padding: 0.75rem 0;
+	min-height: 44px;
+	color: var(--lmq-accent);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.lmq-icon-button {
+	flex: none;
+	width: 44px;
+	height: 44px;
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font-size: 1.4rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.lmq-message {
+	padding: 0.8rem 1rem;
+	border-radius: 8px;
+	border: 1px solid var(--lmq-error);
+	color: var(--lmq-error);
+	background: color-mix(in srgb, var(--lmq-error) 6%, var(--lmq-surface));
+	margin: 0 0 var(--lmq-gap);
+}
+
+/* Ergebnis */
+
+.lmq-result {
+	margin: 1.5rem 0 0;
+	scroll-margin-top: 1rem;
+}
+
+.lmq-result:focus {
+	outline: none;
+}
+
+.lmq-card {
+	border: 1px solid var(--lmq-border);
+	border-radius: var(--lmq-radius);
+	background: var(--lmq-surface);
+	padding: 1rem;
+	margin: 0 0 var(--lmq-gap);
+}
+
+.lmq-card-price {
+	border: 2px solid var(--lmq-accent);
+	background: var(--lmq-soft);
+	text-align: center;
+}
+
+.lmq-result-title,
+.lmq-card-title {
+	margin: 0 0 0.5rem;
+	font-size: 1.05rem;
+}
+
+.lmq-range {
+	font-size: clamp(1.9rem, 8vw, 2.6rem);
+	font-weight: 800;
+	line-height: 1.15;
+	margin: 0.25rem 0;
+	color: var(--lmq-accent);
+	font-variant-numeric: tabular-nums;
+}
+
+.lmq-onrequest {
+	font-size: 1.1rem;
+	font-weight: 600;
+}
+
+.lmq-notice,
+.lmq-meta {
+	color: var(--lmq-muted);
+	font-size: 0.92rem;
+	margin: 0.25rem 0 0;
+}
+
+.lmq-bus {
+	display: grid;
+	gap: 0.75rem;
+	margin: 0.5rem 0 0;
+}
+
+.lmq-bus-image {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.lmq-bus-name {
+	font-weight: 700;
+	font-size: 1.1rem;
+	margin: 0;
+}
+
+.lmq-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem;
+	list-style: none;
+	padding: 0;
+	margin: 0.5rem 0;
+}
+
+.lmq-tags li {
+	font-size: 0.85rem;
+	padding: 0.15rem 0.6rem;
+	border-radius: 999px;
+	background: var(--lmq-soft);
+}
+
+.lmq-options {
+	display: grid;
+	gap: 0.5rem;
+}
+
+.lmq-option {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.75rem;
+	width: 100%;
+	min-height: 52px;
+	padding: 0.6rem 0.9rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 10px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.lmq-option:hover {
+	border-color: var(--lmq-accent);
+}
+
+.lmq-option-side {
+	font-weight: 700;
+	white-space: nowrap;
+	color: var(--lmq-accent);
+}
+
+/* Flex-Leiste: auf dem Handy waagrecht wischbar */
+
+.lmq-flex {
+	display: flex;
+	gap: 0.5rem;
+	overflow-x: auto;
+	scroll-snap-type: x proximity;
+	align-items: flex-start;
+	padding: 0.25rem 0.1rem 0.5rem;
+	margin: 0 -0.1rem;
+}
+
+.lmq-flex-day {
+	flex: 0 0 8.5rem;
+	scroll-snap-align: start;
+	display: grid;
+	gap: 0.2rem;
+	align-content: start;
+	padding: 0.6rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 10px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.lmq-flex-day.is-best {
+	border-color: var(--lmq-accent);
+	background: var(--lmq-soft);
+}
+
+.lmq-flex-day.is-current {
+	box-shadow: inset 0 0 0 2px var(--lmq-accent);
+}
+
+.lmq-flex-day.is-unavailable {
+	color: var(--lmq-muted);
+}
+
+.lmq-flex-weekday {
+	font-size: 0.85rem;
+	color: var(--lmq-muted);
+}
+
+.lmq-flex-price {
+	font-weight: 700;
+	font-size: 0.95rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.lmq-flex-badge {
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: var(--lmq-accent);
+}
+
+.lmq-actions {
+	display: grid;
+	gap: 0.25rem;
+	justify-items: center;
+}
+
+/* Karte */
+
+.lmq-card-map {
+	padding: 0;
+	overflow: hidden;
+}
+
+.lmq-map {
+	position: relative;
+	height: 260px;
+	overflow: hidden;
+	background: color-mix(in srgb, var(--lmq-text) 6%, var(--lmq-surface));
+}
+
+.lmq-map-tiles img {
+	position: absolute;
+	width: 256px;
+	height: 256px;
+	max-width: none;
+	user-select: none;
+}
+
+.lmq-map-overlay {
+	position: absolute;
+	inset: 0;
+	overflow: visible;
+}
+
+.lmq-map-casing {
+	fill: none;
+	stroke: #fff;
+	stroke-width: 8;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	opacity: 0.9;
+}
+
+.lmq-map-line {
+	fill: none;
+	stroke: var(--lmq-accent);
+	stroke-width: 4.5;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.lmq-map-marker circle {
+	fill: var(--lmq-accent);
+	stroke: #fff;
+	stroke-width: 3;
+}
+
+.lmq-map-marker.is-stop circle {
+	fill: #fff;
+	stroke: var(--lmq-accent);
+}
+
+.lmq-map-marker text {
+	fill: #fff;
+	font: 700 12px/1 system-ui, sans-serif;
+}
+
+.lmq-map-marker.is-stop text {
+	fill: var(--lmq-accent);
+}
+
+.lmq-map-attr {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	padding: 1px 6px;
+	font-size: 11px;
+	background: rgb(255 255 255 / 80%);
+}
+
+.lmq-map-attr a {
+	color: #333;
+}
+
+/* Zusammenfassung */
+
+.lmq-summary {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.35rem;
+}
+
+/* Weitergeben */
+
+.lmq-share-buttons {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.5rem;
+}
+
+.lmq-share-button {
+	display: grid;
+	place-items: center;
+	min-height: 48px;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 10px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	font-weight: 600;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.lmq-share-button:hover {
+	border-color: var(--lmq-accent);
+}
+
+.lmq-share-button.is-primary {
+	grid-column: 1 / -1;
+	background: var(--lmq-soft);
+	border-color: var(--lmq-accent);
+}
+
+.lmq-print-header {
+	display: none;
+}
+
+/* Anfrageformular */
+
+.lmq-inquiry {
+	margin: 1.5rem 0 0;
+	scroll-margin-top: 1rem;
+}
+
+.lmq-inquiry:focus {
+	outline: none;
+}
+
+.lmq-inquiry-form {
+	border: 2px solid var(--lmq-accent);
+}
+
+.lmq textarea {
+	width: 100%;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	font-size: max(16px, 1rem);
+	resize: vertical;
+}
+
+.lmq input[type="email"],
+.lmq input[type="tel"] {
+	width: 100%;
+	min-height: 48px;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: 8px;
+	background: var(--lmq-surface);
+	color: inherit;
+	font: inherit;
+	font-size: max(16px, 1rem);
+}
+
+.lmq-inquiry .lmq-button {
+	margin-top: 1rem;
+}
+
+.lmq-field label.lmq-check {
+	font-weight: 400;
+}
+
+.lmq-thanks {
+	border: 2px solid var(--lmq-accent);
+	background: var(--lmq-soft);
+	text-align: center;
+}
+
+/* Fangfeld für Bots: für Menschen unsichtbar (nicht display:none, das erkennen manche Bots). */
+.lmq-hp {
+	position: absolute !important;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.lmq-captcha-note {
+	text-align: center;
+	font-size: 0.8rem;
+}
+
+.lmq-noscript {
+	padding: 1rem;
+	border: 1px solid var(--lmq-border);
+	border-radius: var(--lmq-radius);
+}
+
+/* Größere Bildschirme */
+
+@media (min-width: 640px) {
+	.lmq-step,
+	.lmq-card {
+		padding: 1.25rem 1.5rem;
+	}
+
+	.lmq-bus {
+		grid-template-columns: 14rem 1fr;
+		align-items: start;
+	}
+
+	.lmq-button {
+		width: auto;
+		margin-inline: auto;
+		min-width: 18rem;
+	}
+
+	.lmq-map {
+		height: 360px;
+	}
+
+	.lmq-share-buttons {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+/* Drucken / PDF: nur das Ergebnis, ohne Formular und Knöpfe */
+
+@media print {
+	html.lmq-printing body * {
+		visibility: hidden;
+	}
+
+	html.lmq-printing .lmq-print-root,
+	html.lmq-printing .lmq-print-root * {
+		visibility: visible;
+	}
+
+	html.lmq-printing .lmq-print-root {
+		position: absolute;
+		inset: 0 0 auto 0;
+		max-width: none;
+		margin: 0;
+	}
+
+	.lmq-form,
+	.lmq-inquiry,
+	.lmq-title,
+	.lmq-intro,
+	.lmq-message,
+	.lmq-actions,
+	.lmq-share,
+	.lmq-options,
+	.lmq-card:has(.lmq-options),
+	.lmq-link-button {
+		display: none !important;
+	}
+
+	.lmq-print-header {
+		display: block;
+		margin: 0 0 1rem;
+	}
+
+	.lmq-print-site {
+		font-size: 1.3rem;
+		font-weight: 700;
+		margin: 0;
+	}
+
+	.lmq-tt th:last-child,
+	.lmq-tt td.lmq-tt-note {
+		display: table-cell !important;
+	}
+
+	.lmq-card {
+		break-inside: avoid;
+		border-color: #999;
+	}
+
+	.lmq-flex {
+		flex-wrap: wrap;
+		overflow: visible;
+	}
+
+	.lmq-flex-day {
+		flex-basis: 7.5rem;
+	}
+
+	.lmq-map-attr {
+		background: none;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.lmq-option,
+	.lmq-flex-day,
+	.lmq-chip {
+		transition: border-color 0.15s, background-color 0.15s;
+	}
+}
+
+/* ---------- Ledermair-Design (ab 1.4.0): Überschriften, runde Knöpfe wie in der Reiseverwaltung ---------- */
+.lmq :is(.lmq-title, .lmq-result-title, .lmq-card-title, legend, h2, h3, h4) {
+	color: var(--lmq-accent-dark);
+	font-family: inherit;
+	letter-spacing: -0.01em;
+}
+.lmq .lmq-button {
+	border-radius: 999px;
+}
+.lmq .lmq-button:hover:not(:disabled) {
+	background: var(--lmq-accent-dark);
+}
+.lmq :is(input, select, textarea, button) {
+	font-family: inherit;
+}
+.lmq :is(input, select, textarea):focus-visible {
+	border-color: var(--lmq-accent);
+	box-shadow: 0 0 0 3px var(--ldm-pri-soft, #e6f2f3);
+}

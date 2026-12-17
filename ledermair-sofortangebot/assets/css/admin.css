@@ -1,0 +1,106 @@
+/* Ledermair Sofortangebot – Admin */
+
+.lmq-admin .lmq-note {
+	background: #fff8e5;
+	border-left: 4px solid #dba617;
+	padding: 8px 12px;
+	max-width: 900px;
+}
+
+.lmq-admin .lmq-unit {
+	color: #50575e;
+}
+
+.lmq-admin .lmq-check {
+	display: inline-block;
+	margin: 0 12px 4px 0;
+	white-space: nowrap;
+}
+
+.lmq-admin .lmq-repeater {
+	max-width: 1200px;
+	margin-top: 8px;
+}
+
+.lmq-admin .lmq-repeater td {
+	vertical-align: top;
+}
+
+.lmq-admin .lmq-fleet .lmq-prices label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.lmq-admin .lmq-fleet .lmq-equipment {
+	max-width: 220px;
+}
+
+.lmq-admin .lmq-media {
+	margin-bottom: 6px;
+}
+
+.lmq-admin .lmq-media-preview img {
+	display: block;
+	max-width: 80px;
+	height: auto;
+	margin-bottom: 4px;
+	border-radius: 4px;
+}
+
+.lmq-admin .lmq-weekdays label {
+	display: inline-block;
+	margin: 0 16px 8px 0;
+}
+
+.lmq-admin .lmq-weekdays label span {
+	display: inline-block;
+	min-width: 84px;
+}
+
+.lmq-admin input.lmq-coord {
+	width: 9em;
+}
+
+/* Probe-Rechner */
+
+.lmq-test-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 24px;
+}
+
+@media (min-width: 1280px) {
+	.lmq-test-grid {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+}
+
+.lmq-admin .lmq-stop {
+	margin-bottom: 6px;
+}
+
+.lmq-admin .lmq-range {
+	font-size: 28px;
+	font-weight: 600;
+	margin: 8px 0;
+}
+
+.lmq-admin .lmq-breakdown {
+	margin-bottom: 16px;
+}
+
+.lmq-admin .lmq-breakdown .num {
+	text-align: right;
+	white-space: nowrap;
+	width: 140px;
+}
+
+.lmq-admin .lmq-breakdown .total td {
+	font-weight: 600;
+	border-top: 2px solid #c3c4c7;
+}
+
+.lmq-admin .lmq-best td {
+	background: #edfaef;
+	font-weight: 600;
+}

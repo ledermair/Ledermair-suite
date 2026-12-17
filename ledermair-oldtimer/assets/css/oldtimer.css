@@ -1,0 +1,136 @@
+/* Ledermair Oldtimer – Formular. Farben über Variablen anpassbar. */
+.ldm-ot {
+	--ot-akzent: var(--ldm-pri, #018184);
+	--ot-akzent-dunkel: var(--ldm-pri-dunkel, #016a6d);
+	--ot-text: #1f2a2a;
+	--ot-leise: #5b6b6b;
+	--ot-rand: #d5dede;
+	--ot-flaeche: #fff;
+	--ot-sanft: #eef7f7;
+	--ot-teil: #f6c445;
+	--ot-voll: #c0392b;
+	--ot-fehler: #b3261e;
+	color: var(--ot-text);
+	font-family: var(--ldm-schrift, "Raleway", "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+	max-width: 760px;
+	margin: 0 auto;
+}
+.ldm-ot *, .ldm-ot *::before, .ldm-ot *::after { box-sizing: border-box; }
+.ldm-ot [hidden] { display: none !important; }
+
+.ldm-ot-schritt { border: 1px solid var(--ot-rand); border-radius: 14px; padding: 1rem 1.1rem 1.2rem; margin: 0 0 1rem; background: var(--ot-flaeche); }
+.ldm-ot-schritt legend { font-weight: 700; font-size: 1.05rem; padding: 0 .4rem; display: flex; align-items: center; gap: .5rem; }
+.ldm-ot-nr { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--ot-akzent); color: #fff; font-size: .9rem; }
+
+.ldm-ot-feld { display: flex; flex-direction: column; gap: .3rem; margin: .8rem 0 0; position: relative; flex: 1 1 200px; }
+.ldm-ot-feld label { font-weight: 600; font-size: .95rem; }
+.ldm-ot input[type=text], .ldm-ot input[type=email], .ldm-ot input[type=tel], .ldm-ot input[type=number], .ldm-ot input[type=time], .ldm-ot select, .ldm-ot textarea {
+	width: 100%; font: inherit; padding: .6rem .7rem; border: 1px solid var(--ot-rand); border-radius: 10px; background: #fff; color: inherit; min-height: 2.75rem;
+}
+.ldm-ot input:focus-visible, .ldm-ot select:focus-visible, .ldm-ot textarea:focus-visible, .ldm-ot button:focus-visible { outline: 3px solid var(--ot-akzent); outline-offset: 2px; }
+.ldm-ot [aria-invalid=true] { border-color: var(--ot-fehler); }
+.ldm-ot-hilfe, .ldm-ot-leise { color: var(--ot-leise); font-size: .88rem; }
+.ldm-ot-fehler { color: var(--ot-fehler); font-size: .9rem; margin: .3rem 0 0; }
+.ldm-ot-reihe { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+
+/* Fahrzeuge */
+.ldm-ot-fahrzeuge { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .8rem; margin-top: .6rem; }
+.ldm-ot-fahrzeug { position: relative; cursor: pointer; }
+.ldm-ot-fahrzeug input { position: absolute; opacity: 0; inset: 0; }
+.ldm-ot-karte { display: flex; flex-direction: column; height: 100%; border: 2px solid var(--ot-rand); border-radius: 12px; overflow: hidden; background: #fff; transition: border-color .15s; }
+.ldm-ot-karte img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
+.ldm-ot-karte-text { display: flex; flex-direction: column; gap: .2rem; padding: .7rem .8rem .8rem; }
+.ldm-ot-kurz, .ldm-ot-meta { color: var(--ot-leise); font-size: .9rem; }
+.ldm-ot-pauschale { font-weight: 700; color: var(--ot-akzent-dunkel); font-size: 1.15rem; margin-top: .2rem; }
+.ldm-ot-pauschale small { display: block; font-weight: 400; font-size: .82rem; color: var(--ot-leise); }
+.ldm-ot-fahrzeug input:checked + .ldm-ot-karte { border-color: var(--ot-akzent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ot-akzent) 20%, transparent); }
+.ldm-ot-fahrzeug input:focus-visible + .ldm-ot-karte { outline: 3px solid var(--ot-akzent); outline-offset: 2px; }
+.ldm-ot-fahrzeuge.ist-einzeln { grid-template-columns: 1fr; }
+
+/* Kalender */
+.ldm-ot-kalender { margin-top: .6rem; }
+.ldm-ot-kal-kopf { display: flex; align-items: center; justify-content: space-between; margin-bottom: .5rem; font-size: 1.05rem; }
+.ldm-ot-kal-nav { border: 1px solid var(--ot-rand); background: #fff; border-radius: 50%; width: 2.5rem; height: 2.5rem; font-size: 1.4rem; line-height: 1; cursor: pointer; color: var(--ot-akzent-dunkel); }
+.ldm-ot-kal-nav:disabled { opacity: .35; cursor: default; }
+.ldm-ot-kal-gitter { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.ldm-ot-kal-wt { text-align: center; font-size: .8rem; color: var(--ot-leise); font-weight: 600; padding: .2rem 0; }
+.ldm-ot-kal-tag { position: relative; min-height: 2.6rem; border: 1px solid var(--ot-rand); border-radius: 8px; background: #fff; font: inherit; cursor: pointer; color: inherit; }
+.ldm-ot-kal-tag:hover:not(:disabled) { border-color: var(--ot-akzent); }
+.ldm-ot-kal-tag.ist-zu { background: #f3f5f5; color: #a3afaf; cursor: default; border-color: transparent; }
+.ldm-ot-kal-tag.ist-teil::after, .ldm-ot-kal-tag.ist-voll::after { content: ""; position: absolute; left: 20%; right: 20%; bottom: 4px; height: 4px; border-radius: 2px; background: var(--ot-teil); }
+.ldm-ot-kal-tag.ist-voll { background: repeating-linear-gradient(135deg, #fff, #fff 5px, #fbeaea 5px, #fbeaea 10px); }
+.ldm-ot-kal-tag.ist-voll::after { background: var(--ot-voll); }
+.ldm-ot-kal-tag.ist-gewaehlt { background: var(--ot-akzent); color: #fff; border-color: var(--ot-akzent); font-weight: 700; }
+.ldm-ot-legende { font-size: .82rem; color: var(--ot-leise); display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: .5rem 0 0; }
+.ldm-ot-lg { display: inline-block; width: 1.4rem; height: .45rem; border-radius: 2px; border: 1px solid var(--ot-rand); }
+.ldm-ot-lg.ist-teil { background: var(--ot-teil); border-color: var(--ot-teil); }
+.ldm-ot-lg.ist-ausser { background: repeating-linear-gradient(135deg, #f3f5f5, #f3f5f5 3px, #d9dfdf 3px, #d9dfdf 6px); }
+.ldm-ot-lg.ist-voll { background: var(--ot-voll); border-color: var(--ot-voll); }
+.ldm-ot-kal-tag.ist-ausser-saison { background: repeating-linear-gradient(135deg, #f3f5f5, #f3f5f5 4px, #eaeeee 4px, #eaeeee 8px); }
+.ldm-ot-saison { margin: .6rem 0 0; padding: .5rem .7rem; background: #fff7e0; border-left: 4px solid var(--ot-teil); border-radius: 6px; font-size: .92rem; }
+/* Tagesansicht (ab 1.3.0) */
+.ldm-ot-kal-kopf.ist-tag b { font-size: 1.05rem; }
+.ldm-ot-zurueck { padding: 0 0 .3rem; font-size: .92rem; }
+.ldm-ot-slots { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: .4rem 0 0; }
+.ldm-ot-slot { min-height: 2.6rem; border: 1px solid var(--ot-rand); border-radius: 8px; background: #fff; font: inherit; font-variant-numeric: tabular-nums; cursor: pointer; color: inherit; }
+.ldm-ot-slot:hover:not(:disabled) { border-color: var(--ot-akzent); background: var(--ot-sanft); }
+.ldm-ot-slot.ist-reserviert { background: repeating-linear-gradient(135deg, #f1f1f1, #f1f1f1 5px, #e2e2e2 5px, #e2e2e2 10px); color: #9aa3a3; cursor: not-allowed; text-decoration: line-through; border-color: transparent; }
+.ldm-ot-slot.ist-gewaehlt { background: var(--ot-akzent); border-color: var(--ot-akzent); color: #fff; font-weight: 700; }
+.ldm-ot-slot.ist-start { border-radius: 8px 3px 3px 8px; }
+.ldm-ot-slot.ist-ende { border-radius: 3px 8px 8px 3px; }
+.ldm-ot-auswahl { margin: .6rem 0 0; padding: .5rem .7rem; border-radius: 8px; background: var(--ot-sanft); }
+.ldm-ot-auswahl.ist-ok { background: #dcf5e7; color: #0f5132; font-weight: 600; }
+.ldm-ot-auswahl.ist-fehler { background: #fdecea; color: var(--ot-fehler); }
+.ldm-ot-lg.ist-gewaehlt { background: var(--ot-akzent); border-color: var(--ot-akzent); }
+.ldm-ot-lg.ist-reserviert { background: repeating-linear-gradient(135deg, #f1f1f1, #f1f1f1 3px, #cfd4d4 3px, #cfd4d4 6px); }
+.ldm-ot input.ist-uebernommen { animation: ldm-ot-blink 1.6s ease-out; }
+@keyframes ldm-ot-blink { 0% { background: #c7ecec; border-color: var(--ot-akzent); } 100% { background: #fff; } }
+@media (prefers-reduced-motion: reduce) { .ldm-ot input.ist-uebernommen { animation: none; } }
+@media (max-width: 520px) { .ldm-ot-slots { grid-template-columns: repeat(4, 1fr); } }
+.ldm-ot-tag { margin: .6rem 0 0; padding: .5rem .7rem; background: var(--ot-sanft); border-radius: 8px; }
+.ldm-ot-tag:empty { display: none; }
+
+/* Strecke */
+.ldm-ot-station { display: flex; gap: .5rem; align-items: flex-end; }
+.ldm-ot-weg { border: 1px solid var(--ot-rand); background: #fff; border-radius: 10px; width: 2.75rem; height: 2.75rem; font-size: 1.3rem; cursor: pointer; flex: 0 0 auto; }
+.ldm-ot-link { background: none; border: 0; color: var(--ot-akzent-dunkel); text-decoration: underline; font: inherit; padding: .7rem 0 0; cursor: pointer; }
+.ldm-ot-vorschlaege { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; list-style: none; margin: .2rem 0 0; padding: .3rem; background: #fff; border: 1px solid var(--ot-rand); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.12); max-height: 260px; overflow: auto; }
+.ldm-ot-vorschlaege li { padding: .5rem .6rem; border-radius: 6px; cursor: pointer; }
+.ldm-ot-vorschlaege li:hover, .ldm-ot-vorschlaege li[aria-selected=true] { background: var(--ot-sanft); }
+
+/* Knöpfe, Ergebnis */
+.ldm-ot-aktion { margin: 1rem 0; }
+.ldm-ot-knopf { font: inherit; font-weight: 700; border: 2px solid var(--ot-akzent); background: var(--ot-akzent); color: #fff; padding: .8rem 1.4rem; border-radius: 999px; cursor: pointer; min-height: 2.9rem; }
+.ldm-ot-knopf:hover { background: var(--ot-akzent-dunkel); border-color: var(--ot-akzent-dunkel); }
+.ldm-ot-knopf-zweit { background: #fff; color: var(--ot-akzent-dunkel); }
+.ldm-ot-knopf-zweit:hover { color: #fff; }
+.ldm-ot-knopf:disabled { opacity: .6; cursor: wait; }
+.ldm-ot-ergebnis { border: 2px solid var(--ot-akzent); border-radius: 14px; padding: 1rem 1.1rem; margin: 0 0 1rem; background: var(--ot-sanft); }
+.ldm-ot-ergebnis.ist-veraltet { opacity: .5; }
+.ldm-ot-ergebnis h3 { margin: 0 0 .5rem; }
+.ldm-ot-preis { width: 100%; border-collapse: collapse; }
+.ldm-ot-preis td { padding: .4rem 0; border-bottom: 1px solid var(--ot-rand); vertical-align: top; }
+.ldm-ot-betrag { text-align: right; white-space: nowrap; padding-left: 1rem !important; font-variant-numeric: tabular-nums; }
+.ldm-ot-summe td { font-weight: 700; font-size: 1.15rem; border-bottom: 0; padding-top: .6rem; }
+.ldm-ot-warnung { background: #fff7e0; border-left: 4px solid var(--ot-teil); padding: .4rem .6rem; }
+.ldm-ot-konflikt { background: #fdecea; border-left: 4px solid var(--ot-voll); padding: .5rem .7rem; font-weight: 600; }
+.ldm-ot-check { display: flex; gap: .5rem; align-items: flex-start; margin-top: 1rem; }
+.ldm-ot-check input { width: 1.2rem; height: 1.2rem; margin-top: .15rem; flex: 0 0 auto; }
+.ldm-ot-falle { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.ldm-ot-meldung { padding: .7rem .9rem; border-radius: 10px; background: var(--ot-sanft); }
+.ldm-ot-meldung.ist-fehler { background: #fdecea; color: var(--ot-fehler); }
+.ldm-ot-danke { border: 2px solid var(--ot-akzent); border-radius: 14px; padding: 1.2rem; background: var(--ot-sanft); }
+.ldm-ot-hinweis { padding: 1rem; background: #f6f8f8; border-radius: 10px; }
+
+@media (max-width: 520px) {
+	.ldm-ot-schritt { padding: .8rem .8rem 1rem; }
+	.ldm-ot-kal-tag { min-height: 2.4rem; font-size: .9rem; }
+}
+
+/* ab 1.4.0: deutlich „unverbindliche Anfrage“, Stornobedingungen */
+.ldm-ot-anfrage-info { background: var(--ldm-pri-soft, #e6f2f3); border-left: 4px solid var(--ldm-pri, #018184); border-radius: 10px; padding: .75rem 1rem; margin: 0 0 1rem; font-size: .95rem; line-height: 1.5; }
+.ldm-ot-anfrage-info b { color: var(--ldm-pri-dunkel, #016a6d); }
+.ldm-ot-unverbindlich { margin: .5rem 0 0; font-size: .875rem; color: var(--ldm-muted, #566566); }
+.ldm-ot-storno { margin: 1rem 0 0; font-size: .875rem; }
+.ldm-ot-storno summary { cursor: pointer; color: var(--ldm-pri, #018184); font-weight: 600; }
+.ldm-ot-storno p { margin: .4rem 0 0; color: var(--ldm-muted, #566566); }

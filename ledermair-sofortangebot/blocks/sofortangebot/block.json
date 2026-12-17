@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ledermair/sofortangebot",
+	"title": "Ledermair Sofortangebot",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Unverbindliche Preisspanne für Busfahrten mit Anfrage für ein verbindliches Angebot.",
+	"keywords": [ "bus", "angebot", "preis", "reise" ],
+	"textdomain": "ledermair-quote",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Ihr Bus-Sofortangebot"
+		},
+		"intro": {
+			"type": "string",
+			"default": "In unter einer Minute zur unverbindlichen Preisspanne – für Vereine, Schulen und Firmen."
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	}
+}
