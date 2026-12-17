@@ -1,0 +1,27 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1300, height: 1000 } }); const err = [];
+  p.on('pageerror', e => { if (!/wp is not defined|moment is not defined|tinymce|reading 'editor'|jQuery|switchEditors|quicktags/.test(e.message)) err.push('JS: ' + e.message); });
+  await p.goto('http://localhost:8080/wp-login.php'); await p.fill('#user_login', 'admin'); await p.fill('#user_pass', 'admin12345'); await p.click('#wp-submit'); await p.waitForLoadState('networkidle');
+  const chk = async u => { const r = await p.goto('http://localhost:8080/wp-admin/' + u); const h = await p.content(); const f = ['Fatal error', 'Warning:', 'Notice:', 'Deprecated:'].filter(x => h.includes(x)); console.log(r.status(), u, f.join(',')); return h; };
+  await chk('admin.php?page=ldm-email');
+  console.log('Module:', (await p.locator('.subsubsub').innerText()).replace(/\s+/g, ' '));
+  await p.screenshot({ path: '/tmp/mail-liste.png', fullPage: true });
+  await chk('admin.php?page=ldm-email&modul=' + encodeURIComponent('Wienwochen-Baukasten'));
+  console.log('WW-Zeilen:', await p.locator('.ldm-tabelle tbody tr').count());
+  await chk('admin.php?page=ldm-email&vorlage=ww_angebot');
+  console.log('Editor-Text enthält {knopf}:', (await p.inputValue('#ldm-text')).includes('{knopf}'), '| Platzhalter-Knöpfe:', await p.locator('.ldm-platzhalter [data-p]').count());
+  await p.screenshot({ path: '/tmp/mail-editor.png', fullPage: true });
+  await chk('admin.php?page=ldm-email&vorlage=rb_intern');
+  console.log('An (Team):', await p.getAttribute('#ldm-an', 'placeholder'));
+  await p.fill('#ldm-an', 'buchung@ledermair.at, chef@ledermair.at'); await p.click('button:has-text("Speichern")'); await p.waitForLoadState('networkidle');
+  console.log('gespeichert An:', await p.inputValue('#ldm-an'));
+  await chk('admin.php?page=ldm-email&reiter=protokoll');
+  console.log('Protokoll Kopf:', (await p.locator('.ldm-tabelle thead').innerText()).replace(/\s+/g, ' '));
+  await chk('admin.php?page=lwb-settings');
+  console.log('WW Hinweis:', await p.locator('text=werden zentral unter').count(), '| Feld empfaenger sichtbar:', await p.locator('#lwb_empfaenger').count());
+  await chk('admin.php?page=lmq-settings&tab=inquiry');
+  console.log('SA Hinweis:', await p.locator('text=zentral unter').count(), '| recipients sichtbar:', await p.locator('input[name*="recipients"]').count());
+  console.log(err.length ? err.join('\n') : 'keine JS-Fehler');
+  await b.close();
+})();

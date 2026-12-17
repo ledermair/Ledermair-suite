@@ -1,0 +1,26 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch(); const p = await b.newPage(); const err = [];
+  p.on('pageerror', e => { if (!/wp is not defined|moment is not defined/.test(e.message)) err.push('JS: ' + e.message); });
+  await p.goto('http://localhost:8080/wp-login.php'); await p.fill('#user_login', 'admin'); await p.fill('#user_pass', 'admin12345'); await p.click('#wp-submit'); await p.waitForLoadState('networkidle');
+  const chk = async u => { const r = await p.goto('http://localhost:8080/wp-admin/' + u); const h = await p.content(); console.log(r.status(), u, ['Fatal error', 'Warning:', 'Notice:', 'Deprecated:'].filter(x => h.includes(x)).join(',')); };
+  await chk('admin.php?page=ldm-email');
+  console.log('Vorlagen:', (await p.locator('.ldm-tabelle tbody tr').allInnerTexts()).map(x => x.replace(/\s+/g, ' ')).join(' || '));
+  await p.click('.ldm-tabelle a.button'); await p.waitForLoadState('networkidle');
+  await p.fill('#ldm-betreff', 'Test von {firma} am {datum}'); await p.click('text=Vorlage speichern'); await p.waitForLoadState('networkidle');
+  console.log('Gespeichert:', (await p.locator('.notice-success').first().innerText()).trim(), '| Betreff:', await p.inputValue('#ldm-betreff'));
+  const [pop] = await Promise.all([p.waitForEvent('popup'), p.click('text=Vorschau')]); await pop.waitForLoadState();
+  console.log('Vorschau:', (await pop.locator('h1').innerText()));
+  await pop.screenshot({ path: '/tmp/mail-vorschau.png', fullPage: true }); await pop.close();
+  await p.click('text=Auf den Standardtext'); await p.waitForTimeout(300);
+  p.once('dialog', d => d.accept());
+  await chk('admin.php?page=ldm-email&reiter=test');
+  await p.click('text=Testnachricht senden'); await p.waitForLoadState('networkidle');
+  console.log('Test:', (await p.locator('.notice').first().innerText()).trim());
+  await chk('admin.php?page=ldm-email&reiter=protokoll');
+  console.log('Protokoll Zeilen:', await p.locator('.ldm-tabelle tbody tr').count());
+  await chk('admin.php?page=ldm-einstellungen');
+  console.log('Signaturfeld:', await p.locator('textarea[name="mail_signatur"]').count());
+  console.log(err.length ? err.join('\n') : 'keine JS-Fehler');
+  await b.close();
+})();

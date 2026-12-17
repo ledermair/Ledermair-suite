@@ -1,0 +1,25 @@
+const { chromium } = require('playwright');
+const B = 'http://localhost:8080';
+(async () => {
+  const browser = await chromium.launch(); const shop = await browser.newPage({ viewport: { width: 1300, height: 950 } }); const fehler = [];
+  shop.on('pageerror', e => fehler.push(e.message));
+  await shop.goto(B + '/?page_id=36#/'); await shop.waitForSelector('.card');
+  const pub = await shop.evaluate(async () => (await (await fetch(LMR.api + 'r=public/trips')).json()).trips);
+  const t = pub.find(x => x.title.includes('Bozen')) || pub[0];
+  await shop.goto(B + '/?page_id=36#/reise/' + t.id); await shop.waitForSelector('[data-go]');
+  console.log('Button:', await shop.innerText('[data-go]'), '| frei sichtbar:', /Plätze frei|Nur noch/.test(await shop.innerText('aside.box')));
+  await shop.click('[data-go]'); await shop.waitForSelector('[data-seat]');
+  console.log('Schritte:', (await shop.innerText('.steps')).replace(/\s+/g, ' '));
+  const frei = await shop.$$eval('[data-seat]:not([disabled])', e => e.slice(0, 2).map(x => x.dataset.seat));
+  for (const s of frei) await shop.click(`[data-seat="${s}"]`);
+  await shop.click('[data-nx]'); await shop.waitForSelector('#lmr-f');
+  console.log('Reisende:', (await shop.$$eval('.tr .sn', e => e.map(x => x.textContent))).join(','), '| Kategorien:', (await shop.$$eval('#lmr-tt0 option', e => e.map(x => x.textContent))).join(' / '));
+  await shop.selectOption('#lmr-tt1', { index: 1 });
+  console.log('Zusammenfassung:', (await shop.innerText('#lmr-lines')).replace(/\s+/g, ' '));
+  await shop.fill('#lmr-tn0', 'X Eins'); await shop.fill('#lmr-tn1', 'Y Zwei');
+  await shop.fill('#lmr-fn', 'X Eins'); await shop.fill('#lmr-fs', 'Weg 1'); await shop.fill('#lmr-fz', '6200'); await shop.fill('#lmr-fc', 'Jenbach'); await shop.fill('#lmr-fe', 'x@example.com'); await shop.fill('#lmr-fp', '0664 1'); await shop.check('#lmr-agb');
+  await shop.click('#lmr-f button[type=submit]'); await shop.waitForSelector('.okbox', { timeout: 15000 });
+  console.log('Danke:', (await shop.innerText('.narrow')).replace(/\s+/g, ' ').slice(0, 400));
+  await shop.setViewportSize({ width: 390, height: 900 }); await shop.goto(B + '/?page_id=36#/reise/' + t.id); await shop.waitForSelector('[data-go]'); await shop.screenshot({ path: 'rb30-mobil.png', fullPage: true });
+  console.log('Fehler:', fehler.length ? fehler : 'keine'); await browser.close();
+})();

@@ -1,0 +1,2810 @@
+{
+ "version": 1,
+ "stand": "2026-11-07",
+ "hinweis": "Touren laut WKO Tirol „Tirol erFAHREN“ Schuljahr 2026/27. Import als 'wartet auf Freigabe'. Aufenthaltsdauer vor Ort geschätzt – bitte prüfen.",
+ "partners": [
+  {
+   "name": "LA-1 · Finstermünz mit Themenweg und Altfinstermünz",
+   "lat": 46.9105,
+   "lng": 10.5205,
+   "photos": [],
+   "data": {
+    "kind": "tour",
+    "code": "LA-1",
+    "bezirk": "Landeck",
+    "stops": [
+     {
+      "name": "Finstermünz (Nauders)",
+      "lat": 46.9105,
+      "lng": 10.5205
+     }
+    ],
+    "dauer": 7,
+    "stay": 3.5,
+    "guide": "tag",
+    "zusatz": "Eintritt Altfinstermünz",
+    "cat": "Tirol erFAHREN",
+    "short": "Grenzfeste am Inn: Themenweg und Besichtigung Altfinstermünz.",
+    "desc": "Ein rund 30-minütiger Themenweg führt zur historischen Klause Altfinstermünz am Inn – Zoll- und Grenzgeschichte zum Anfassen.",
+    "street": "",
+    "zip": "",
+    "town": "Finstermünz (Nauders)",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "Altfinstermünz geöffnet Ende Mai bis Oktober, sonst nach Absprache"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "LA-2 · Landeck mit Schloss und Schwabenkinder-Ausstellung",
+   "lat": 47.1385,
+   "lng": 10.565,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Schloss_Landeck_3.JPG/1920px-Schloss_Landeck_3.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Landeck_3.JPG",
+     "by": "SteFederspiel",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Landeck 3.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Burg_Landeck_von_Perfuchs.jpg/1920px-Burg_Landeck_von_Perfuchs.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Burg_Landeck_von_Perfuchs.jpg",
+     "by": "Asurnipal",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Burg Landeck von Perfuchs.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Schloss_Landeck.JPG/1920px-Schloss_Landeck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Landeck.JPG",
+     "by": "SteFederspiel",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Landeck.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "LA-2",
+    "bezirk": "Landeck",
+    "stops": [
+     {
+      "name": "Landeck",
+      "lat": 47.1385,
+      "lng": 10.565
+     }
+    ],
+    "dauer": 5,
+    "stay": 3,
+    "guide": "halb",
+    "zusatz": "",
+    "cat": "Tirol erFAHREN",
+    "short": "Schloss Landeck und die Geschichte der Schwabenkinder.",
+    "desc": "Stadtführung in Landeck und Besuch im Schloss mit der Dauerausstellung über die Schwabenkinder – Tiroler Kinder, die zur Arbeit nach Schwaben zogen.",
+    "street": "",
+    "zip": "",
+    "town": "Landeck",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IM-1 · Brunnenstadt Imst und Haus der Fasnacht",
+   "lat": 47.2394,
+   "lng": 10.7381,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Imst-Fasnachtshaus-Streleweg6.JPG/1920px-Imst-Fasnachtshaus-Streleweg6.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst-Fasnachtshaus-Streleweg6.JPG",
+     "by": "Leitzsche",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "Imst-Fasnachtshaus-Streleweg6.JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A_Imst_Fastnachtsmuseum.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:A_Imst_Fastnachtsmuseum.jpg",
+     "by": "Bbb",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "A Imst Fastnachtsmuseum.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IM-1",
+    "bezirk": "Imst",
+    "stops": [
+     {
+      "name": "Imst",
+      "lat": 47.2394,
+      "lng": 10.7381
+     }
+    ],
+    "dauer": 5,
+    "stay": 3,
+    "guide": "halb",
+    "zusatz": "Museumseintritt",
+    "cat": "Tirol erFAHREN",
+    "short": "Brunnen, Altstadt und das Schemenlaufen im Haus der Fasnacht.",
+    "desc": "Führung durch die Brunnenstadt Imst und Besuch im Haus der Fasnacht mit den Masken des Imster Schemenlaufens (UNESCO-Kulturerbe).",
+    "street": "",
+    "zip": "",
+    "town": "Imst",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IM-2 · Imst, Haus der Fasnacht und Alpine Coaster",
+   "lat": 47.2394,
+   "lng": 10.7381,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Imst_-_Alpine_Coaster_10.jpg/1920px-Imst_-_Alpine_Coaster_10.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_10.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster 10.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Imst_-_Alpine_Coaster_11.jpg/1920px-Imst_-_Alpine_Coaster_11.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_11.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster 11.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Imst_-_Alpine_Coaster_-_03.jpg/1920px-Imst_-_Alpine_Coaster_-_03.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Imst_-_Alpine_Coaster_-_03.jpg",
+     "by": "Haeferl",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Imst - Alpine Coaster - 03.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IM-2",
+    "bezirk": "Imst",
+    "stops": [
+     {
+      "name": "Imst",
+      "lat": 47.2394,
+      "lng": 10.7381
+     },
+     {
+      "name": "Imst – Alpine Coaster",
+      "lat": 47.248,
+      "lng": 10.735
+     }
+    ],
+    "dauer": 7,
+    "stay": 5,
+    "guide": "tag",
+    "zusatz": "Museum und Alpine Coaster",
+    "cat": "Tirol erFAHREN",
+    "short": "Fasnacht, Brunnenstadt – und zum Abschluss Alpine Coaster.",
+    "desc": "Wie IM-1, ergänzt um eine Fahrt mit dem Alpine Coaster, einer der längsten Alpenachterbahnen der Welt.",
+    "street": "",
+    "zip": "",
+    "town": "Imst",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IM-3 · Ötzi-Dorf Umhausen",
+   "lat": 47.1375,
+   "lng": 10.9298,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_%28%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.%29_2026-08-01_Mattes.jpg/1920px-AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_%28%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.%29_2026-08-01_Mattes.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Tirol_%E2%80%94_Bezirk_Imst_%E2%80%94_Gemeinde_Umhausen_%E2%80%94_Am_Tauferberg_8_(%C3%96tzi-Dorf_%E2%80%94_Latscher_Menhir_u.a.)_2026-08-01_Mattes.jpg",
+     "by": "User:Mateus2019",
+     "lic": "CC BY 2.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+     "title": "AUT — Tirol — Bezirk Imst — Gemeinde Umhausen — Am Tauferberg 8 (Ötzi-Dorf — Latscher Menhir u.a.) 2026-08-01 Mattes.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IM-3",
+    "bezirk": "Imst",
+    "stops": [
+     {
+      "name": "Umhausen – Ötzi-Dorf",
+      "lat": 47.1375,
+      "lng": 10.9298
+     }
+    ],
+    "dauer": 5,
+    "stay": 2.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Ötzi-Dorf",
+    "cat": "Tirol erFAHREN",
+    "short": "Leben in der Jungsteinzeit – Freilichtmuseum mit Greifvögeln.",
+    "desc": "Im Ötzi-Dorf erleben Schüler:innen, wie die Menschen zur Zeit Ötzis gewohnt, gejagt und gearbeitet haben.",
+    "street": "",
+    "zip": "",
+    "town": "Umhausen – Ötzi-Dorf",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "RE-1 · Ehrenberg mit Highline und Stadtspaziergang Reutte",
+   "lat": 47.473,
+   "lng": 10.712,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Reutte_-_Burgruine_Ehrenberg.JPG/1920px-Reutte_-_Burgruine_Ehrenberg.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Reutte_-_Burgruine_Ehrenberg.JPG",
+     "by": "C.Stadler/Bwag",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Reutte - Burgruine Ehrenberg.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Reutte_-_Burgruine_Ehrenberg_%28b%29.JPG/1920px-Reutte_-_Burgruine_Ehrenberg_%28b%29.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Reutte_-_Burgruine_Ehrenberg_(b).JPG",
+     "by": "C.Stadler/Bwag",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Reutte - Burgruine Ehrenberg (b).JPG"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ehrenberg_Panorama10.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Ehrenberg_Panorama10.jpg",
+     "by": "Patrick Huebgen",
+     "lic": "Public domain",
+     "licUrl": "",
+     "title": "Ehrenberg Panorama10.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "RE-1",
+    "bezirk": "Reutte",
+    "stops": [
+     {
+      "name": "Reutte – Ehrenberg",
+      "lat": 47.473,
+      "lng": 10.712
+     },
+     {
+      "name": "Reutte",
+      "lat": 47.485,
+      "lng": 10.718
+     }
+    ],
+    "dauer": 7,
+    "stay": 3.5,
+    "guide": "tag",
+    "zusatz": "Eintritt highline179",
+    "cat": "Tirol erFAHREN",
+    "short": "Burgruine, Hängebrücke highline179 und Fort Claudia.",
+    "desc": "Burgenwelt Ehrenberg mit Burgruine, Hängebrücke highline179 und Fort Claudia, danach Stadtspaziergang durch Reutte.",
+    "street": "",
+    "zip": "",
+    "town": "Reutte – Ehrenberg",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IL-1 · Hall in Tirol und Schloss Tratzberg",
+   "lat": 47.2833,
+   "lng": 11.5083,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg/1920px-2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "by": "Hermann Luyken",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "2016.08.18.125541 Burg Hasegg Hall in Tirol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg/1920px-AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_Hall_in_Tirol,_Burg_Hasegg_003.jpg",
+     "by": "-wuppertaler",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AUT Hall in Tirol, Burg Hasegg 003.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Schloss_Tratzberg_012.jpg/1920px-Schloss_Tratzberg_012.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_012.jpg",
+     "by": "Wolkenkratzer",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg 012.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IL-1",
+    "bezirk": "Innsbruck-Land",
+    "stops": [
+     {
+      "name": "Hall in Tirol",
+      "lat": 47.2833,
+      "lng": 11.5083
+     },
+     {
+      "name": "Schloss Tratzberg",
+      "lat": 47.4189,
+      "lng": 11.7483
+     }
+    ],
+    "dauer": 5,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Schloss Tratzberg",
+    "cat": "Tirol erFAHREN",
+    "short": "Mittelalterliche Altstadt Hall und Renaissanceschloss Tratzberg.",
+    "desc": "Stadtführung durch die größte Altstadt Tirols, danach Schloss Tratzberg mit Habsburger-Stammbaum und Rüstkammer.",
+    "street": "",
+    "zip": "",
+    "town": "Hall in Tirol",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IL-2 · Hall in Tirol und Rattenberg",
+   "lat": 47.2833,
+   "lng": 11.5083,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg/1920px-2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "by": "Hermann Luyken",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "2016.08.18.125541 Burg Hasegg Hall in Tirol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg/1920px-AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_Hall_in_Tirol,_Burg_Hasegg_003.jpg",
+     "by": "-wuppertaler",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AUT Hall in Tirol, Burg Hasegg 003.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Augustinermuseum_Rattenberg_001.JPG/1920px-Augustinermuseum_Rattenberg_001.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_001.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 001.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IL-2",
+    "bezirk": "Innsbruck-Land",
+    "stops": [
+     {
+      "name": "Hall in Tirol",
+      "lat": 47.2833,
+      "lng": 11.5083
+     },
+     {
+      "name": "Rattenberg",
+      "lat": 47.4397,
+      "lng": 11.8933
+     }
+    ],
+    "dauer": 5,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "",
+    "cat": "Tirol erFAHREN",
+    "short": "Zwei Altstädte: Hall und Rattenberg, die kleinste Stadt Tirols.",
+    "desc": "Stadtführungen in Hall und in Rattenberg mit Aufstieg zur Burgruine.",
+    "street": "",
+    "zip": "",
+    "town": "Hall in Tirol",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IL-3 · Hall in Tirol und Swarovski Kristallwelten",
+   "lat": 47.2833,
+   "lng": 11.5083,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg/1920px-2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:2016.08.18.125541_Burg_Hasegg_Hall_in_Tirol.jpg",
+     "by": "Hermann Luyken",
+     "lic": "CC0",
+     "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "title": "2016.08.18.125541 Burg Hasegg Hall in Tirol.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg/1920px-AUT_Hall_in_Tirol%2C_Burg_Hasegg_003.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:AUT_Hall_in_Tirol,_Burg_Hasegg_003.jpg",
+     "by": "-wuppertaler",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "AUT Hall in Tirol, Burg Hasegg 003.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Wattens_-_Swarovski_Kristallwelten.jpg/1920px-Wattens_-_Swarovski_Kristallwelten.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Wattens_-_Swarovski_Kristallwelten.jpg",
+     "by": "Marek Śliwecki",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Wattens - Swarovski Kristallwelten.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IL-3",
+    "bezirk": "Innsbruck-Land",
+    "stops": [
+     {
+      "name": "Hall in Tirol",
+      "lat": 47.2833,
+      "lng": 11.5083
+     },
+     {
+      "name": "Wattens – Kristallwelten",
+      "lat": 47.2946,
+      "lng": 11.6004
+     }
+    ],
+    "dauer": 5,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Kristallwelten",
+    "cat": "Tirol erFAHREN",
+    "short": "Altstadt Hall und Kristallwelten – eigene Programme für VS und Unterstufe.",
+    "desc": "Führung in Hall, danach Swarovski Kristallwelten mit Programm für Volksschulen bzw. Mittelschule/Unterstufe Gymnasium.",
+    "street": "",
+    "zip": "",
+    "town": "Hall in Tirol",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "IL-4 · Swarovski Kristallwelten",
+   "lat": 47.2946,
+   "lng": 11.6004,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Wattens_-_Swarovski_Kristallwelten.jpg/1920px-Wattens_-_Swarovski_Kristallwelten.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Wattens_-_Swarovski_Kristallwelten.jpg",
+     "by": "Marek Śliwecki",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Wattens - Swarovski Kristallwelten.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Swarovski_Kristallwelten_01_Park.JPG/1920px-Swarovski_Kristallwelten_01_Park.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_01_Park.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 01 Park.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Swarovski_Kristallwelten_20_Kristalldom.JPG/1920px-Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 20 Kristalldom.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "IL-4",
+    "bezirk": "Innsbruck-Land",
+    "stops": [
+     {
+      "name": "Wattens – Kristallwelten",
+      "lat": 47.2946,
+      "lng": 11.6004
+     }
+    ],
+    "dauer": 4,
+    "stay": 3,
+    "guide": "3",
+    "zusatz": "Eintritt Kristallwelten",
+    "cat": "Tirol erFAHREN",
+    "short": "Geführtes Programm in den Wunderkammern, danach Spielplatz.",
+    "desc": "Geführtes Programm in den Kristallwelten (ca. 2 Stunden), danach Zeit am Spielturm im Garten.",
+    "street": "",
+    "zip": "",
+    "town": "Wattens – Kristallwelten",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Gesamtdauer laut WKO nicht angegeben (angenommen 4 h)."
+   }
+  },
+  {
+   "name": "SZ-1 · Schwaz und Silberbergwerk",
+   "lat": 47.3445,
+   "lng": 11.7084,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Silver_mine_Schwaz.jpg/1920px-Silver_mine_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Silver_mine_Schwaz.jpg",
+     "by": "Philipp Steidl",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Silver mine Schwaz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/L05_691_Silberbergwerk_Schwaz.jpg/1920px-L05_691_Silberbergwerk_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:L05_691_Silberbergwerk_Schwaz.jpg",
+     "by": "Falk2",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "L05 691 Silberbergwerk Schwaz.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg/1920px-Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Gesperrter_Tunnel_im_Silberbergwerk_Schwaz.jpg",
+     "by": "Martin from Tyrol",
+     "lic": "CC BY-SA 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "title": "Gesperrter Tunnel im Silberbergwerk Schwaz.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "SZ-1",
+    "bezirk": "Schwaz",
+    "stops": [
+     {
+      "name": "Schwaz",
+      "lat": 47.3445,
+      "lng": 11.7084
+     },
+     {
+      "name": "Schwaz – Silberbergwerk",
+      "lat": 47.35,
+      "lng": 11.723
+     }
+    ],
+    "dauer": 5,
+    "stay": 4,
+    "guide": "halb",
+    "zusatz": "Eintritt Silberbergwerk",
+    "cat": "Tirol erFAHREN",
+    "short": "Pfarrkirche, Franziskanerkreuzgang – und mit der Grubenbahn ins Bergwerk.",
+    "desc": "Stadtführung in der Silberstadt Schwaz (Pfarrkirche, Franziskanerkreuzgang) und Einfahrt ins Silberbergwerk.",
+    "street": "",
+    "zip": "",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "SZ-2 · Schwaz und Schloss Tratzberg",
+   "lat": 47.3445,
+   "lng": 11.7084,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Schloss_Tratzberg_012.jpg/1920px-Schloss_Tratzberg_012.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_012.jpg",
+     "by": "Wolkenkratzer",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg 012.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Schloss_Tratzberg_by_TheTokl_46.jpg/1920px-Schloss_Tratzberg_by_TheTokl_46.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_by_TheTokl_46.jpg",
+     "by": "TheTokl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg by TheTokl 46.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Schloss_Tratzberg_by_TheTokl_43.jpg/1920px-Schloss_Tratzberg_by_TheTokl_43.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Tratzberg_by_TheTokl_43.jpg",
+     "by": "TheTokl",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Schloss Tratzberg by TheTokl 43.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "SZ-2",
+    "bezirk": "Schwaz",
+    "stops": [
+     {
+      "name": "Schwaz",
+      "lat": 47.3445,
+      "lng": 11.7084
+     },
+     {
+      "name": "Schloss Tratzberg",
+      "lat": 47.4189,
+      "lng": 11.7483
+     }
+    ],
+    "dauer": 5,
+    "stay": 4,
+    "guide": "halb",
+    "zusatz": "Eintritt Schloss Tratzberg",
+    "cat": "Tirol erFAHREN",
+    "short": "Silberstadt Schwaz und Renaissanceschloss Tratzberg.",
+    "desc": "Stadtführung in Schwaz, danach Schloss Tratzberg.",
+    "street": "",
+    "zip": "",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "SZ-3 · Schwaz und Swarovski Kristallwelten",
+   "lat": 47.3445,
+   "lng": 11.7084,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Wattens_-_Swarovski_Kristallwelten.jpg/1920px-Wattens_-_Swarovski_Kristallwelten.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Wattens_-_Swarovski_Kristallwelten.jpg",
+     "by": "Marek Śliwecki",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Wattens - Swarovski Kristallwelten.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Swarovski_Kristallwelten_01_Park.JPG/1920px-Swarovski_Kristallwelten_01_Park.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_01_Park.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 01 Park.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Swarovski_Kristallwelten_20_Kristalldom.JPG/1920px-Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Swarovski_Kristallwelten_20_Kristalldom.JPG",
+     "by": "Zairon",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Swarovski Kristallwelten 20 Kristalldom.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "SZ-3",
+    "bezirk": "Schwaz",
+    "stops": [
+     {
+      "name": "Schwaz",
+      "lat": 47.3445,
+      "lng": 11.7084
+     },
+     {
+      "name": "Wattens – Kristallwelten",
+      "lat": 47.2946,
+      "lng": 11.6004
+     }
+    ],
+    "dauer": 5,
+    "stay": 4,
+    "guide": "halb",
+    "zusatz": "Eintritt Kristallwelten",
+    "cat": "Tirol erFAHREN",
+    "short": "Silberstadt Schwaz und die Wunderkammern in Wattens.",
+    "desc": "Stadtführung in Schwaz, danach Swarovski Kristallwelten.",
+    "street": "",
+    "zip": "",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "SZ-4 · Schwaz und Your Dome Tirol",
+   "lat": 47.3445,
+   "lng": 11.7084,
+   "photos": [],
+   "data": {
+    "kind": "tour",
+    "code": "SZ-4",
+    "bezirk": "Schwaz",
+    "stops": [
+     {
+      "name": "Schwaz",
+      "lat": 47.3445,
+      "lng": 11.7084
+     },
+     {
+      "name": "Schwaz – Your Dome",
+      "lat": 47.3505,
+      "lng": 11.724
+     }
+    ],
+    "dauer": 5,
+    "stay": 4,
+    "guide": "halb",
+    "zusatz": "Eintritt Your Dome (Schulshow, Preis je Vorstellung)",
+    "cat": "Tirol erFAHREN",
+    "short": "Silberstadt Schwaz und eine 360°-Show im Fulldome.",
+    "desc": "Stadtführung in Schwaz, danach eine Vorstellung nach Wahl im Your Dome Tirol (Fulldome-Kino, Schulshows ca. 45–50 Min.).",
+    "street": "",
+    "zip": "",
+    "town": "Schwaz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Your Dome: Alte Landstraße 15, Schwaz, Tel. +43 5242 72129, info@yourdome.tirol."
+   }
+  },
+  {
+   "name": "KU-1 · Rattenberg und Schloss Tratzberg",
+   "lat": 47.4397,
+   "lng": 11.8933,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Augustinermuseum_Rattenberg_001.JPG/1920px-Augustinermuseum_Rattenberg_001.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_001.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 001.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Augustinermuseum_Rattenberg_084.JPG/1920px-Augustinermuseum_Rattenberg_084.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_084.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 084.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Augustinermuseum_Rattenberg_081.JPG/1920px-Augustinermuseum_Rattenberg_081.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_081.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 081.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KU-1",
+    "bezirk": "Kufstein",
+    "stops": [
+     {
+      "name": "Rattenberg",
+      "lat": 47.4397,
+      "lng": 11.8933
+     },
+     {
+      "name": "Schloss Tratzberg",
+      "lat": 47.4189,
+      "lng": 11.7483
+     }
+    ],
+    "dauer": 7,
+    "stay": 5,
+    "guide": "tag",
+    "zusatz": "Eintritt Schloss Tratzberg",
+    "cat": "Tirol erFAHREN",
+    "short": "Kleinste Stadt Tirols und Schloss Tratzberg.",
+    "desc": "Stadtführung in Rattenberg, danach Schloss Tratzberg.",
+    "street": "",
+    "zip": "",
+    "town": "Rattenberg",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "KU-2 · Rattenberg und Museum Tiroler Bauernhöfe",
+   "lat": 47.4397,
+   "lng": 11.8933,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg/1920px-Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Museum_Tiroler_Bauernh%C3%B6fe_2018.jpg",
+     "by": "Corradox",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Museum Tiroler Bauernhöfe 2018.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg/1920px-Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Museum_Tiroler_Bauernh%C3%B6fe_2018a.jpg",
+     "by": "Corradox",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Museum Tiroler Bauernhöfe 2018a.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tiroler_Bauernh%C3%B6fe_2009a.JPG/1920px-Tiroler_Bauernh%C3%B6fe_2009a.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Tiroler_Bauernh%C3%B6fe_2009a.JPG",
+     "by": "Holger.Ellgaard",
+     "lic": "CC BY 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by/3.0",
+     "title": "Tiroler Bauernhöfe 2009a.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KU-2",
+    "bezirk": "Kufstein",
+    "stops": [
+     {
+      "name": "Rattenberg",
+      "lat": 47.4397,
+      "lng": 11.8933
+     },
+     {
+      "name": "Kramsach – Museum Tiroler Bauernhöfe",
+      "lat": 47.456,
+      "lng": 11.877
+     }
+    ],
+    "dauer": 5,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Museum",
+    "cat": "Tirol erFAHREN",
+    "short": "Rattenberg und 14 historische Bauernhöfe in Kramsach.",
+    "desc": "Stadtführung in Rattenberg, danach Freilichtmuseum Tiroler Bauernhöfe in Kramsach.",
+    "street": "",
+    "zip": "",
+    "town": "Rattenberg",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "KU-3 · Festung Kufstein mit Heldenorgel",
+   "lat": 47.5833,
+   "lng": 12.1667,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Festung_Kufstein_Frontansicht_2_2023.jpg/1920px-Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "by": "Jebediah Wilkinson",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Festung Kufstein Frontansicht 2 2023.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Festung_Kufstein02.JPG/1920px-Festung_Kufstein02.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein02.JPG",
+     "by": "Dnalor 01",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Festung Kufstein02.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Festung_kufstein_sk.jpg/1920px-Festung_kufstein_sk.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_kufstein_sk.jpg",
+     "by": "Simon Koopmann",
+     "lic": "CC BY-SA 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "title": "Festung kufstein sk.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KU-3",
+    "bezirk": "Kufstein",
+    "stops": [
+     {
+      "name": "Kufstein",
+      "lat": 47.5833,
+      "lng": 12.1667
+     }
+    ],
+    "dauer": 5,
+    "stay": 3,
+    "guide": "halb",
+    "zusatz": "Eintritt Festung",
+    "cat": "Tirol erFAHREN",
+    "short": "Festungsführung, Stadtspaziergang und Heldenorgel-Konzert zu Mittag.",
+    "desc": "Führung durch die Festung Kufstein und die Altstadt; mittags erklingt die Heldenorgel, die größte Freiorgel der Welt.",
+    "street": "",
+    "zip": "",
+    "town": "Kufstein",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "KU-4 · Mittelalter-Erlebnisse in der Altstadt Kufstein",
+   "lat": 47.5833,
+   "lng": 12.1667,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Festung_Kufstein_Frontansicht_2_2023.jpg/1920px-Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein_Frontansicht_2_2023.jpg",
+     "by": "Jebediah Wilkinson",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Festung Kufstein Frontansicht 2 2023.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Festung_Kufstein02.JPG/1920px-Festung_Kufstein02.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_Kufstein02.JPG",
+     "by": "Dnalor 01",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Festung Kufstein02.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Festung_kufstein_sk.jpg/1920px-Festung_kufstein_sk.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Festung_kufstein_sk.jpg",
+     "by": "Simon Koopmann",
+     "lic": "CC BY-SA 3.0 de",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "title": "Festung kufstein sk.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KU-4",
+    "bezirk": "Kufstein",
+    "stops": [
+     {
+      "name": "Kufstein",
+      "lat": 47.5833,
+      "lng": 12.1667
+     }
+    ],
+    "dauer": 5,
+    "stay": 3,
+    "guide": "halb",
+    "zusatz": "",
+    "cat": "Tirol erFAHREN",
+    "short": "Interaktive Mittelalter-Tour durch die Kufsteiner Altstadt.",
+    "desc": "Interaktive Führung mit Mittelalter-Erlebnissen in der Altstadt von Kufstein.",
+    "street": "",
+    "zip": "",
+    "town": "Kufstein",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "KU-5 · Rattenberg und Kufstein",
+   "lat": 47.4397,
+   "lng": 11.8933,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Augustinermuseum_Rattenberg_001.JPG/1920px-Augustinermuseum_Rattenberg_001.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_001.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 001.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Augustinermuseum_Rattenberg_084.JPG/1920px-Augustinermuseum_Rattenberg_084.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_084.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 084.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Augustinermuseum_Rattenberg_081.JPG/1920px-Augustinermuseum_Rattenberg_081.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_081.JPG",
+     "by": "JoJan",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Augustinermuseum Rattenberg 081.JPG"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KU-5",
+    "bezirk": "Kufstein",
+    "stops": [
+     {
+      "name": "Rattenberg",
+      "lat": 47.4397,
+      "lng": 11.8933
+     },
+     {
+      "name": "Kufstein",
+      "lat": 47.5833,
+      "lng": 12.1667
+     }
+    ],
+    "dauer": 7,
+    "stay": 4.5,
+    "guide": "tag",
+    "zusatz": "Eintritt Festung",
+    "cat": "Tirol erFAHREN",
+    "short": "Mittelalter-Erlebnistour in Rattenberg, Altstadt und Festung Kufstein.",
+    "desc": "Mittelalter-Erlebnistour in Rattenberg, danach Altstadt und Festung Kufstein.",
+    "street": "",
+    "zip": "",
+    "town": "Rattenberg",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "KB-1 · Kufstein und Kitzbühel",
+   "lat": 47.5833,
+   "lng": 12.1667,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hahnenkammbahn_%2819247946548%29.jpg/1920px-Hahnenkammbahn_%2819247946548%29.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Hahnenkammbahn_(19247946548).jpg",
+     "by": "Kim Skipper Eriksen",
+     "lic": "CC BY 2.0",
+     "licUrl": "https://creativecommons.org/licenses/by/2.0",
+     "title": "Hahnenkammbahn (19247946548).jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bergstation_Hahnenkammbahn.jpg/1920px-Bergstation_Hahnenkammbahn.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Bergstation_Hahnenkammbahn.jpg",
+     "by": "Ironbernietyrol",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Bergstation Hahnenkammbahn.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kitzb%C3%BChel%2C_aus_der_Hahnenkammbahn%2C_1.jpg/1920px-Kitzb%C3%BChel%2C_aus_der_Hahnenkammbahn%2C_1.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_aus_der_Hahnenkammbahn,_1.jpg",
+     "by": "Aisano",
+     "lic": "CC BY-SA 3.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "title": "Kitzbühel, aus der Hahnenkammbahn, 1.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "KB-1",
+    "bezirk": "Kitzbühel",
+    "stops": [
+     {
+      "name": "Kufstein",
+      "lat": 47.5833,
+      "lng": 12.1667
+     },
+     {
+      "name": "Kitzbühel",
+      "lat": 47.4467,
+      "lng": 12.3922
+     }
+    ],
+    "dauer": 5,
+    "stay": 2,
+    "guide": "halb",
+    "zusatz": "",
+    "cat": "Tirol erFAHREN",
+    "short": "Zwei Stadtspaziergänge und die Fahrt über die Kitzbüheler Alpen.",
+    "desc": "Stadtspaziergang in Kufstein, Fahrt über die Kitzbüheler Alpen und Stadtspaziergang in Kitzbühel.",
+    "street": "",
+    "zip": "",
+    "town": "Kufstein",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. "
+   }
+  },
+  {
+   "name": "LZ-1 · Lienz – Stadtspaziergang",
+   "lat": 46.8297,
+   "lng": 12.7697,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schloss_Bruck.JPG/1920px-Schloss_Bruck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Bruck.JPG",
+     "by": "Lambert Oitzinger (talk)",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Bruck.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg/1920px-20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "by": "Jörg Blobelt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "20050901125DR Lienz Österreich Schloß Bruck.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "LZ-1",
+    "bezirk": "Lienz",
+    "stops": [
+     {
+      "name": "Lienz",
+      "lat": 46.8297,
+      "lng": 12.7697
+     }
+    ],
+    "dauer": null,
+    "stay": 2.5,
+    "guide": "halb",
+    "zusatz": "",
+    "cat": "Tirol erFAHREN",
+    "short": "Die Dolomitenstadt Lienz entdecken.",
+    "desc": "Stadtspaziergang durch Lienz, die Hauptstadt Osttirols.",
+    "street": "",
+    "zip": "",
+    "town": "Lienz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": ""
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Dauer laut WKO nicht angegeben; Anfahrt ab Nordtirol lang (Felbertauern) – Busstunden prüfen."
+   }
+  },
+  {
+   "name": "LZ-2 · Lienz mit Schloss Bruck",
+   "lat": 46.8297,
+   "lng": 12.7697,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schloss_Bruck.JPG/1920px-Schloss_Bruck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Bruck.JPG",
+     "by": "Lambert Oitzinger (talk)",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Bruck.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg/1920px-20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "by": "Jörg Blobelt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "20050901125DR Lienz Österreich Schloß Bruck.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "LZ-2",
+    "bezirk": "Lienz",
+    "stops": [
+     {
+      "name": "Lienz",
+      "lat": 46.8297,
+      "lng": 12.7697
+     },
+     {
+      "name": "Lienz – Schloss Bruck",
+      "lat": 46.824,
+      "lng": 12.738
+     }
+    ],
+    "dauer": null,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Schloss Bruck",
+    "cat": "Tirol erFAHREN",
+    "short": "Stadtspaziergang und Museum Schloss Bruck.",
+    "desc": "Stadtspaziergang in Lienz und Besuch im Museum Schloss Bruck.",
+    "street": "",
+    "zip": "",
+    "town": "Lienz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Dauer laut WKO nicht angegeben."
+   }
+  },
+  {
+   "name": "LZ-3 · Lienz mit Römerstadt Aguntum",
+   "lat": 46.8297,
+   "lng": 12.7697,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg/1920px-Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Die_R%C3%B6merstadt_Aguntum_(Stadttor)_23082018_026.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Die Römerstadt Aguntum (Stadttor) 23082018 026.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Die_Therme_in_Aguntum_23082018_016.jpg/1920px-Die_Therme_in_Aguntum_23082018_016.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Die_Therme_in_Aguntum_23082018_016.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Die Therme in Aguntum 23082018 016.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg/1920px-Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Blick_vom_Aussichtsturm_Aguntum_23082018_012.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Blick vom Aussichtsturm Aguntum 23082018 012.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "LZ-3",
+    "bezirk": "Lienz",
+    "stops": [
+     {
+      "name": "Lienz",
+      "lat": 46.8297,
+      "lng": 12.7697
+     },
+     {
+      "name": "Dölsach – Aguntum",
+      "lat": 46.837,
+      "lng": 12.818
+     }
+    ],
+    "dauer": null,
+    "stay": 3.5,
+    "guide": "halb",
+    "zusatz": "Eintritt Aguntum",
+    "cat": "Tirol erFAHREN",
+    "short": "Stadtspaziergang und die einzige Römerstadt Tirols.",
+    "desc": "Stadtspaziergang in Lienz und Besuch der Römerstadt Aguntum mit Museum.",
+    "street": "",
+    "zip": "",
+    "town": "Lienz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Dauer laut WKO nicht angegeben."
+   }
+  },
+  {
+   "name": "LZ-4 · Lienz mit Schloss Bruck und Aguntum",
+   "lat": 46.8297,
+   "lng": 12.7697,
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Schloss_Bruck.JPG/1920px-Schloss_Bruck.JPG",
+     "src": "https://commons.wikimedia.org/wiki/File:Schloss_Bruck.JPG",
+     "by": "Lambert Oitzinger (talk)",
+     "lic": "CC BY-SA 3.0 at",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+     "title": "Schloss Bruck.JPG"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg/1920px-20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:20050901125DR_Lienz_%C3%96sterreich_Schlo%C3%9F_Bruck.jpg",
+     "by": "Jörg Blobelt",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "20050901125DR Lienz Österreich Schloß Bruck.jpg"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg/1920px-Die_R%C3%B6merstadt_Aguntum_%28Stadttor%29_23082018_026.jpg",
+     "src": "https://commons.wikimedia.org/wiki/File:Die_R%C3%B6merstadt_Aguntum_(Stadttor)_23082018_026.jpg",
+     "by": "PantheraLeo1359531",
+     "lic": "CC BY-SA 4.0",
+     "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "title": "Die Römerstadt Aguntum (Stadttor) 23082018 026.jpg"
+    }
+   ],
+   "data": {
+    "kind": "tour",
+    "code": "LZ-4",
+    "bezirk": "Lienz",
+    "stops": [
+     {
+      "name": "Lienz",
+      "lat": 46.8297,
+      "lng": 12.7697
+     },
+     {
+      "name": "Lienz – Schloss Bruck",
+      "lat": 46.824,
+      "lng": 12.738
+     },
+     {
+      "name": "Dölsach – Aguntum",
+      "lat": 46.837,
+      "lng": 12.818
+     }
+    ],
+    "dauer": null,
+    "stay": 4.5,
+    "guide": "tag",
+    "zusatz": "Eintritt Schloss Bruck und Aguntum",
+    "cat": "Tirol erFAHREN",
+    "short": "Stadt, Schloss Bruck und Römerstadt an einem Tag.",
+    "desc": "Stadtspaziergang in Lienz, Museum Schloss Bruck und Römerstadt Aguntum.",
+    "street": "",
+    "zip": "",
+    "town": "Lienz",
+    "land": "AT",
+    "web": "https://www.wko.at/tirol/transport-verkehr/autobus-luftfahrt-schifffahrtunternehmungen/tirol-erfahren",
+    "video": "",
+    "busParking": false,
+    "parkFee": null,
+    "parkNote": "",
+    "accessible": false,
+    "maxGroup": null,
+    "prices": {
+     "tarife": [],
+     "groupMin": null,
+     "groupPrice": null,
+     "freePer": null,
+     "driverFree": false,
+     "priceNote": "Eintritt laut Anbieter (Schulpreise), wird nicht gefördert"
+    },
+    "hours": {
+     "mode": "vereinbarung",
+     "seasons": [],
+     "days": [
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      },
+      {
+       "open": true,
+       "from": "09:00",
+       "to": "17:00"
+      }
+     ],
+     "note": "ganzjährig nach Vereinbarung"
+    },
+    "contact": {
+     "person": "",
+     "email": "",
+     "phone": ""
+    },
+    "intern": "Tour laut WKO Tirol „Tirol erFAHREN“ 2026/27 (wko.at/tirolerfahren, Stand 07.11.2026). Aufenthalt vor Ort aus der WKO-Dauer ab Innsbruck abgeleitet – bitte prüfen. Dauer laut WKO nicht angegeben."
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1300, height: 1000 } });
+  const fehler = []; p.on('pageerror', e => { if (!/wp is not defined|moment is not defined/.test(e.message)) fehler.push('JS: ' + e.message); });
+  await p.goto('http://localhost:8080/wp-login.php');
+  await p.fill('#user_login', 'admin'); await p.fill('#user_pass', 'admin12345'); await p.click('#wp-submit'); await p.waitForLoadState('networkidle');
+  await p.goto('http://localhost:8080/wp-admin/admin.php?page=ldm-bustypen&aktion=bearbeiten&bustyp=oldtimer-steyr-28');
+  console.log('Felder:', await p.inputValue('[name=pauschale]'), await p.inputValue('[name=pauschale_stunden]'), await p.inputValue('[name=pauschale_km]'), '| Häkchen Oldtimer:', await p.isChecked('input[name="module[]"][value=ot]'), '| Reisebuchung:', await p.isChecked('input[name="module[]"][value=rb]'));
+  await p.fill('[name=pauschale]', '950'); await p.fill('[name=pauschale_km]', '120');
+  await p.click('#submit'); await p.waitForLoadState('networkidle');
+  console.log('Gespeichert:', await p.inputValue('[name=pauschale]'), await p.inputValue('[name=pauschale_km]'));
+  await p.locator('h2:has-text("Preise")').scrollIntoViewIfNeeded();
+  await p.screenshot({ path: '/tmp/core-bustyp.png', fullPage: true });
+  await p.goto('http://localhost:8080/wp-admin/admin.php?page=ldm-oldtimer-einstellungen');
+  console.log('OT-Übersicht:', (await p.locator('table.widefat tbody').innerText()).replace(/\s+/g, ' '));
+  await p.locator('h2:has-text("Oldtimer und Pauschalen")').screenshot({ path: '/tmp/x.png' }).catch(()=>{});
+  await p.goto('http://localhost:8080/?page_id=57');
+  console.log('Website:', (await p.locator('.ldm-ot-fahrzeug').first().innerText()).replace(/\s+/g, ' '));
+  console.log('Fehler:', fehler.length ? fehler : 'keine');
+  await b.close();
+})();

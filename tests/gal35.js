@@ -1,0 +1,28 @@
+const { chromium } = require('playwright'); const B = 'http://localhost:8080', log = (...a) => console.log(...a);
+(async () => {
+  const browser = await chromium.launch(); const ctx = await browser.newContext({ viewport: { width: 1300, height: 950 } }); const p = await ctx.newPage(); const fehler = [];
+  p.on('pageerror', e => { if (!/wp is not defined|moment|tinymce|reading 'editor'/.test(e.message)) fehler.push(e.message); });
+  await p.goto(B + '/wp-login.php'); await p.fill('#user_login', 'admin'); await p.fill('#user_pass', 'admin12345'); await Promise.all([p.waitForNavigation(), p.click('#wp-submit')]);
+  await p.goto(B + '/wp-admin/admin.php?page=lmr-reisen'); await p.waitForTimeout(1200);
+  const trips = await p.evaluate(async () => (await (await fetch(LMR.api + 'r=public/trips')).json()).trips); const t = trips.find(x => x.title.includes('Bodensee')) || trips[0];
+  await p.goto(B + '/wp-admin/admin.php?page=lmr-reisen#/admin/trip/' + t.id); await p.waitForSelector('#lmr-gf', { state: 'attached' });
+  const vorher = await p.locator('.galed-bild').count(); for (let k = 0; k < vorher; k++) await p.click('[data-gx="0"]');
+  await p.setInputFiles('#lmr-gf', [1, 2, 3, 4, 5, 6].map(i => `/tmp/fotos/foto${i}.jpg`));
+  await p.waitForFunction(() => document.querySelectorAll('.galed-bild').length === 6, null, { timeout: 30000 });
+  await p.fill('[data-gt="0"]', 'Blick auf die Insel Mainau'); await p.click('[data-gr="0"]');
+  log('Editor-Reihenfolge Text an Position 2:', await p.inputValue('[data-gt="1"]'));
+  await (await p.$('#lmr-gal')).screenshot({ path: 'gal35-editor.png' });
+  await p.click('#lmr-te button[type=submit]'); await p.waitForTimeout(1500);
+  const s = await ctx.newPage(); s.on('pageerror', e => fehler.push('Shop: ' + e.message));
+  await s.goto(B + '/?page_id=36#/reise/' + t.id); await s.waitForSelector('.hero-thumbs');
+  log('Titel:', await s.$eval('.dhead h1', e => e.textContent).catch(() => 'FEHLT'), '| Meta:', await s.$eval('.meta', e => e.textContent.slice(0, 40)).catch(() => 'FEHLT')); log('Vorschaubilder im Titelbild:', await s.locator('.hero-thumbs .gal-th').count(), '+N:', await s.locator('.gal-mehr').allInnerTexts(), '| Bildgröße Vorschau:', await s.evaluate(() => { const i = document.querySelector('.gal-th img'); return i.naturalWidth + '×' + i.naturalHeight; }));
+  await s.click('[data-th="1"]'); await s.waitForTimeout(300);
+  log('Klick Vorschaubild 2: Titelbild zeigt', await s.evaluate(() => document.querySelector('.pic.hero img') && document.querySelector('.pic.hero img').src.split('/').pop()), '| Lightbox offen?', !!(await s.$('.lmr-lb')), '| Bildtext', await s.$eval('.hero-text', e => e.textContent).catch(() => '–'));
+  await (await s.$('.hero-wrap')).screenshot({ path: 'gal35-detail-top.png' });
+  await s.click('.pic.hero'); await s.waitForSelector('.lmr-lb'); log('Klick ins Titelbild → groß:', await s.innerText('.lb-zahl'), '|', await s.innerText('.lb-bild figcaption'));
+  await s.keyboard.press('ArrowRight'); log('→', await s.innerText('.lb-zahl'));
+  await s.keyboard.press('Escape'); log('Esc geschlossen:', !(await s.$('.lmr-lb')));
+  await s.setViewportSize({ width: 390, height: 844 }); await (await s.$('.hero-wrap')).screenshot({ path: 'gal35-mobil-hero.png' }); await s.click('.gal-th >> nth=2'); await s.click('.pic.hero'); await s.waitForSelector('.lmr-lb'); await s.waitForTimeout(400); await s.screenshot({ path: 'gal35-mobil.png' });
+  log('Mobil:', JSON.stringify(await s.evaluate(() => { const e = document.querySelector('.lmr-lb'), r = e.getBoundingClientRect(), i = document.querySelector('.lb-bild img').getBoundingClientRect(), top = document.elementFromPoint(50, 650); return { lb: [r.x, r.y, r.width, r.height], img: [i.x, i.width], top: top && (top.className || top.tagName), bg: getComputedStyle(e).backgroundColor, vw: innerWidth }; })));
+  log('Fehler:', fehler.length ? fehler : 'keine'); await browser.close();
+})();

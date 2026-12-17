@@ -1,0 +1,11 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({viewport:{width:1300,height:1000}}); const err=[];
+  p.on('pageerror', e => { if (!/wp is not defined|moment is not defined/.test(e.message)) err.push(e.message); });
+  await p.goto('http://localhost:8080/wp-login.php'); await p.fill('#user_login', 'admin'); await p.fill('#user_pass', 'admin12345'); await p.click('#wp-submit'); await p.waitForLoadState('networkidle');
+  await p.goto('http://localhost:8080/wp-admin/admin.php?page=lte-einstellungen'); await p.waitForSelector('select[name=storno_profil]', {timeout: 20000});
+  console.log('Auswahl:', await p.$$eval('select[name=storno_profil] option', o => o.map(x => (x.selected ? '*' : '') + x.textContent).join(' | ')));
+  await p.selectOption('select[name=storno_profil]', 'busanmietung'); await p.click('#lte-app button:has-text("Einstellungen speichern")'); await p.waitForTimeout(2000);
+  await p.goto('http://localhost:8080/wp-admin/admin.php?page=lte-einstellungen'); await p.waitForSelector('select[name=storno_profil]');
+  console.log('nach Speichern:', await p.$eval('select[name=storno_profil]', s => s.value));
+  await p.selectOption('select[name=storno_profil]', 'mietbus'); await p.click('#lte-app button:has-text("Einstellungen speichern")'); await p.waitForTimeout(2000);
+  console.log(err.length ? err.join('\n') : 'keine JS-Fehler'); await b.close(); })();
